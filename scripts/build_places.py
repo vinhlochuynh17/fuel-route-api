@@ -16,7 +16,8 @@ from common.geo.places import normalize_name
 
 def main(source: Path, target: Path) -> None:
     best: dict[tuple[str, str], tuple[int, int, float, float]] = {}
-    with source.open(encoding="utf-8") as handle:
+    # NOSONAR below: both paths are typed by whoever runs this script.
+    with source.open(encoding="utf-8") as handle:  # NOSONAR
         for line in handle:
             row = line.rstrip("\n").split("\t")
             feature_class, state = row[6], row[10]
@@ -41,7 +42,7 @@ def main(source: Path, target: Path) -> None:
     for (state, name), (_, _, latitude, longitude) in sorted(best.items()):
         writer.writerow([state, name, f"{latitude:.4f}", f"{longitude:.4f}"])
     # mtime=0 keeps the output byte-identical between builds.
-    target.write_bytes(gzip.compress(buffer.getvalue().encode(), 9, mtime=0))
+    target.write_bytes(gzip.compress(buffer.getvalue().encode(), 9, mtime=0))  # NOSONAR
     print(f"{len(best)} places written to {target}")
 
 

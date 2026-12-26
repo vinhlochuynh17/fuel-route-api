@@ -5,7 +5,7 @@ from decimal import Decimal
 from typing import Any
 
 import pytest
-from django.test import AsyncClient, override_settings
+from django.test import AsyncClient, Client, override_settings
 
 from apps.route.api.errors import HTTP_STATUS
 from apps.route.core.runtime import runtime
@@ -193,3 +193,8 @@ def test_stop_cost_comes_from_settings_not_the_request(loaded: FakeRouter) -> No
     assert len(fewest["stops"]) == 1
     # A new setting must not be answered from a plan cached under the old one.
     assert fewest["meta"]["cached"] is False
+
+
+@pytest.mark.parametrize("path", ["/healthz/live", "/healthz/ready", "/metrics"])
+def test_probes_and_metrics_only_answer_get(client: Client, path: str) -> None:
+    assert client.post(path).status_code == 405

@@ -58,7 +58,8 @@ addopts = "--strict-markers"
 
 [tool.coverage.run]
 branch = true
-source = ["apps", "common", "config"]
+# source_pkgs, not source: coverage.xml paths stay relative to the repository.
+source_pkgs = ["apps", "common", "config"]
 omit = ["*/migrations/*"]
 
 [tool.coverage.report]

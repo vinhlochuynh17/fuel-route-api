@@ -1,6 +1,7 @@
 """Settings, read from the environment."""
 
 import os
+import secrets
 from decimal import Decimal
 from pathlib import Path
 from typing import Any
@@ -36,11 +37,13 @@ SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "")
 if not SECRET_KEY:
     if not (DEBUG or env_bool("DJANGO_ALLOW_INSECURE_KEY")):
         raise RuntimeError("DJANGO_SECRET_KEY must be set when DJANGO_DEBUG is off")
-    SECRET_KEY = "insecure-local-development-key"  # noqa: S105
+    # Nothing signed outlives the process, so a new key on each start is enough.
+    SECRET_KEY = secrets.token_urlsafe(50)
 
 ALLOWED_HOSTS = os.environ.get("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
 INSTALLED_APPS = ["rest_framework", "apps.station", "apps.route"]
-MIDDLEWARE = [
+# No CSRF middleware: every endpoint is a read-only GET, with no cookies or logins.
+MIDDLEWARE = [  # NOSONAR
     "django.middleware.security.SecurityMiddleware",
     "django.middleware.gzip.GZipMiddleware",
     "common.middleware.RequestMiddleware",
