@@ -24,7 +24,9 @@ CMD ["pytest", "--cov"]
 
 # --- production ----------------------------------------------------------------
 FROM base AS prod
-RUN addgroup -S -g 10001 app && adduser -S -D -H -u 10001 -G app app \
+# Take OS security fixes released after the base image was built.
+RUN apk upgrade --no-cache \
+    && addgroup -S -g 10001 app && adduser -S -D -H -u 10001 -G app app \
     && pip uninstall -y pip > /dev/null 2>&1
 COPY --from=builder /opt/venv /opt/venv
 COPY manage.py ./
