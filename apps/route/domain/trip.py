@@ -84,12 +84,18 @@ def tank_candidates(found: list[tuple[float, Station]]) -> tuple[Candidate, list
     """The station that prices the first tank, and the candidates for the optimizer.
 
     The first tank is bought near the start, or priced at the first station met.
+    `found` is sorted by mile and then price, as `StationIndex.along` returns it.
     """
     stations = [Candidate(mile, station.price, station.public_id) for mile, station in found]
     near_start = [c for c in stations if c.mile <= START_AREA_MILES]
     origin = min(near_start, key=lambda c: c.price) if near_start else stations[0]
-    later = (c for c in stations if c.mile > START_AREA_MILES)
-    return origin, [Candidate(0.0, origin.price, origin.key), *later]
+    # The optimizer sees only route miles, so at each mile only the cheapest station can
+    # matter. It comes first, and dropping the rest halves the work.
+    later: dict[float, Candidate] = {}
+    for candidate in stations:
+        if candidate.mile > START_AREA_MILES:
+            later.setdefault(candidate.mile, candidate)
+    return origin, [Candidate(0.0, origin.price, origin.key), *later.values()]
 
 
 def _select(

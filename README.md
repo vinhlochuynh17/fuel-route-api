@@ -1,9 +1,10 @@
 # Fuel Route API
 
+[![CI](https://github.com/vinhlochuynh17/fuel-route-api/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vinhlochuynh17/fuel-route-api/actions/workflows/ci.yml)
+[![Quality gate](https://sonarcloud.io/api/project_badges/measure?project=vinhlochuynh17_fuel-route-api&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=vinhlochuynh17_fuel-route-api)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=vinhlochuynh17_fuel-route-api&metric=coverage)](https://sonarcloud.io/summary/new_code?id=vinhlochuynh17_fuel-route-api)
 ![Python 3.14](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)
 ![Django 6.1](https://img.shields.io/badge/django-6.1-092E20?logo=django&logoColor=white)
-![Coverage 96%](https://img.shields.io/badge/coverage-96%25-brightgreen)
-![Tests: 137 passing](https://img.shields.io/badge/tests-137%20passing-brightgreen)
 ![mypy strict](https://img.shields.io/badge/mypy-strict-blue)
 ![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-261230)
 ![Packages: uv](https://img.shields.io/badge/packages-uv-DE5FE9)
@@ -105,7 +106,7 @@ A [Postman collection](docs/postman_collection.json) has the demo routes and err
 
 ```bash
 make lint
-make test   # 96% coverage, CI fails below 85%
+make test   # CI fails below 85% coverage
 make bench  # optimizer against simpler algorithms, offline
 uv run pre-commit install
 ```
