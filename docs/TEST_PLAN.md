@@ -50,13 +50,6 @@ Tests need no network: routing is replaced by a fake. CI runs them against Postg
 | p95, new route | under 2 s, needs a self-hosted routing engine |
 | Station search and optimization | under 100 ms |
 
-Measured once by hand, on one local container with 20 concurrent clients and the rate limit raised:
-
-| Cached plan | Requests per second | p95 |
-|---|---|---|
-| Chicago to Denver | 238 | 122 ms |
-| New York to Los Angeles | 160 | 176 ms |
-
-The load generator ran on the same machine. New routes were not load tested.
+Results and how to measure them are in [performance](PERFORMANCE.md).
 
 Not yet automated: load testing.

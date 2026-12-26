@@ -57,12 +57,7 @@ def plan_fuel(
         # The optimizer works in price times miles, so convert dollars with mpg.
         stop_penalty=float(stop_cost * mpg),
     )
-    stops = []
-    for purchase in selection.purchases:
-        station = index.stations[purchase.candidate.key]
-        gallons = (Decimal(str(purchase.miles)) / mpg).quantize(Decimal("0.001"))
-        cost = (gallons * station.price).quantize(Decimal("0.01"))
-        stops.append(Stop(station, purchase.candidate.mile, gallons, cost))
+    stops = price_stops(selection.purchases, index, mpg)
     return FuelPlan(
         stops=stops,
         total_gallons=sum((stop.gallons for stop in stops), Decimal("0.000")),
@@ -70,6 +65,29 @@ def plan_fuel(
         corridor_miles=selection.corridor_miles,
         start_price_estimated=selection.start_price_estimated,
     )
+
+
+def price_stops(purchases: list[Purchase], index: StationIndex, mpg: Decimal) -> list[Stop]:
+    """Gallons and money for each purchase, rounded as they are reported."""
+    stops = []
+    for purchase in purchases:
+        station = index.stations[purchase.candidate.key]
+        gallons = (Decimal(str(purchase.miles)) / mpg).quantize(Decimal("0.001"))
+        cost = (gallons * station.price).quantize(Decimal("0.01"))
+        stops.append(Stop(station, purchase.candidate.mile, gallons, cost))
+    return stops
+
+
+def tank_candidates(found: list[tuple[float, Station]]) -> tuple[Candidate, list[Candidate]]:
+    """The station that prices the first tank, and the candidates for the optimizer.
+
+    The first tank is bought near the start, or priced at the first station met.
+    """
+    stations = [Candidate(mile, station.price, station.public_id) for mile, station in found]
+    near_start = [c for c in stations if c.mile <= START_AREA_MILES]
+    origin = min(near_start, key=lambda c: c.price) if near_start else stations[0]
+    later = (c for c in stations if c.mile > START_AREA_MILES)
+    return origin, [Candidate(0.0, origin.price, origin.key), *later]
 
 
 def _select(
@@ -85,25 +103,17 @@ def _select(
 
     reached = 0.0
     for corridor in CORRIDOR_MILES:
-        found = [
-            Candidate(mile, station.price, station.public_id)
-            for mile, station in index.along(samples, corridor)
-        ]
+        found = index.along(samples, corridor)
         if not found:
             continue
-        near_start = [c for c in found if c.mile <= START_AREA_MILES]
-        # The first tank is bought near the start, or priced at the first station met.
-        origin = min(near_start, key=lambda c: c.price) if near_start else found[0]
-        if not near_start and origin.mile > usable_range:
+        origin, candidates = tank_candidates(found)
+        estimated = origin.mile > START_AREA_MILES
+        if estimated and origin.mile > usable_range:
             continue
-        candidates = [
-            Candidate(0.0, origin.price, origin.key),
-            *(c for c in found if c.mile > START_AREA_MILES),
-        ]
         try:
             purchases = plan_purchases(candidates, total_miles, usable_range, stop_penalty)
         except NoStationInRangeError as error:
             reached = error.mile
             continue
-        return _Selection(purchases, corridor, start_price_estimated=not near_start)
+        return _Selection(purchases, corridor, start_price_estimated=estimated)
     raise NoStationError(f"No reachable station after mile {reached:.0f}")

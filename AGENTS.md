@@ -10,6 +10,7 @@ Read [docs/CONVENTIONS.md](docs/CONVENTIONS.md) before changing code, and [the s
 | Run | `make run` |
 | Lint and types | `make lint` |
 | Tests | `make test` |
+| Optimizer benchmark | `make bench` |
 
 ## Where to change things
 

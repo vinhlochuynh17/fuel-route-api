@@ -1,6 +1,6 @@
 export DJANGO_DEBUG ?= 1
 
-.PHONY: setup run lint test up down logs
+.PHONY: setup run lint test bench profile load up down logs
 
 setup:
 	uv sync
@@ -27,3 +27,13 @@ down:
 
 logs:
 	docker compose logs -f api
+
+bench:
+	uv run python scripts/benchmark_optimizer.py
+
+profile:
+	uv run python scripts/benchmark_optimizer.py --profile
+
+# Needs a running server with a raised rate limit: see docs/PERFORMANCE.md.
+load:
+	uv run --group perf locust -f load/locustfile.py --headless -u 20 -r 20 -t 60s --only-summary

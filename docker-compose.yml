@@ -12,6 +12,7 @@ x-app: &app
     REDIS_URL: redis://redis:6379/0
     OSRM_URL: ${OSRM_URL:-https://router.project-osrm.org}
     STOP_COST: ${STOP_COST:-5}
+    RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-120}
 
 services:
   db:

@@ -17,6 +17,7 @@ Give it a start and a finish in the USA. It returns the route, a map, cost-effec
 | Document | What it covers |
 |---|---|
 | [System design](docs/SYSTEM_DESIGN.md) | Requirements, capacity, API, database, algorithm, scaling, trade-offs |
+| [Performance](docs/PERFORMANCE.md) | Optimizer benchmark, time per step, load test |
 | [Test plan](docs/TEST_PLAN.md) | What is tested, manual checks, performance targets |
 | [Conventions](docs/CONVENTIONS.md) | API, error codes, database, code, commits, operations |
 | [Agent guide](AGENTS.md) | Commands and change map for AI coding agents |
@@ -105,6 +106,7 @@ A [Postman collection](docs/postman_collection.json) has the demo routes and err
 ```bash
 make lint
 make test   # 96% coverage, CI fails below 85%
+make bench  # optimizer against simpler algorithms, offline
 uv run pre-commit install
 ```
 
