@@ -28,9 +28,24 @@ cp .env.example .env   # set real values
 docker compose up --build -d --wait api
 ```
 
-Prices: put your price list at `data/fuel-prices.csv` before starting. It is not part of this repository; without it, made-up sample prices are loaded.
-
 Or without Docker (SQLite and an in-process cache): `make setup`, then `make run`.
+
+### Fuel prices
+
+Prices come from a file, not a live API: this version is built around a supplied price list, and loading it ahead of time means a plan request makes no price lookup. Other price sources are [designed](docs/SYSTEM_DESIGN.md) but not built.
+
+Put the list at `data/fuel-prices.csv` before starting. It is not part of this repository; without it, made-up sample prices are loaded. It is a UTF-8 CSV with a header row:
+
+| Column | Value |
+|---|---|
+| `OPIS Truckstop ID` | Positive integer. Rows sharing an ID are one station, priced at their median |
+| `Truckstop Name` | Up to 100 characters |
+| `Address` | Up to 150 characters |
+| `City` | City name, used to locate the station |
+| `State` | Two-letter code |
+| `Retail Price` | USD per gallon, above 0 |
+
+Other columns are ignored. Rows outside the USA, with invalid values or with an unknown city are skipped and counted. Load another file with `uv run python manage.py load_fuel_prices path/to/file.csv`.
 
 ## API
 
