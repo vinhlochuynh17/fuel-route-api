@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+# Secrets and local settings. Only the example is committed.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/
+*.sqlite3
+*.log
+.coverage
+coverage.xml
+junit.xml
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.idea/
+# Price lists are supplied separately. Only the made-up sample is committed.
+/fuel-prices*.csv
+/data/fuel-prices.csv

@@ -1,0 +1,250 @@
+{
+  "info": {
+    "name": "Fuel Route API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Chicago to Denver",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-plan?start=Chicago,IL&finish=Denver,CO",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-plan"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Chicago,IL"
+            },
+            {
+              "key": "finish",
+              "value": "Denver,CO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "New York to Los Angeles",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-plan?start=New York,NY&finish=Los Angeles,CA",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-plan"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "New York,NY"
+            },
+            {
+              "key": "finish",
+              "value": "Los Angeles,CA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Seattle to Miami",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-plan?start=Seattle,WA&finish=Miami,FL",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-plan"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Seattle,WA"
+            },
+            {
+              "key": "finish",
+              "value": "Miami,FL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Map: New York to Los Angeles",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-map?start=New York,NY&finish=Los Angeles,CA",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-map"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "New York,NY"
+            },
+            {
+              "key": "finish",
+              "value": "Los Angeles,CA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Error: unknown place",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-plan?start=Qqqqzzz,IL&finish=Denver,CO",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-plan"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Qqqqzzz,IL"
+            },
+            {
+              "key": "finish",
+              "value": "Denver,CO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Error: city without state",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-plan?start=Chicago&finish=Denver,CO",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-plan"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Chicago"
+            },
+            {
+              "key": "finish",
+              "value": "Denver,CO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Error: outside the USA",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-plan?start=Toronto,ON&finish=Denver,CO",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-plan"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Toronto,ON"
+            },
+            {
+              "key": "finish",
+              "value": "Denver,CO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Error: invalid mpg",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/route/get-plan?start=Chicago,IL&finish=Denver,CO&mpg=0",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            "get-plan"
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Chicago,IL"
+            },
+            {
+              "key": "finish",
+              "value": "Denver,CO"
+            },
+            {
+              "key": "mpg",
+              "value": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Ready",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/healthz/ready",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "healthz",
+            "ready"
+          ]
+        }
+      }
+    }
+  ]
+}

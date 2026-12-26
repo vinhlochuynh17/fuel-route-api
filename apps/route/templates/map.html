@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuel route</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <style>
+    html, body { height: 100%; margin: 0; font: 14px system-ui, sans-serif; }
+    body { display: flex; flex-direction: column; }
+    #summary { padding: 8px 12px; }
+    #map { flex: 1; }
+  </style>
+</head>
+<body>
+  <div id="summary"></div>
+  <div id="map"></div>
+  {{ plan|json_script:"plan" }}
+  <script>
+    const plan = JSON.parse(document.getElementById("plan").textContent);
+    const escapeHtml = (text) => {
+      const node = document.createElement("div");
+      node.textContent = text;
+      return node.innerHTML;
+    };
+    document.getElementById("summary").textContent =
+      `${plan.distance_miles} miles · ${plan.total_gallons} gal · ` +
+      `$${plan.total_cost} · ${plan.stops.length} fuel stops`;
+    const map = L.map("map");
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      { attribution: "© OpenStreetMap contributors" }).addTo(map);
+    const line = L.geoJSON(plan.route).addTo(map);
+    map.fitBounds(line.getBounds(), { padding: [30, 30] });
+    plan.stops.forEach((stop, i) => L.marker([stop.latitude, stop.longitude]).addTo(map)
+      .bindTooltip(String(i + 1), { permanent: true, direction: "top" })
+      .bindPopup(`<b>${i + 1}. ${escapeHtml(stop.station_name)}</b><br>` +
+        `${escapeHtml(stop.city)}, ${escapeHtml(stop.state_code)}<br>` +
+        `$${stop.price_per_gallon}/gal · ${stop.gallons} gal · $${stop.cost}`));
+  </script>
+</body>
+</html>

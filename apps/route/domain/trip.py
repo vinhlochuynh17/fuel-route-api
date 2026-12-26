@@ -1,0 +1,109 @@
+"""Turn a route and a price snapshot into fuel stops and their cost."""
+
+from dataclasses import dataclass
+from decimal import Decimal
+
+from apps.route.domain.errors import NoStationError
+from apps.route.domain.optimizer import Candidate, NoStationInRangeError, Purchase, plan_purchases
+from apps.station.stations import Station, StationIndex
+from common.geo.geometry import Point
+
+# Station positions are city centres, so plan with a margin below the real range.
+RANGE_MARGIN = 0.96
+# Search close to the route first, and wider only if that leaves a gap.
+CORRIDOR_MILES = (10, 25)
+START_AREA_MILES = 10.0
+
+
+@dataclass(frozen=True, slots=True)
+class Stop:
+    station: Station
+    route_mile: float
+    gallons: Decimal
+    cost: Decimal
+
+
+@dataclass(frozen=True, slots=True)
+class FuelPlan:
+    stops: list[Stop]
+    total_gallons: Decimal
+    total_cost: Decimal
+    corridor_miles: int
+    start_price_estimated: bool
+
+
+@dataclass(frozen=True, slots=True)
+class _Selection:
+    purchases: list[Purchase]
+    corridor_miles: int
+    start_price_estimated: bool
+
+
+def plan_fuel(
+    samples: list[tuple[float, Point]],
+    total_miles: float,
+    index: StationIndex,
+    *,
+    range_miles: int,
+    mpg: Decimal,
+    stop_cost: Decimal,
+) -> FuelPlan:
+    """Fuel stops for a route given as (route mile, point) samples."""
+    selection = _select(
+        samples,
+        total_miles,
+        index,
+        usable_range=range_miles * RANGE_MARGIN,
+        # The optimizer works in price times miles, so convert dollars with mpg.
+        stop_penalty=float(stop_cost * mpg),
+    )
+    stops = []
+    for purchase in selection.purchases:
+        station = index.stations[purchase.candidate.key]
+        gallons = (Decimal(str(purchase.miles)) / mpg).quantize(Decimal("0.001"))
+        cost = (gallons * station.price).quantize(Decimal("0.01"))
+        stops.append(Stop(station, purchase.candidate.mile, gallons, cost))
+    return FuelPlan(
+        stops=stops,
+        total_gallons=sum((stop.gallons for stop in stops), Decimal("0.000")),
+        total_cost=sum((stop.cost for stop in stops), Decimal("0.00")),
+        corridor_miles=selection.corridor_miles,
+        start_price_estimated=selection.start_price_estimated,
+    )
+
+
+def _select(
+    samples: list[tuple[float, Point]],
+    total_miles: float,
+    index: StationIndex,
+    *,
+    usable_range: float,
+    stop_penalty: float,
+) -> _Selection:
+    if total_miles <= 0:
+        return _Selection([], CORRIDOR_MILES[0], start_price_estimated=False)
+
+    reached = 0.0
+    for corridor in CORRIDOR_MILES:
+        found = [
+            Candidate(mile, station.price, station.public_id)
+            for mile, station in index.along(samples, corridor)
+        ]
+        if not found:
+            continue
+        near_start = [c for c in found if c.mile <= START_AREA_MILES]
+        # The first tank is bought near the start, or priced at the first station met.
+        origin = min(near_start, key=lambda c: c.price) if near_start else found[0]
+        if not near_start and origin.mile > usable_range:
+            continue
+        candidates = [
+            Candidate(0.0, origin.price, origin.key),
+            *(c for c in found if c.mile > START_AREA_MILES),
+        ]
+        try:
+            purchases = plan_purchases(candidates, total_miles, usable_range, stop_penalty)
+        except NoStationInRangeError as error:
+            reached = error.mile
+            continue
+        return _Selection(purchases, corridor, start_price_estimated=not near_start)
+    raise NoStationError(f"No reachable station after mile {reached:.0f}")

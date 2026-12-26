@@ -1,0 +1,14 @@
+*
+!pyproject.toml
+!uv.lock
+!manage.py
+!common
+!config
+!apps
+!data
+!scripts
+!tests
+!docs
+!README.md
+**/__pycache__
+**/*.pyc

@@ -1,0 +1,64 @@
+name: fuel-route
+
+x-app: &app
+  build:
+    context: .
+    target: prod
+  image: fuel-route-api:local
+  environment:
+    DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:-local-only-change-me}
+    DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,api
+    DATABASE_URL: postgres://fuel:${POSTGRES_PASSWORD:-local-only}@db:5432/fuel
+    REDIS_URL: redis://redis:6379/0
+    OSRM_URL: ${OSRM_URL:-https://router.project-osrm.org}
+    STOP_COST: ${STOP_COST:-5}
+
+services:
+  db:
+    image: ${POSTGRES_IMAGE:-postgres:16-alpine}
+    environment:
+      POSTGRES_DB: fuel
+      POSTGRES_USER: fuel
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-only}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "fuel", "-d", "fuel"]
+      interval: 3s
+      retries: 20
+
+  redis:
+    image: ${REDIS_IMAGE:-redis:7-alpine}
+    command: ["redis-server", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      retries: 20
+
+  # One-shot: schema and price data, before the API starts.
+  migrate:
+    <<: *app
+    command: ["sh", "-c", "python manage.py migrate --noinput && python manage.py load_fuel_prices"]
+    healthcheck:
+      disable: true
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    <<: *app
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 30s
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+
+volumes:
+  db-data:

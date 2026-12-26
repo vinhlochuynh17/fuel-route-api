@@ -1,0 +1,2457 @@
+OPIS Truckstop ID,Truckstop Name,Address,City,State,Rack ID,Retail Price
+900001,Sample Stop 1,Sample Road,Billingsley,AL,0,2.988
+900002,Sample Stop 2,Sample Road,Borden Wheeler Springs,AL,0,3.986
+900003,Sample Stop 3,Sample Road,Boykin,AL,0,3.869
+900004,Sample Stop 4,Sample Road,Carpenter,AL,0,3.157
+900005,Sample Stop 5,Sample Road,Coxheath,AL,0,3.494
+900006,Sample Stop 6,Sample Road,Echo,AL,0,3.429
+900007,Sample Stop 7,Sample Road,Forkland,AL,0,3.712
+900008,Sample Stop 8,Sample Road,Gordo,AL,0,3.904
+900009,Sample Stop 9,Sample Road,Guinn Cross Roads,AL,0,2.931
+900010,Sample Stop 10,Sample Road,Gulf Highlands,AL,0,2.840
+900011,Sample Stop 11,Sample Road,Heiberger,AL,0,3.970
+900012,Sample Stop 12,Sample Road,Hinton,AL,0,3.406
+900013,Sample Stop 13,Sample Road,Jackson,AL,0,3.867
+900014,Sample Stop 14,Sample Road,Kid,AL,0,2.803
+900015,Sample Stop 15,Sample Road,Kirbytown,AL,0,3.424
+900016,Sample Stop 16,Sample Road,Lee,AL,0,3.810
+900017,Sample Stop 17,Sample Road,Manchester,AL,0,3.120
+900018,Sample Stop 18,Sample Road,Meadville,AL,0,4.123
+900019,Sample Stop 19,Sample Road,Midway,AL,0,4.062
+900020,Sample Stop 20,Sample Road,Monroeville,AL,0,2.843
+900021,Sample Stop 21,Sample Road,Moulton,AL,0,2.836
+900022,Sample Stop 22,Sample Road,Mount Willing,AL,0,3.558
+900023,Sample Stop 23,Sample Road,North Alabama Junction,AL,0,4.115
+900024,Sample Stop 24,Sample Road,Shreve,AL,0,3.334
+900025,Sample Stop 25,Sample Road,Simmsville,AL,0,3.103
+900026,Sample Stop 26,Sample Road,Smelley,AL,0,3.391
+900027,Sample Stop 27,Sample Road,The Bottle,AL,0,2.841
+900028,Sample Stop 28,Sample Road,Valhermoso Springs,AL,0,3.110
+900029,Sample Stop 29,Sample Road,Wallstown,AL,0,3.413
+900030,Sample Stop 30,Sample Road,Wayside,AL,0,3.494
+900031,Sample Stop 31,Sample Road,Wedowee,AL,0,3.126
+900032,Sample Stop 32,Sample Road,Williams,AL,0,3.123
+900033,Sample Stop 33,Sample Road,Alf,AR,0,3.106
+900034,Sample Stop 34,Sample Road,Alpena,AR,0,3.443
+900035,Sample Stop 35,Sample Road,Alpha,AR,0,3.206
+900036,Sample Stop 36,Sample Road,Archey Valley,AR,0,2.830
+900037,Sample Stop 37,Sample Road,Bozarth Historical,AR,0,3.973
+900038,Sample Stop 38,Sample Road,Brainerd Historical,AR,0,3.579
+900039,Sample Stop 39,Sample Road,Bredlow Corner,AR,0,3.699
+900040,Sample Stop 40,Sample Road,Broad,AR,0,3.060
+900041,Sample Stop 41,Sample Road,Cherokee Village,AR,0,4.190
+900042,Sample Stop 42,Sample Road,Davidson,AR,0,4.004
+900043,Sample Stop 43,Sample Road,Edmondson,AR,0,2.969
+900044,Sample Stop 44,Sample Road,Elizabeth,AR,0,3.266
+900045,Sample Stop 45,Sample Road,Kingtown,AR,0,3.810
+900046,Sample Stop 46,Sample Road,Maddox,AR,0,3.796
+900047,Sample Stop 47,Sample Road,Mitchellville,AR,0,4.111
+900048,Sample Stop 48,Sample Road,Mixon,AR,0,3.391
+900049,Sample Stop 49,Sample Road,Montrose,AR,0,3.962
+900050,Sample Stop 50,Sample Road,Native Historical,AR,0,3.738
+900051,Sample Stop 51,Sample Road,North Stuttgart,AR,0,3.225
+900052,Sample Stop 52,Sample Road,Oakhurst Historical,AR,0,3.623
+900053,Sample Stop 53,Sample Road,Pinetree,AR,0,4.035
+900054,Sample Stop 54,Sample Road,Prim,AR,0,3.985
+900055,Sample Stop 55,Sample Road,Rambo Riviera,AR,0,3.507
+900056,Sample Stop 56,Sample Road,Rosetta,AR,0,3.625
+900057,Sample Stop 57,Sample Road,Running Lake Historical,AR,0,2.848
+900058,Sample Stop 58,Sample Road,Sandtown Historical,AR,0,3.140
+900059,Sample Stop 59,Sample Road,Sandy Land,AR,0,3.916
+900060,Sample Stop 60,Sample Road,Summit,AR,0,3.380
+900061,Sample Stop 61,Sample Road,Sylverino,AR,0,3.042
+900062,Sample Stop 62,Sample Road,Township Of Boston,AR,0,3.568
+900063,Sample Stop 63,Sample Road,Township Of El Paso,AR,0,3.784
+900064,Sample Stop 64,Sample Road,Township Of Fairplay,AR,0,3.744
+900065,Sample Stop 65,Sample Road,Township Of Francure,AR,0,3.325
+900066,Sample Stop 66,Sample Road,Township Of Magness,AR,0,3.415
+900067,Sample Stop 67,Sample Road,Township Of Smith,AR,0,3.512
+900068,Sample Stop 68,Sample Road,Township Of West Oak Bluff,AR,0,3.890
+900069,Sample Stop 69,Sample Road,Wakefield Historical,AR,0,3.529
+900070,Sample Stop 70,Sample Road,Waldo,AR,0,3.351
+900071,Sample Stop 71,Sample Road,West Ridge,AR,0,3.486
+900072,Sample Stop 72,Sample Road,Aguila,AZ,0,2.841
+900073,Sample Stop 73,Sample Road,Angell,AZ,0,2.861
+900074,Sample Stop 74,Sample Road,Aponi Vi,AZ,0,3.785
+900075,Sample Stop 75,Sample Road,Apron Crossing,AZ,0,4.176
+900076,Sample Stop 76,Sample Road,Arnold Place,AZ,0,3.630
+900077,Sample Stop 77,Sample Road,Arntz,AZ,0,3.351
+900078,Sample Stop 78,Sample Road,Bellemont,AZ,0,3.038
+900079,Sample Stop 79,Sample Road,Big Reef Mill,AZ,0,3.503
+900080,Sample Stop 80,Sample Road,Black Falls Crossing,AZ,0,4.175
+900081,Sample Stop 81,Sample Road,Blue Gap,AZ,0,3.879
+900082,Sample Stop 82,Sample Road,Bonita,AZ,0,3.555
+900083,Sample Stop 83,Sample Road,Calva,AZ,0,4.004
+900084,Sample Stop 84,Sample Road,Cazador,AZ,0,3.125
+900085,Sample Stop 85,Sample Road,Cedar Creek,AZ,0,3.519
+900086,Sample Stop 86,Sample Road,Centennial Park,AZ,0,4.133
+900087,Sample Stop 87,Sample Road,Chiulikam,AZ,0,3.609
+900088,Sample Stop 88,Sample Road,City Of Lake Havasu City,AZ,0,3.443
+900089,Sample Stop 89,Sample Road,Concho,AZ,0,3.177
+900090,Sample Stop 90,Sample Road,Cow Springs,AZ,0,3.567
+900091,Sample Stop 91,Sample Road,Cutter,AZ,0,4.140
+900092,Sample Stop 92,Sample Road,Cyclopic,AZ,0,2.808
+900093,Sample Stop 93,Sample Road,Del Muerto,AZ,0,3.897
+900094,Sample Stop 94,Sample Road,Dos Cabezas,AZ,0,3.949
+900095,Sample Stop 95,Sample Road,Eds Camp,AZ,0,4.041
+900096,Sample Stop 96,Sample Road,Engesser Junction,AZ,0,3.837
+900097,Sample Stop 97,Sample Road,Fordville,AZ,0,3.933
+900098,Sample Stop 98,Sample Road,Fredonia,AZ,0,3.526
+900099,Sample Stop 99,Sample Road,Ganado,AZ,0,3.586
+900100,Sample Stop 100,Sample Road,Gold Camp,AZ,0,3.397
+900101,Sample Stop 101,Sample Road,Grasshopper,AZ,0,2.879
+900102,Sample Stop 102,Sample Road,Greer,AZ,0,4.018
+900103,Sample Stop 103,Sample Road,Gu Vo,AZ,0,3.598
+900104,Sample Stop 104,Sample Road,Harqua,AZ,0,3.080
+900105,Sample Stop 105,Sample Road,Harshaw Townsite,AZ,0,3.507
+900106,Sample Stop 106,Sample Road,Heber,AZ,0,3.479
+900107,Sample Stop 107,Sample Road,Hereford,AZ,0,3.300
+900108,Sample Stop 108,Sample Road,Jeddito,AZ,0,3.285
+900109,Sample Stop 109,Sample Road,Johnson,AZ,0,3.554
+900110,Sample Stop 110,Sample Road,Jones Crossing,AZ,0,3.673
+900111,Sample Stop 111,Sample Road,Kim,AZ,0,3.657
+900112,Sample Stop 112,Sample Road,Ko Vaya,AZ,0,3.441
+900113,Sample Stop 113,Sample Road,La Paz Valley,AZ,0,2.839
+900114,Sample Stop 114,Sample Road,Liberty,AZ,0,3.121
+900115,Sample Stop 115,Sample Road,Ligurta,AZ,0,3.048
+900116,Sample Stop 116,Sample Road,Meath Historical,AZ,0,3.618
+900117,Sample Stop 117,Sample Road,Navajo,AZ,0,4.005
+900118,Sample Stop 118,Sample Road,Navajo Mountain Mission,AZ,0,3.918
+900119,Sample Stop 119,Sample Road,Oak Grove,AZ,0,3.916
+900120,Sample Stop 120,Sample Road,Oljato Monument Valley,AZ,0,3.943
+900121,Sample Stop 121,Sample Road,One Mile,AZ,0,3.157
+900122,Sample Stop 122,Sample Road,Oro Blanco,AZ,0,3.978
+900123,Sample Stop 123,Sample Road,Pepperwood,AZ,0,3.742
+900124,Sample Stop 124,Sample Road,Pinion Pines,AZ,0,2.917
+900125,Sample Stop 125,Sample Road,Poston,AZ,0,2.823
+900126,Sample Stop 126,Sample Road,Prescott Pines Mobile Home Resort,AZ,0,2.820
+900127,Sample Stop 127,Sample Road,Punkin Center,AZ,0,3.858
+900128,Sample Stop 128,Sample Road,Quitobaquito,AZ,0,3.149
+900129,Sample Stop 129,Sample Road,Robbers Roost,AZ,0,2.953
+900130,Sample Stop 130,Sample Road,Robles Junction,AZ,0,3.675
+900131,Sample Stop 131,Sample Road,Salome,AZ,0,3.282
+900132,Sample Stop 132,Sample Road,San Agustin,AZ,0,2.897
+900133,Sample Stop 133,Sample Road,Seligman,AZ,0,3.023
+900134,Sample Stop 134,Sample Road,Shaotkam,AZ,0,3.538
+900135,Sample Stop 135,Sample Road,Signal,AZ,0,3.035
+900136,Sample Stop 136,Sample Road,Snowflake,AZ,0,3.182
+900137,Sample Stop 137,Sample Road,Spur Cross,AZ,0,3.796
+900138,Sample Stop 138,Sample Road,Sundown Mobile Home Park,AZ,0,3.437
+900139,Sample Stop 139,Sample Road,Supai,AZ,0,3.251
+900140,Sample Stop 140,Sample Road,Tanque,AZ,0,3.463
+900141,Sample Stop 141,Sample Road,Tartron,AZ,0,2.833
+900142,Sample Stop 142,Sample Road,Tin House,AZ,0,3.341
+900143,Sample Stop 143,Sample Road,Tonto Hills Subdivision,AZ,0,3.389
+900144,Sample Stop 144,Sample Road,Totacon,AZ,0,3.063
+900145,Sample Stop 145,Sample Road,Truxton,AZ,0,2.952
+900146,Sample Stop 146,Sample Road,Tuweep,AZ,0,4.060
+900147,Sample Stop 147,Sample Road,Vail,AZ,0,3.514
+900148,Sample Stop 148,Sample Road,Vaiva Vo,AZ,0,3.093
+900149,Sample Stop 149,Sample Road,Valle,AZ,0,3.648
+900150,Sample Stop 150,Sample Road,Vista Encantada,AZ,0,3.944
+900151,Sample Stop 151,Sample Road,Willow Springs,AZ,0,2.829
+900152,Sample Stop 152,Sample Road,Wymola,AZ,0,2.825
+900153,Sample Stop 153,Sample Road,Ambrose,CA,0,3.005
+900154,Sample Stop 154,Sample Road,Annapolis,CA,0,3.806
+900155,Sample Stop 155,Sample Road,Arguello,CA,0,3.024
+900156,Sample Stop 156,Sample Road,Armona,CA,0,3.786
+900157,Sample Stop 157,Sample Road,Arnold Heights,CA,0,3.749
+900158,Sample Stop 158,Sample Road,Ashford Junction,CA,0,3.563
+900159,Sample Stop 159,Sample Road,Azure Vista,CA,0,3.109
+900160,Sample Stop 160,Sample Road,Bahia,CA,0,4.166
+900161,Sample Stop 161,Sample Road,Balch Camp,CA,0,3.917
+900162,Sample Stop 162,Sample Road,Barrett Junction,CA,0,3.523
+900163,Sample Stop 163,Sample Road,Beveridge,CA,0,3.112
+900164,Sample Stop 164,Sample Road,Bodega Bay,CA,0,3.708
+900165,Sample Stop 165,Sample Road,Bombay,CA,0,3.353
+900166,Sample Stop 166,Sample Road,Boulder Park,CA,0,3.606
+900167,Sample Stop 167,Sample Road,Bradys,CA,0,3.250
+900168,Sample Stop 168,Sample Road,Brea,CA,0,3.683
+900169,Sample Stop 169,Sample Road,Buckeye Flat Historical,CA,0,2.882
+900170,Sample Stop 170,Sample Road,Cadenasso,CA,0,3.218
+900171,Sample Stop 171,Sample Road,Cadiz,CA,0,4.155
+900172,Sample Stop 172,Sample Road,Camp Pendleton North,CA,0,4.026
+900173,Sample Stop 173,Sample Road,Canby Cross,CA,0,3.229
+900174,Sample Stop 174,Sample Road,Capetown,CA,0,4.002
+900175,Sample Stop 175,Sample Road,Castle Rock Springs,CA,0,3.235
+900176,Sample Stop 176,Sample Road,Chemurgic,CA,0,4.115
+900177,Sample Stop 177,Sample Road,Cholame,CA,0,3.841
+900178,Sample Stop 178,Sample Road,City Of Calexico,CA,0,3.383
+900179,Sample Stop 179,Sample Road,Coffee Creek,CA,0,3.153
+900180,Sample Stop 180,Sample Road,Coolidge Springs,CA,0,2.812
+900181,Sample Stop 181,Sample Road,Cushenbury,CA,0,4.030
+900182,Sample Stop 182,Sample Road,Dana,CA,0,2.853
+900183,Sample Stop 183,Sample Road,Davis Creek,CA,0,3.947
+900184,Sample Stop 184,Sample Road,Dawson Place,CA,0,4.147
+900185,Sample Stop 185,Sample Road,Deep Springs,CA,0,3.598
+900186,Sample Stop 186,Sample Road,Delmonico Place,CA,0,3.040
+900187,Sample Stop 187,Sample Road,Dumont Historical,CA,0,4.015
+900188,Sample Stop 188,Sample Road,Eagle Mountain,CA,0,4.163
+900189,Sample Stop 189,Sample Road,East Colusa,CA,0,3.786
+900190,Sample Stop 190,Sample Road,East Quincy,CA,0,3.512
+900191,Sample Stop 191,Sample Road,Eder,CA,0,3.329
+900192,Sample Stop 192,Sample Road,Elora,CA,0,3.286
+900193,Sample Stop 193,Sample Road,Evans Place,CA,0,3.088
+900194,Sample Stop 194,Sample Road,Fep Historical,CA,0,3.744
+900195,Sample Stop 195,Sample Road,Fort Piute Historical,CA,0,3.406
+900196,Sample Stop 196,Sample Road,Fouts Springs,CA,0,3.072
+900197,Sample Stop 197,Sample Road,Friend Place,CA,0,2.946
+900198,Sample Stop 198,Sample Road,Gilta Historical,CA,0,3.732
+900199,Sample Stop 199,Sample Road,Golden Hills,CA,0,3.215
+900200,Sample Stop 200,Sample Road,Gordon,CA,0,3.500
+900201,Sample Stop 201,Sample Road,Grant,CA,0,3.255
+900202,Sample Stop 202,Sample Road,Greentree East,CA,0,4.020
+900203,Sample Stop 203,Sample Road,Hamburg Farms,CA,0,4.060
+900204,Sample Stop 204,Sample Road,Harvard,CA,0,2.825
+900205,Sample Stop 205,Sample Road,Hathaway Place,CA,0,3.081
+900206,Sample Stop 206,Sample Road,Hawley,CA,0,3.259
+900207,Sample Stop 207,Sample Road,Henryford Historical,CA,0,4.182
+900208,Sample Stop 208,Sample Road,Holcomb Village,CA,0,3.896
+900209,Sample Stop 209,Sample Road,Hoskin,CA,0,3.275
+900210,Sample Stop 210,Sample Road,Howell Place,CA,0,3.098
+900211,Sample Stop 211,Sample Road,Hyperion Historical,CA,0,3.744
+900212,Sample Stop 212,Sample Road,Inperial Gables,CA,0,3.973
+900213,Sample Stop 213,Sample Road,Iowa City,CA,0,4.105
+900214,Sample Stop 214,Sample Road,Jasmin,CA,0,3.281
+900215,Sample Stop 215,Sample Road,Jupiter,CA,0,4.035
+900216,Sample Stop 216,Sample Road,Kanawyers,CA,0,3.762
+900217,Sample Stop 217,Sample Road,Karlo,CA,0,3.478
+900218,Sample Stop 218,Sample Road,Kern Lake,CA,0,4.180
+900219,Sample Stop 219,Sample Road,Lake Mary,CA,0,3.128
+900220,Sample Stop 220,Sample Road,Lake Nacimiento,CA,0,3.816
+900221,Sample Stop 221,Sample Road,Lakeview Mobile Home Park,CA,0,2.919
+900222,Sample Stop 222,Sample Road,Las Cantilles,CA,0,3.038
+900223,Sample Stop 223,Sample Road,Leadfield,CA,0,4.075
+900224,Sample Stop 224,Sample Road,Lockhart,CA,0,3.098
+900225,Sample Stop 225,Sample Road,Longview,CA,0,3.863
+900226,Sample Stop 226,Sample Road,Lonoak,CA,0,3.640
+900227,Sample Stop 227,Sample Road,Lookout City Historical,CA,0,3.978
+900228,Sample Stop 228,Sample Road,Loope,CA,0,3.315
+900229,Sample Stop 229,Sample Road,Lost Hills,CA,0,3.276
+900230,Sample Stop 230,Sample Road,Madera West,CA,0,3.208
+900231,Sample Stop 231,Sample Road,Manzanita Lake,CA,0,4.014
+900232,Sample Stop 232,Sample Road,Maple Grove,CA,0,3.646
+900233,Sample Stop 233,Sample Road,Mascorini Place,CA,0,4.136
+900234,Sample Stop 234,Sample Road,Mendenhall Springs,CA,0,4.042
+900235,Sample Stop 235,Sample Road,Mendocino,CA,0,2.989
+900236,Sample Stop 236,Sample Road,Merced Falls,CA,0,3.572
+900237,Sample Stop 237,Sample Road,Mesa Camp,CA,0,2.946
+900238,Sample Stop 238,Sample Road,Midland,CA,0,2.855
+900239,Sample Stop 239,Sample Road,Milligan,CA,0,2.902
+900240,Sample Stop 240,Sample Road,Mission Canyon,CA,0,4.013
+900241,Sample Stop 241,Sample Road,Mono City,CA,0,3.903
+900242,Sample Stop 242,Sample Road,Morrison,CA,0,3.960
+900243,Sample Stop 243,Sample Road,Mother Lode Acres,CA,0,3.277
+900244,Sample Stop 244,Sample Road,New Cuyama,CA,0,3.661
+900245,Sample Stop 245,Sample Road,Nicasio,CA,0,3.895
+900246,Sample Stop 246,Sample Road,Niland,CA,0,3.329
+900247,Sample Stop 247,Sample Road,North Coastal,CA,0,3.599
+900248,Sample Stop 248,Sample Road,Notleys Landing,CA,0,3.113
+900249,Sample Stop 249,Sample Road,Oak Ridge Mobile Estates,CA,0,2.914
+900250,Sample Stop 250,Sample Road,Ogilby,CA,0,3.173
+900251,Sample Stop 251,Sample Road,Oilfields,CA,0,4.047
+900252,Sample Stop 252,Sample Road,Ono,CA,0,3.590
+900253,Sample Stop 253,Sample Road,Palos Verdes,CA,0,4.095
+900254,Sample Stop 254,Sample Road,Penoyar,CA,0,3.441
+900255,Sample Stop 255,Sample Road,Pinto Wye,CA,0,3.188
+900256,Sample Stop 256,Sample Road,Pizona,CA,0,3.902
+900257,Sample Stop 257,Sample Road,Plaskett,CA,0,3.959
+900258,Sample Stop 258,Sample Road,Point Arena,CA,0,2.817
+900259,Sample Stop 259,Sample Road,Ponderosa Basin,CA,0,3.739
+900260,Sample Stop 260,Sample Road,Port San Luis,CA,0,2.928
+900261,Sample Stop 261,Sample Road,Rapetti Historical,CA,0,2.961
+900262,Sample Stop 262,Sample Road,Ravenswood,CA,0,4.039
+900263,Sample Stop 263,Sample Road,Ridge,CA,0,2.856
+900264,Sample Stop 264,Sample Road,Rinckel,CA,0,3.135
+900265,Sample Stop 265,Sample Road,Rocky Hill,CA,0,4.183
+900266,Sample Stop 266,Sample Road,Ryan,CA,0,3.389
+900267,Sample Stop 267,Sample Road,Sacate,CA,0,2.962
+900268,Sample Stop 268,Sample Road,Scotts Flat,CA,0,3.034
+900269,Sample Stop 269,Sample Road,Scotty Place,CA,0,3.138
+900270,Sample Stop 270,Sample Road,Seal Cove,CA,0,3.842
+900271,Sample Stop 271,Sample Road,Smith River Gasquet,CA,0,2.944
+900272,Sample Stop 272,Sample Road,Snow Creek,CA,0,4.075
+900273,Sample Stop 273,Sample Road,Springville Johnsondale,CA,0,3.330
+900274,Sample Stop 274,Sample Road,Squaw Hill,CA,0,4.158
+900275,Sample Stop 275,Sample Road,Stedman,CA,0,4.073
+900276,Sample Stop 276,Sample Road,Stirling City,CA,0,3.212
+900277,Sample Stop 277,Sample Road,Sycamore Cove,CA,0,3.155
+900278,Sample Stop 278,Sample Road,Tatlatunne Historical,CA,0,3.468
+900279,Sample Stop 279,Sample Road,Terminous,CA,0,2.940
+900280,Sample Stop 280,Sample Road,Three Arch Bay,CA,0,3.713
+900281,Sample Stop 281,Sample Road,Twain Harte Tuolumne City,CA,0,2.855
+900282,Sample Stop 282,Sample Road,Westend,CA,0,2.815
+900283,Sample Stop 283,Sample Road,Westwood Junction,CA,0,4.176
+900284,Sample Stop 284,Sample Road,Wheeler,CA,0,3.214
+900285,Sample Stop 285,Sample Road,Wofford Heights,CA,0,3.635
+900286,Sample Stop 286,Sample Road,Zzyzx,CA,0,3.430
+900287,Sample Stop 287,Sample Road,Akin,CO,0,3.239
+900288,Sample Stop 288,Sample Road,Alamosa,CO,0,2.888
+900289,Sample Stop 289,Sample Road,Baldwin,CO,0,4.079
+900290,Sample Stop 290,Sample Road,Barr Lake,CO,0,4.158
+900291,Sample Stop 291,Sample Road,Bear River Historical,CO,0,4.158
+900292,Sample Stop 292,Sample Road,Bijou,CO,0,2.956
+900293,Sample Stop 293,Sample Road,Bonita,CO,0,3.101
+900294,Sample Stop 294,Sample Road,Bristol,CO,0,3.665
+900295,Sample Stop 295,Sample Road,Buford,CO,0,4.172
+900296,Sample Stop 296,Sample Road,Cahone,CO,0,3.560
+900297,Sample Stop 297,Sample Road,Cathedral,CO,0,3.763
+900298,Sample Stop 298,Sample Road,Cheraw,CO,0,3.727
+900299,Sample Stop 299,Sample Road,Cheyenne Wells,CO,0,3.163
+900300,Sample Stop 300,Sample Road,Coalmont,CO,0,3.558
+900301,Sample Stop 301,Sample Road,Como,CO,0,3.230
+900302,Sample Stop 302,Sample Road,Craig South Highlands,CO,0,3.145
+900303,Sample Stop 303,Sample Road,Crawford,CO,0,2.914
+900304,Sample Stop 304,Sample Road,Deckers,CO,0,3.193
+900305,Sample Stop 305,Sample Road,Derby Junction,CO,0,4.177
+900306,Sample Stop 306,Sample Road,Drake,CO,0,3.427
+900307,Sample Stop 307,Sample Road,Egnar,CO,0,3.713
+900308,Sample Stop 308,Sample Road,Fountain,CO,0,3.701
+900309,Sample Stop 309,Sample Road,Fraser,CO,0,4.117
+900310,Sample Stop 310,Sample Road,Genoa,CO,0,3.347
+900311,Sample Stop 311,Sample Road,Glade Park,CO,0,3.229
+900312,Sample Stop 312,Sample Road,Goodrich,CO,0,3.258
+900313,Sample Stop 313,Sample Road,Graft,CO,0,3.243
+900314,Sample Stop 314,Sample Road,Hamlet,CO,0,3.986
+900315,Sample Stop 315,Sample Road,Heiberger,CO,0,4.051
+900316,Sample Stop 316,Sample Road,Holyoke,CO,0,3.224
+900317,Sample Stop 317,Sample Road,Hooks,CO,0,3.268
+900318,Sample Stop 318,Sample Road,Jasper,CO,0,3.562
+900319,Sample Stop 319,Sample Road,Julesburg,CO,0,3.611
+900320,Sample Stop 320,Sample Road,Karval,CO,0,3.634
+900321,Sample Stop 321,Sample Road,Keyhole,CO,0,3.143
+900322,Sample Stop 322,Sample Road,Kit Carson,CO,0,2.829
+900323,Sample Stop 323,Sample Road,Leader,CO,0,3.141
+900324,Sample Stop 324,Sample Road,Leroy,CO,0,2.901
+900325,Sample Stop 325,Sample Road,Lubers,CO,0,3.572
+900326,Sample Stop 326,Sample Road,Lucerne,CO,0,2.899
+900327,Sample Stop 327,Sample Road,Mack,CO,0,2.905
+900328,Sample Stop 328,Sample Road,Marigold,CO,0,3.690
+900329,Sample Stop 329,Sample Road,Millwood,CO,0,3.207
+900330,Sample Stop 330,Sample Road,Mirage Historical,CO,0,3.909
+900331,Sample Stop 331,Sample Road,Nast,CO,0,3.491
+900332,Sample Stop 332,Sample Road,Norwood,CO,0,4.008
+900333,Sample Stop 333,Sample Road,Pearl,CO,0,3.016
+900334,Sample Stop 334,Sample Road,Plainview,CO,0,3.502
+900335,Sample Stop 335,Sample Road,Portland,CO,0,3.913
+900336,Sample Stop 336,Sample Road,Powder Wash,CO,0,2.908
+900337,Sample Stop 337,Sample Road,Robinson Place,CO,0,4.129
+900338,Sample Stop 338,Sample Road,Rosita,CO,0,3.043
+900339,Sample Stop 339,Sample Road,Rouse,CO,0,3.887
+900340,Sample Stop 340,Sample Road,Russell,CO,0,4.179
+900341,Sample Stop 341,Sample Road,Seibert,CO,0,3.950
+900342,Sample Stop 342,Sample Road,Sheephorn,CO,0,3.248
+900343,Sample Stop 343,Sample Road,Simpson,CO,0,2.950
+900344,Sample Stop 344,Sample Road,Stem Beach,CO,0,3.520
+900345,Sample Stop 345,Sample Road,Sunbeam,CO,0,4.087
+900346,Sample Stop 346,Sample Road,Tacoma,CO,0,3.211
+900347,Sample Stop 347,Sample Road,Tincup,CO,0,4.051
+900348,Sample Stop 348,Sample Road,Treasure,CO,0,2.998
+900349,Sample Stop 349,Sample Road,Trinchera,CO,0,4.075
+900350,Sample Stop 350,Sample Road,Truckton,CO,0,2.844
+900351,Sample Stop 351,Sample Road,Two Buttes,CO,0,3.242
+900352,Sample Stop 352,Sample Road,Vernon,CO,0,4.064
+900353,Sample Stop 353,Sample Road,Village Pines,CO,0,3.925
+900354,Sample Stop 354,Sample Road,Villegreen,CO,0,4.070
+900355,Sample Stop 355,Sample Road,West Burlington,CO,0,3.977
+900356,Sample Stop 356,Sample Road,White River City,CO,0,3.845
+900357,Sample Stop 357,Sample Road,Whitehorn,CO,0,3.765
+900358,Sample Stop 358,Sample Road,Wiladel,CO,0,3.049
+900359,Sample Stop 359,Sample Road,Willard,CO,0,3.406
+900360,Sample Stop 360,Sample Road,Willey Lumber Camp,CO,0,3.021
+900361,Sample Stop 361,Sample Road,Woodrow,CO,0,3.801
+900362,Sample Stop 362,Sample Road,Bensted Corner,CT,0,3.735
+900363,Sample Stop 363,Sample Road,Bulls Bridge,CT,0,3.154
+900364,Sample Stop 364,Sample Road,Columbia,CT,0,2.890
+900365,Sample Stop 365,Sample Road,Millville Historical,CT,0,4.149
+900366,Sample Stop 366,Sample Road,Bennum,DE,0,3.932
+900367,Sample Stop 367,Sample Road,Alligator Point,FL,0,3.569
+900368,Sample Stop 368,Sample Road,Anglers Park,FL,0,3.558
+900369,Sample Stop 369,Sample Road,Aquatic Shores,FL,0,3.992
+900370,Sample Stop 370,Sample Road,Bethel,FL,0,3.435
+900371,Sample Stop 371,Sample Road,Bethune Beach,FL,0,3.354
+900372,Sample Stop 372,Sample Road,Bluff Springs,FL,0,3.274
+900373,Sample Stop 373,Sample Road,Cannon Town,FL,0,3.161
+900374,Sample Stop 374,Sample Road,Cedar Key,FL,0,2.834
+900375,Sample Stop 375,Sample Road,Cedar Landing,FL,0,3.705
+900376,Sample Stop 376,Sample Road,City Of Neptune Beach,FL,0,3.383
+900377,Sample Stop 377,Sample Road,Colony Park Mobile Home Village,FL,0,3.599
+900378,Sample Stop 378,Sample Road,Cross City North,FL,0,2.887
+900379,Sample Stop 379,Sample Road,Ewell,FL,0,3.297
+900380,Sample Stop 380,Sample Road,Fair Oaks Manor,FL,0,2.994
+900381,Sample Stop 381,Sample Road,Fawn Ford,FL,0,2.975
+900382,Sample Stop 382,Sample Road,Fish Creek,FL,0,3.163
+900383,Sample Stop 383,Sample Road,Fort Jefferson,FL,0,3.961
+900384,Sample Stop 384,Sample Road,Fort Pickens,FL,0,3.357
+900385,Sample Stop 385,Sample Road,Glendale,FL,0,3.362
+900386,Sample Stop 386,Sample Road,Goodno,FL,0,3.657
+900387,Sample Stop 387,Sample Road,Graceville,FL,0,3.127
+900388,Sample Stop 388,Sample Road,Grandin,FL,0,2.810
+900389,Sample Stop 389,Sample Road,Greenfield,FL,0,3.540
+900390,Sample Stop 390,Sample Road,Grove City Rotonda,FL,0,3.501
+900391,Sample Stop 391,Sample Road,Groveland Mascotte,FL,0,3.708
+900392,Sample Stop 392,Sample Road,Harbor Heights,FL,0,3.414
+900393,Sample Stop 393,Sample Road,Highlands Park Estates,FL,0,3.761
+900394,Sample Stop 394,Sample Road,Iddo,FL,0,3.824
+900395,Sample Stop 395,Sample Road,Indian Rocks Beach,FL,0,3.134
+900396,Sample Stop 396,Sample Road,Jessie Willies,FL,0,3.493
+900397,Sample Stop 397,Sample Road,Key West,FL,0,3.470
+900398,Sample Stop 398,Sample Road,Kinsey,FL,0,3.115
+900399,Sample Stop 399,Sample Road,Leon Hamilton Place,FL,0,3.377
+900400,Sample Stop 400,Sample Road,Los Trancos Woods,FL,0,3.585
+900401,Sample Stop 401,Sample Road,Lower Keys,FL,0,4.070
+900402,Sample Stop 402,Sample Road,Lower Matecumbe Beach,FL,0,4.085
+900403,Sample Stop 403,Sample Road,Magnolia Bluffs,FL,0,3.185
+900404,Sample Stop 404,Sample Road,Majette,FL,0,3.705
+900405,Sample Stop 405,Sample Road,Mary Esther,FL,0,2.867
+900406,Sample Stop 406,Sample Road,Miles City,FL,0,2.900
+900407,Sample Stop 407,Sample Road,Mohrs Trailer Park,FL,0,3.516
+900408,Sample Stop 408,Sample Road,Moss Bluff,FL,0,4.028
+900409,Sample Stop 409,Sample Road,Otis,FL,0,3.023
+900410,Sample Stop 410,Sample Road,Pops Hammock Seminole Village,FL,0,3.872
+900411,Sample Stop 411,Sample Road,Port Saint Joe,FL,0,4.036
+900412,Sample Stop 412,Sample Road,Rainbow Lakes Estates,FL,0,3.237
+900413,Sample Stop 413,Sample Road,Sherman,FL,0,3.770
+900414,Sample Stop 414,Sample Road,Southern Villas Mobile Home Park,FL,0,3.989
+900415,Sample Stop 415,Sample Road,Southgate,FL,0,3.320
+900416,Sample Stop 416,Sample Road,Spring Hill,FL,0,3.782
+900417,Sample Stop 417,Sample Road,Starlight Ranch Mobile Home Estates,FL,0,3.831
+900418,Sample Stop 418,Sample Road,Starr,FL,0,3.632
+900419,Sample Stop 419,Sample Road,The Keyhole,FL,0,3.999
+900420,Sample Stop 420,Sample Road,Thomas Landing Mobile Home Park,FL,0,4.055
+900421,Sample Stop 421,Sample Road,Wabasso Beach,FL,0,4.144
+900422,Sample Stop 422,Sample Road,Watersound,FL,0,3.600
+900423,Sample Stop 423,Sample Road,Waveland,FL,0,3.047
+900424,Sample Stop 424,Sample Road,West Gate,FL,0,3.151
+900425,Sample Stop 425,Sample Road,Whisperwood Manufactured Home Park,FL,0,3.105
+900426,Sample Stop 426,Sample Road,Willowbrook Farms Mobile Home Park,FL,0,3.597
+900427,Sample Stop 427,Sample Road,Alston,GA,0,3.861
+900428,Sample Stop 428,Sample Road,Bastonville,GA,0,2.873
+900429,Sample Stop 429,Sample Road,Bayard Historical,GA,0,3.754
+900430,Sample Stop 430,Sample Road,Benton Crossing Historical,GA,0,3.804
+900431,Sample Stop 431,Sample Road,Big Canoe,GA,0,3.287
+900432,Sample Stop 432,Sample Road,Bohanon Crossroad,GA,0,3.521
+900433,Sample Stop 433,Sample Road,Broadhurst,GA,0,3.031
+900434,Sample Stop 434,Sample Road,Campton,GA,0,3.822
+900435,Sample Stop 435,Sample Road,Carsonville,GA,0,2.857
+900436,Sample Stop 436,Sample Road,Charles,GA,0,4.174
+900437,Sample Stop 437,Sample Road,City Of Alma,GA,0,3.931
+900438,Sample Stop 438,Sample Road,City Of Barwick,GA,0,3.680
+900439,Sample Stop 439,Sample Road,City Of Chamblee,GA,0,3.175
+900440,Sample Stop 440,Sample Road,City Of Lexington,GA,0,4.078
+900441,Sample Stop 441,Sample Road,City Of Whigham,GA,0,4.143
+900442,Sample Stop 442,Sample Road,Cloudland,GA,0,2.995
+900443,Sample Stop 443,Sample Road,Deans Crossing,GA,0,3.886
+900444,Sample Stop 444,Sample Road,Desser,GA,0,3.979
+900445,Sample Stop 445,Sample Road,Ferrell Crossroads,GA,0,3.724
+900446,Sample Stop 446,Sample Road,Goodall Estates,GA,0,3.781
+900447,Sample Stop 447,Sample Road,Gumlog,GA,0,3.423
+900448,Sample Stop 448,Sample Road,High Point,GA,0,4.094
+900449,Sample Stop 449,Sample Road,Honora,GA,0,4.160
+900450,Sample Stop 450,Sample Road,Howell Grove,GA,0,3.335
+900451,Sample Stop 451,Sample Road,Lax,GA,0,3.924
+900452,Sample Stop 452,Sample Road,Mars Hill Crossroads,GA,0,3.406
+900453,Sample Stop 453,Sample Road,Mays Bluff,GA,0,3.031
+900454,Sample Stop 454,Sample Road,Mccranie,GA,0,3.256
+900455,Sample Stop 455,Sample Road,Monks Crossing,GA,0,2.977
+900456,Sample Stop 456,Sample Road,Morgans Trailer Park Eastside,GA,0,4.072
+900457,Sample Stop 457,Sample Road,Myrtle Springs Historical,GA,0,4.143
+900458,Sample Stop 458,Sample Road,New Town,GA,0,2.967
+900459,Sample Stop 459,Sample Road,Nicklesville,GA,0,3.641
+900460,Sample Stop 460,Sample Road,Pomona,GA,0,3.372
+900461,Sample Stop 461,Sample Road,Rock Springs,GA,0,2.965
+900462,Sample Stop 462,Sample Road,Rogers Mill,GA,0,3.214
+900463,Sample Stop 463,Sample Road,Scarboro,GA,0,3.148
+900464,Sample Stop 464,Sample Road,Spooner,GA,0,3.849
+900465,Sample Stop 465,Sample Road,Sumner,GA,0,2.806
+900466,Sample Stop 466,Sample Road,Tom,GA,0,3.066
+900467,Sample Stop 467,Sample Road,Valona,GA,0,3.414
+900468,Sample Stop 468,Sample Road,Walker,GA,0,2.829
+900469,Sample Stop 469,Sample Road,Walkinshaw,GA,0,3.679
+900470,Sample Stop 470,Sample Road,City Of Sioux Rapids,IA,0,3.648
+900471,Sample Stop 471,Sample Road,City Of Sumner,IA,0,3.969
+900472,Sample Stop 472,Sample Road,Craig,IA,0,3.089
+900473,Sample Stop 473,Sample Road,Dallas Center,IA,0,3.199
+900474,Sample Stop 474,Sample Road,Dorchester,IA,0,3.559
+900475,Sample Stop 475,Sample Road,Ehler,IA,0,3.183
+900476,Sample Stop 476,Sample Road,Fillmore,IA,0,3.620
+900477,Sample Stop 477,Sample Road,Florenceville,IA,0,3.151
+900478,Sample Stop 478,Sample Road,Gonoa Bluff,IA,0,3.757
+900479,Sample Stop 479,Sample Road,Guthrie Center,IA,0,3.908
+900480,Sample Stop 480,Sample Road,Hubbard,IA,0,3.932
+900481,Sample Stop 481,Sample Road,Lincoln,IA,0,4.163
+900482,Sample Stop 482,Sample Road,Meyer,IA,0,3.564
+900483,Sample Stop 483,Sample Road,Mineola,IA,0,3.487
+900484,Sample Stop 484,Sample Road,Mount Auburn,IA,0,3.998
+900485,Sample Stop 485,Sample Road,Mount Clare,IA,0,3.877
+900486,Sample Stop 486,Sample Road,Murray,IA,0,3.599
+900487,Sample Stop 487,Sample Road,New Liberty,IA,0,3.337
+900488,Sample Stop 488,Sample Road,Newbern,IA,0,3.198
+900489,Sample Stop 489,Sample Road,Oswalt,IA,0,2.951
+900490,Sample Stop 490,Sample Road,Packwood,IA,0,3.931
+900491,Sample Stop 491,Sample Road,Paullina,IA,0,2.965
+900492,Sample Stop 492,Sample Road,Pleasant Corner,IA,0,3.846
+900493,Sample Stop 493,Sample Road,Poplar,IA,0,3.563
+900494,Sample Stop 494,Sample Road,Powersville,IA,0,4.151
+900495,Sample Stop 495,Sample Road,Rake,IA,0,3.865
+900496,Sample Stop 496,Sample Road,Rinard,IA,0,4.163
+900497,Sample Stop 497,Sample Road,Salix,IA,0,2.991
+900498,Sample Stop 498,Sample Road,Stratford,IA,0,3.501
+900499,Sample Stop 499,Sample Road,Swaledale,IA,0,3.602
+900500,Sample Stop 500,Sample Road,Swedesburg,IA,0,3.236
+900501,Sample Stop 501,Sample Road,Township Of Colony,IA,0,3.504
+900502,Sample Stop 502,Sample Road,Township Of Hartland,IA,0,3.300
+900503,Sample Stop 503,Sample Road,Township Of Highland,IA,0,3.540
+900504,Sample Stop 504,Sample Road,Township Of Iowa Lake,IA,0,2.801
+900505,Sample Stop 505,Sample Road,Township Of Liston,IA,0,3.419
+900506,Sample Stop 506,Sample Road,Township Of Magor,IA,0,3.429
+900507,Sample Stop 507,Sample Road,Township Of Newport,IA,0,3.227
+900508,Sample Stop 508,Sample Road,Township Of Pilot Grove,IA,0,3.359
+900509,Sample Stop 509,Sample Road,Township Of Spirit Lake,IA,0,3.896
+900510,Sample Stop 510,Sample Road,Township Of West Bend,IA,0,3.757
+900511,Sample Stop 511,Sample Road,Wall Lake,IA,0,3.489
+900512,Sample Stop 512,Sample Road,Willows Mobile Home Court,IA,0,3.707
+900513,Sample Stop 513,Sample Road,Woodbine,IA,0,3.329
+900514,Sample Stop 514,Sample Road,Adelaide,ID,0,3.085
+900515,Sample Stop 515,Sample Road,Banks,ID,0,2.805
+900516,Sample Stop 516,Sample Road,Basin,ID,0,3.189
+900517,Sample Stop 517,Sample Road,Blacks Creek,ID,0,3.637
+900518,Sample Stop 518,Sample Road,Bliss,ID,0,4.034
+900519,Sample Stop 519,Sample Road,Brunning,ID,0,3.961
+900520,Sample Stop 520,Sample Road,Buist,ID,0,3.515
+900521,Sample Stop 521,Sample Road,Carmen,ID,0,4.182
+900522,Sample Stop 522,Sample Road,Casto,ID,0,3.446
+900523,Sample Stop 523,Sample Road,Cayuse Junction,ID,0,3.968
+900524,Sample Stop 524,Sample Road,Cherrylane,ID,0,3.373
+900525,Sample Stop 525,Sample Road,Chesterfield,ID,0,3.842
+900526,Sample Stop 526,Sample Road,Chilly,ID,0,4.183
+900527,Sample Stop 527,Sample Road,Clark Fork,ID,0,3.227
+900528,Sample Stop 528,Sample Road,Clover Historical,ID,0,3.038
+900529,Sample Stop 529,Sample Road,Clyde,ID,0,3.668
+900530,Sample Stop 530,Sample Road,Crystal Historical,ID,0,3.543
+900531,Sample Stop 531,Sample Road,Davidson,ID,0,3.303
+900532,Sample Stop 532,Sample Road,Dietrich,ID,0,2.805
+900533,Sample Stop 533,Sample Road,Don,ID,0,3.345
+900534,Sample Stop 534,Sample Road,Empire City Historical,ID,0,3.396
+900535,Sample Stop 535,Sample Road,Fernan Lake Village,ID,0,3.367
+900536,Sample Stop 536,Sample Road,French Historical,ID,0,4.006
+900537,Sample Stop 537,Sample Road,Garden City Historical,ID,0,3.618
+900538,Sample Stop 538,Sample Road,Givens Hot Springs,ID,0,3.827
+900539,Sample Stop 539,Sample Road,Gold Creek,ID,0,4.057
+900540,Sample Stop 540,Sample Road,Grand View,ID,0,3.848
+900541,Sample Stop 541,Sample Road,Hailey,ID,0,3.490
+900542,Sample Stop 542,Sample Road,Hammett,ID,0,3.844
+900543,Sample Stop 543,Sample Road,Heath Historical,ID,0,3.696
+900544,Sample Stop 544,Sample Road,Indian Head Rock,ID,0,3.708
+900545,Sample Stop 545,Sample Road,Iona,ID,0,3.682
+900546,Sample Stop 546,Sample Road,James Place,ID,0,3.370
+900547,Sample Stop 547,Sample Road,Jenkins Will,ID,0,3.681
+900548,Sample Stop 548,Sample Road,Landmark,ID,0,3.687
+900549,Sample Stop 549,Sample Road,Lemhi,ID,0,4.112
+900550,Sample Stop 550,Sample Road,Long Creek Summit Home,ID,0,3.895
+900551,Sample Stop 551,Sample Road,Macgregor Historical,ID,0,3.985
+900552,Sample Stop 552,Sample Road,Mackay Bar,ID,0,3.874
+900553,Sample Stop 553,Sample Road,Martin,ID,0,3.941
+900554,Sample Stop 554,Sample Road,Montpelier,ID,0,3.648
+900555,Sample Stop 555,Sample Road,Mount Idaho,ID,0,3.289
+900556,Sample Stop 556,Sample Road,Musselshell,ID,0,3.170
+900557,Sample Stop 557,Sample Road,North South Ski Bowl,ID,0,3.791
+900558,Sample Stop 558,Sample Road,Obsidian,ID,0,4.024
+900559,Sample Stop 559,Sample Road,Old Williamsburg Historical,ID,0,3.562
+900560,Sample Stop 560,Sample Road,Pocono,ID,0,3.013
+900561,Sample Stop 561,Sample Road,Porthill,ID,0,3.966
+900562,Sample Stop 562,Sample Road,Prairie,ID,0,3.478
+900563,Sample Stop 563,Sample Road,Quigley,ID,0,3.454
+900564,Sample Stop 564,Sample Road,Rickard Crossing,ID,0,2.864
+900565,Sample Stop 565,Sample Road,Riddle,ID,0,3.514
+900566,Sample Stop 566,Sample Road,Riggins Hot Springs,ID,0,3.843
+900567,Sample Stop 567,Sample Road,Rising River,ID,0,3.392
+900568,Sample Stop 568,Sample Road,Rock Creek,ID,0,3.297
+900569,Sample Stop 569,Sample Road,Scoville,ID,0,3.720
+900570,Sample Stop 570,Sample Road,Shoup,ID,0,2.828
+900571,Sample Stop 571,Sample Road,Sinclair,ID,0,3.510
+900572,Sample Stop 572,Sample Road,Steamboat Historical,ID,0,4.125
+900573,Sample Stop 573,Sample Road,Sublett,ID,0,3.767
+900574,Sample Stop 574,Sample Road,Swan Valley,ID,0,3.363
+900575,Sample Stop 575,Sample Road,Threemile Crossing,ID,0,3.764
+900576,Sample Stop 576,Sample Road,Treasureton,ID,0,3.647
+900577,Sample Stop 577,Sample Road,Upper Crossing,ID,0,3.092
+900578,Sample Stop 578,Sample Road,Warm River,ID,0,3.091
+900579,Sample Stop 579,Sample Road,Winsper,ID,0,4.040
+900580,Sample Stop 580,Sample Road,Wrencoe,ID,0,3.177
+900581,Sample Stop 581,Sample Road,York,ID,0,2.905
+900582,Sample Stop 582,Sample Road,Atwater,IL,0,3.963
+900583,Sample Stop 583,Sample Road,Castleton,IL,0,3.532
+900584,Sample Stop 584,Sample Road,Cordova,IL,0,3.315
+900585,Sample Stop 585,Sample Road,Equestrian Woods,IL,0,3.516
+900586,Sample Stop 586,Sample Road,Flora,IL,0,3.831
+900587,Sample Stop 587,Sample Road,Franklinville,IL,0,3.036
+900588,Sample Stop 588,Sample Road,Green Acres,IL,0,3.714
+900589,Sample Stop 589,Sample Road,Green Oaks,IL,0,3.799
+900590,Sample Stop 590,Sample Road,Hadley,IL,0,3.941
+900591,Sample Stop 591,Sample Road,Hastings,IL,0,3.178
+900592,Sample Stop 592,Sample Road,Lusk,IL,0,3.654
+900593,Sample Stop 593,Sample Road,Martinsville,IL,0,3.125
+900594,Sample Stop 594,Sample Road,Mcleansboro,IL,0,3.585
+900595,Sample Stop 595,Sample Road,North Hanover,IL,0,3.041
+900596,Sample Stop 596,Sample Road,Oconee,IL,0,3.906
+900597,Sample Stop 597,Sample Road,Ogle,IL,0,4.013
+900598,Sample Stop 598,Sample Road,Ontario,IL,0,3.262
+900599,Sample Stop 599,Sample Road,Park Estates Mobile Home Park,IL,0,3.111
+900600,Sample Stop 600,Sample Road,Piatt,IL,0,4.149
+900601,Sample Stop 601,Sample Road,Rankin,IL,0,3.789
+900602,Sample Stop 602,Sample Road,Rockford,IL,0,3.981
+900603,Sample Stop 603,Sample Road,Saint Morgan,IL,0,2.843
+900604,Sample Stop 604,Sample Road,Siloam,IL,0,4.059
+900605,Sample Stop 605,Sample Road,Stoehrs,IL,0,3.671
+900606,Sample Stop 606,Sample Road,Sunbury,IL,0,3.243
+900607,Sample Stop 607,Sample Road,The Burg,IL,0,3.404
+900608,Sample Stop 608,Sample Road,The Hall,IL,0,3.866
+900609,Sample Stop 609,Sample Road,Township Of Anchor,IL,0,3.900
+900610,Sample Stop 610,Sample Road,Township Of Arenzville,IL,0,3.066
+900611,Sample Stop 611,Sample Road,Township Of Carrigan,IL,0,3.676
+900612,Sample Stop 612,Sample Road,Township Of Cass,IL,0,3.032
+900613,Sample Stop 613,Sample Road,Township Of Evans,IL,0,4.162
+900614,Sample Stop 614,Sample Road,Township Of Goode,IL,0,3.421
+900615,Sample Stop 615,Sample Road,Township Of Harlem,IL,0,4.078
+900616,Sample Stop 616,Sample Road,Township Of Hire,IL,0,3.820
+900617,Sample Stop 617,Sample Road,Township Of Illini,IL,0,3.649
+900618,Sample Stop 618,Sample Road,Township Of Linder,IL,0,3.167
+900619,Sample Stop 619,Sample Road,Township Of Little Rock,IL,0,3.537
+900620,Sample Stop 620,Sample Road,Township Of Montmorency,IL,0,2.994
+900621,Sample Stop 621,Sample Road,Trowbridge,IL,0,2.993
+900622,Sample Stop 622,Sample Road,Twin Grove,IL,0,3.802
+900623,Sample Stop 623,Sample Road,West Kankakee,IL,0,3.306
+900624,Sample Stop 624,Sample Road,Barnard,IN,0,3.852
+900625,Sample Stop 625,Sample Road,Chester,IN,0,3.137
+900626,Sample Stop 626,Sample Road,Colburn,IN,0,3.805
+900627,Sample Stop 627,Sample Road,Cordry Sweetwater Lakes,IN,0,3.806
+900628,Sample Stop 628,Sample Road,Darrough Chapel,IN,0,3.228
+900629,Sample Stop 629,Sample Road,Dogwood,IN,0,2.949
+900630,Sample Stop 630,Sample Road,Duneland Village,IN,0,3.356
+900631,Sample Stop 631,Sample Road,Glendale Heights,IN,0,3.489
+900632,Sample Stop 632,Sample Road,Harris City,IN,0,2.940
+900633,Sample Stop 633,Sample Road,Highets Corner,IN,0,3.061
+900634,Sample Stop 634,Sample Road,Kossuth,IN,0,2.877
+900635,Sample Stop 635,Sample Road,Lalimere,IN,0,3.637
+900636,Sample Stop 636,Sample Road,New Trenton,IN,0,4.044
+900637,Sample Stop 637,Sample Road,Peabody,IN,0,3.103
+900638,Sample Stop 638,Sample Road,Pembroke,IN,0,2.849
+900639,Sample Stop 639,Sample Road,Ranger,IN,0,3.785
+900640,Sample Stop 640,Sample Road,Ripley,IN,0,3.941
+900641,Sample Stop 641,Sample Road,Seyberts,IN,0,4.150
+900642,Sample Stop 642,Sample Road,Sylvania,IN,0,3.658
+900643,Sample Stop 643,Sample Road,Township Of Bearcreek,IN,0,3.279
+900644,Sample Stop 644,Sample Road,Township Of Fremont,IN,0,3.973
+900645,Sample Stop 645,Sample Road,Township Of Greensboro,IN,0,2.965
+900646,Sample Stop 646,Sample Road,Township Of Hanover,IN,0,3.770
+900647,Sample Stop 647,Sample Road,Township Of Harmony,IN,0,2.933
+900648,Sample Stop 648,Sample Road,Township Of Harris,IN,0,3.360
+900649,Sample Stop 649,Sample Road,Township Of Newcastle,IN,0,3.493
+900650,Sample Stop 650,Sample Road,Township Of Oak Grove,IN,0,3.329
+900651,Sample Stop 651,Sample Road,Township Of Pierson,IN,0,3.036
+900652,Sample Stop 652,Sample Road,Township Of Steen,IN,0,3.124
+900653,Sample Stop 653,Sample Road,Turpin Hill,IN,0,3.948
+900654,Sample Stop 654,Sample Road,Upland,IN,0,3.448
+900655,Sample Stop 655,Sample Road,Willow Valley,IN,0,3.612
+900656,Sample Stop 656,Sample Road,Woodburn,IN,0,3.097
+900657,Sample Stop 657,Sample Road,Adams Corner,KS,0,3.801
+900658,Sample Stop 658,Sample Road,Bala,KS,0,3.262
+900659,Sample Stop 659,Sample Road,Basil,KS,0,3.631
+900660,Sample Stop 660,Sample Road,Beaver,KS,0,4.073
+900661,Sample Stop 661,Sample Road,Bloom,KS,0,4.192
+900662,Sample Stop 662,Sample Road,Buffville,KS,0,2.865
+900663,Sample Stop 663,Sample Road,Burns,KS,0,3.916
+900664,Sample Stop 664,Sample Road,City Of Norton,KS,0,4.001
+900665,Sample Stop 665,Sample Road,Clearwater,KS,0,3.247
+900666,Sample Stop 666,Sample Road,Cora,KS,0,3.336
+900667,Sample Stop 667,Sample Road,Country Acres Trailer Court,KS,0,3.612
+900668,Sample Stop 668,Sample Road,Hallville,KS,0,4.086
+900669,Sample Stop 669,Sample Road,Howard,KS,0,3.360
+900670,Sample Stop 670,Sample Road,Hudson,KS,0,4.032
+900671,Sample Stop 671,Sample Road,Jetmore,KS,0,3.862
+900672,Sample Stop 672,Sample Road,Johnson,KS,0,3.013
+900673,Sample Stop 673,Sample Road,Kenbro,KS,0,4.079
+900674,Sample Stop 674,Sample Road,Koepke Mobile Manor,KS,0,2.821
+900675,Sample Stop 675,Sample Road,Miltonvale,KS,0,3.003
+900676,Sample Stop 676,Sample Road,Munden,KS,0,3.731
+900677,Sample Stop 677,Sample Road,Osgood,KS,0,2.880
+900678,Sample Stop 678,Sample Road,Pence,KS,0,3.331
+900679,Sample Stop 679,Sample Road,Plainville,KS,0,2.982
+900680,Sample Stop 680,Sample Road,Ravanna,KS,0,3.448
+900681,Sample Stop 681,Sample Road,Ryus,KS,0,3.976
+900682,Sample Stop 682,Sample Road,Saint Paul,KS,0,4.069
+900683,Sample Stop 683,Sample Road,Sawyer,KS,0,2.850
+900684,Sample Stop 684,Sample Road,Schoenchen,KS,0,2.885
+900685,Sample Stop 685,Sample Road,Sharon Springs,KS,0,3.977
+900686,Sample Stop 686,Sample Road,Sun Springs,KS,0,2.860
+900687,Sample Stop 687,Sample Road,Township Of Agnes City,KS,0,3.183
+900688,Sample Stop 688,Sample Road,Township Of Alexandria,KS,0,2.964
+900689,Sample Stop 689,Sample Road,Township Of Bloomfield,KS,0,2.927
+900690,Sample Stop 690,Sample Road,Township Of Calhoun,KS,0,2.839
+900691,Sample Stop 691,Sample Road,Township Of Clear Creek,KS,0,3.693
+900692,Sample Stop 692,Sample Road,Township Of Douglas,KS,0,3.842
+900693,Sample Stop 693,Sample Road,Township Of Driftwood,KS,0,3.761
+900694,Sample Stop 694,Sample Road,Township Of Fairfax,KS,0,3.984
+900695,Sample Stop 695,Sample Road,Township Of Glenwood,KS,0,3.728
+900696,Sample Stop 696,Sample Road,Township Of Halstead,KS,0,3.346
+900697,Sample Stop 697,Sample Road,Township Of Itasca,KS,0,3.683
+900698,Sample Stop 698,Sample Road,Township Of Jerome,KS,0,4.157
+900699,Sample Stop 699,Sample Road,Township Of Kenneth,KS,0,3.698
+900700,Sample Stop 700,Sample Road,Township Of Kiowa Rural,KS,0,3.140
+900701,Sample Stop 701,Sample Road,Township Of Leroy,KS,0,2.884
+900702,Sample Stop 702,Sample Road,Township Of Louisville,KS,0,4.109
+900703,Sample Stop 703,Sample Road,Township Of Mertilla,KS,0,3.627
+900704,Sample Stop 704,Sample Road,Township Of Millbrook,KS,0,3.289
+900705,Sample Stop 705,Sample Road,Township Of Morgan,KS,0,3.647
+900706,Sample Stop 706,Sample Road,Township Of Murray,KS,0,3.584
+900707,Sample Stop 707,Sample Road,Township Of Olive,KS,0,3.531
+900708,Sample Stop 708,Sample Road,Township Of Pleasant Ridge,KS,0,2.885
+900709,Sample Stop 709,Sample Road,Township Of Rich,KS,0,3.295
+900710,Sample Stop 710,Sample Road,Township Of Rock Creek,KS,0,3.378
+900711,Sample Stop 711,Sample Road,Township Of Syracuse,KS,0,3.079
+900712,Sample Stop 712,Sample Road,Township Of Winfield,KS,0,4.032
+900713,Sample Stop 713,Sample Road,Webber,KS,0,3.394
+900714,Sample Stop 714,Sample Road,Wellsville,KS,0,3.727
+900715,Sample Stop 715,Sample Road,Wolf,KS,0,3.799
+900716,Sample Stop 716,Sample Road,Attilla,KY,0,3.841
+900717,Sample Stop 717,Sample Road,Auburn,KY,0,3.810
+900718,Sample Stop 718,Sample Road,Avon,KY,0,3.853
+900719,Sample Stop 719,Sample Road,Boone,KY,0,3.152
+900720,Sample Stop 720,Sample Road,Butchertown,KY,0,4.167
+900721,Sample Stop 721,Sample Road,Casey Fork,KY,0,3.011
+900722,Sample Stop 722,Sample Road,Catawba,KY,0,4.086
+900723,Sample Stop 723,Sample Road,City Of Sandy Hook,KY,0,3.996
+900724,Sample Stop 724,Sample Road,City Of Sparta,KY,0,3.993
+900725,Sample Stop 725,Sample Road,Decoy,KY,0,2.874
+900726,Sample Stop 726,Sample Road,Eadsville,KY,0,2.928
+900727,Sample Stop 727,Sample Road,Farmdale,KY,0,3.938
+900728,Sample Stop 728,Sample Road,Finney,KY,0,3.457
+900729,Sample Stop 729,Sample Road,Fish Creek Neighborhood Historical,KY,0,3.318
+900730,Sample Stop 730,Sample Road,Honey Grove,KY,0,4.179
+900731,Sample Stop 731,Sample Road,Lacon,KY,0,2.856
+900732,Sample Stop 732,Sample Road,Louellen,KY,0,3.544
+900733,Sample Stop 733,Sample Road,Lower Chloe,KY,0,3.421
+900734,Sample Stop 734,Sample Road,Olaton,KY,0,2.979
+900735,Sample Stop 735,Sample Road,Olympia,KY,0,3.353
+900736,Sample Stop 736,Sample Road,Rock Spring,KY,0,3.791
+900737,Sample Stop 737,Sample Road,Rumsey,KY,0,4.035
+900738,Sample Stop 738,Sample Road,Sawyer,KY,0,2.834
+900739,Sample Stop 739,Sample Road,Scalf,KY,0,3.534
+900740,Sample Stop 740,Sample Road,Symsonia,KY,0,2.927
+900741,Sample Stop 741,Sample Road,Trigg Furnace,KY,0,3.921
+900742,Sample Stop 742,Sample Road,Whitfield,KY,0,2.920
+900743,Sample Stop 743,Sample Road,Arlatex,LA,0,2.848
+900744,Sample Stop 744,Sample Road,Balize Historical,LA,0,3.338
+900745,Sample Stop 745,Sample Road,Brandon,LA,0,3.826
+900746,Sample Stop 746,Sample Road,Breton,LA,0,3.238
+900747,Sample Stop 747,Sample Road,Cameron,LA,0,2.982
+900748,Sample Stop 748,Sample Road,Chaudiere Casse,LA,0,3.912
+900749,Sample Stop 749,Sample Road,Circle G Mobile Home Park,LA,0,3.930
+900750,Sample Stop 750,Sample Road,Coburn,LA,0,3.998
+900751,Sample Stop 751,Sample Road,Cocodrie,LA,0,3.225
+900752,Sample Stop 752,Sample Road,Columbia Heights,LA,0,3.395
+900753,Sample Stop 753,Sample Road,Crawford Landing,LA,0,3.144
+900754,Sample Stop 754,Sample Road,Degeneres,LA,0,3.580
+900755,Sample Stop 755,Sample Road,Delacroix,LA,0,3.262
+900756,Sample Stop 756,Sample Road,Dove Creek Mobile Home Park,LA,0,3.274
+900757,Sample Stop 757,Sample Road,Edgefield,LA,0,3.897
+900758,Sample Stop 758,Sample Road,Galva,LA,0,4.139
+900759,Sample Stop 759,Sample Road,Galvez,LA,0,3.618
+900760,Sample Stop 760,Sample Road,Grande Ecaille,LA,0,2.947
+900761,Sample Stop 761,Sample Road,Intracoastal City,LA,0,3.714
+900762,Sample Stop 762,Sample Road,Kents Store Historical,LA,0,3.428
+900763,Sample Stop 763,Sample Road,Lorelein,LA,0,4.183
+900764,Sample Stop 764,Sample Road,Mcneely,LA,0,3.807
+900765,Sample Stop 765,Sample Road,Milams,LA,0,3.969
+900766,Sample Stop 766,Sample Road,Morville,LA,0,3.782
+900767,Sample Stop 767,Sample Road,Newhope,LA,0,3.550
+900768,Sample Stop 768,Sample Road,North Bend,LA,0,4.056
+900769,Sample Stop 769,Sample Road,North Island,LA,0,3.964
+900770,Sample Stop 770,Sample Road,Osburn,LA,0,3.208
+900771,Sample Stop 771,Sample Road,Pace,LA,0,3.020
+900772,Sample Stop 772,Sample Road,Port Fourchon,LA,0,3.318
+900773,Sample Stop 773,Sample Road,Ramah,LA,0,3.530
+900774,Sample Stop 774,Sample Road,Raymond,LA,0,2.936
+900775,Sample Stop 775,Sample Road,Rosepine,LA,0,3.284
+900776,Sample Stop 776,Sample Road,Sharp Town,LA,0,3.605
+900777,Sample Stop 777,Sample Road,Smyrna,LA,0,2.861
+900778,Sample Stop 778,Sample Road,Sunny Hill,LA,0,3.941
+900779,Sample Stop 779,Sample Road,Victoria Village Mobile Home Park,LA,0,3.712
+900780,Sample Stop 780,Sample Road,West Sterlington,LA,0,3.239
+900781,Sample Stop 781,Sample Road,Wise Historical,LA,0,3.218
+900782,Sample Stop 782,Sample Road,Collins Corner,MA,0,3.294
+900783,Sample Stop 783,Sample Road,Dayville,MA,0,3.255
+900784,Sample Stop 784,Sample Road,First Cliff,MA,0,3.848
+900785,Sample Stop 785,Sample Road,Forest Hills,MA,0,3.501
+900786,Sample Stop 786,Sample Road,Forestdale,MA,0,3.537
+900787,Sample Stop 787,Sample Road,North Chatham,MA,0,3.008
+900788,Sample Stop 788,Sample Road,Pilgrim Heights,MA,0,4.080
+900789,Sample Stop 789,Sample Road,Shrewsbury,MA,0,3.256
+900790,Sample Stop 790,Sample Road,Siasconset,MA,0,3.259
+900791,Sample Stop 791,Sample Road,Town Of Aquinnah,MA,0,2.896
+900792,Sample Stop 792,Sample Road,Town Of Ware,MA,0,4.171
+900793,Sample Stop 793,Sample Road,West Opening,MA,0,3.472
+900794,Sample Stop 794,Sample Road,Duers Neck Landing,MD,0,4.078
+900795,Sample Stop 795,Sample Road,Florence,MD,0,4.099
+900796,Sample Stop 796,Sample Road,Lambson,MD,0,4.158
+900797,Sample Stop 797,Sample Road,Liberty Mobile Home Park,MD,0,3.942
+900798,Sample Stop 798,Sample Road,Linchester,MD,0,4.096
+900799,Sample Stop 799,Sample Road,North Beach,MD,0,4.091
+900800,Sample Stop 800,Sample Road,Rumbley,MD,0,3.922
+900801,Sample Stop 801,Sample Road,Saint George Island,MD,0,2.988
+900802,Sample Stop 802,Sample Road,Boat Landing Camp,ME,0,3.533
+900803,Sample Stop 803,Sample Road,Burnt Mill,ME,0,3.606
+900804,Sample Stop 804,Sample Road,California,ME,0,4.189
+900805,Sample Stop 805,Sample Road,Chesuncook,ME,0,3.898
+900806,Sample Stop 806,Sample Road,City Camp Landing,ME,0,3.784
+900807,Sample Stop 807,Sample Road,Clayton Lake,ME,0,3.845
+900808,Sample Stop 808,Sample Road,Daaquam,ME,0,3.306
+900809,Sample Stop 809,Sample Road,Deadmans Corner,ME,0,4.119
+900810,Sample Stop 810,Sample Road,Deblois,ME,0,3.701
+900811,Sample Stop 811,Sample Road,East Bucksport,ME,0,3.364
+900812,Sample Stop 812,Sample Road,East Mercer,ME,0,3.450
+900813,Sample Stop 813,Sample Road,East Otisfield,ME,0,4.172
+900814,Sample Stop 814,Sample Road,Estcourt Station,ME,0,3.545
+900815,Sample Stop 815,Sample Road,Eustis,ME,0,3.035
+900816,Sample Stop 816,Sample Road,Five Points,ME,0,3.008
+900817,Sample Stop 817,Sample Road,Forest City Landing,ME,0,3.762
+900818,Sample Stop 818,Sample Road,Hamlin,ME,0,3.588
+900819,Sample Stop 819,Sample Road,Kelleyland,ME,0,4.070
+900820,Sample Stop 820,Sample Road,Monhegan,ME,0,3.058
+900821,Sample Stop 821,Sample Road,Packard Landing,ME,0,3.376
+900822,Sample Stop 822,Sample Road,Plantation Of Dennistown,ME,0,3.819
+900823,Sample Stop 823,Sample Road,Plantation Of The Forks,ME,0,2.870
+900824,Sample Stop 824,Sample Road,Rand Landing,ME,0,2.939
+900825,Sample Stop 825,Sample Road,Red Beach,ME,0,3.564
+900826,Sample Stop 826,Sample Road,Richmond Corner,ME,0,3.172
+900827,Sample Stop 827,Sample Road,Seboomook,ME,0,2.950
+900828,Sample Stop 828,Sample Road,Small Point Beach,ME,0,3.166
+900829,Sample Stop 829,Sample Road,Smarts Corner,ME,0,3.685
+900830,Sample Stop 830,Sample Road,South Lubec,ME,0,3.537
+900831,Sample Stop 831,Sample Road,Stonington,ME,0,2.910
+900832,Sample Stop 832,Sample Road,Town Of Cranberry Isles,ME,0,2.902
+900833,Sample Stop 833,Sample Road,Town Of Howland,ME,0,3.991
+900834,Sample Stop 834,Sample Road,Town Of Lakeville,ME,0,3.701
+900835,Sample Stop 835,Sample Road,Unorganized Territory Of North Penobscot,ME,0,3.043
+900836,Sample Stop 836,Sample Road,Weld Corner,ME,0,4.007
+900837,Sample Stop 837,Sample Road,White Oak Corner,ME,0,2.831
+900838,Sample Stop 838,Sample Road,Whitneyville,ME,0,3.315
+900839,Sample Stop 839,Sample Road,Arn,MI,0,3.987
+900840,Sample Stop 840,Sample Road,Bayport Park,MI,0,3.794
+900841,Sample Stop 841,Sample Road,Beaver Grove,MI,0,3.197
+900842,Sample Stop 842,Sample Road,Carp Lake Landing,MI,0,4.048
+900843,Sample Stop 843,Sample Road,Charter Township Of Cascade,MI,0,3.637
+900844,Sample Stop 844,Sample Road,City Of Ann Arbor,MI,0,4.012
+900845,Sample Stop 845,Sample Road,City Of Bangor,MI,0,4.050
+900846,Sample Stop 846,Sample Road,City Of Harrisville,MI,0,3.396
+900847,Sample Stop 847,Sample Road,Clarion,MI,0,3.746
+900848,Sample Stop 848,Sample Road,Copper Harbor,MI,0,3.562
+900849,Sample Stop 849,Sample Road,Dryden,MI,0,4.123
+900850,Sample Stop 850,Sample Road,Eagle River,MI,0,3.917
+900851,Sample Stop 851,Sample Road,East Comstock,MI,0,3.816
+900852,Sample Stop 852,Sample Road,Edgewater,MI,0,3.940
+900853,Sample Stop 853,Sample Road,Emerson,MI,0,4.197
+900854,Sample Stop 854,Sample Road,Ethelwood,MI,0,3.159
+900855,Sample Stop 855,Sample Road,Firesteel,MI,0,3.082
+900856,Sample Stop 856,Sample Road,Fort Wayne,MI,0,3.845
+900857,Sample Stop 857,Sample Road,Gros Cap,MI,0,3.878
+900858,Sample Stop 858,Sample Road,Gulliver,MI,0,3.520
+900859,Sample Stop 859,Sample Road,Hemans,MI,0,3.482
+900860,Sample Stop 860,Sample Road,Hiawatha Trailer Park,MI,0,3.365
+900861,Sample Stop 861,Sample Road,Higman Park,MI,0,4.036
+900862,Sample Stop 862,Sample Road,Holiday Manor Park,MI,0,3.915
+900863,Sample Stop 863,Sample Road,Humboldt,MI,0,3.618
+900864,Sample Stop 864,Sample Road,Huron Mountain,MI,0,2.856
+900865,Sample Stop 865,Sample Road,Huron Shores Estates Mobile Home Park,MI,0,3.992
+900866,Sample Stop 866,Sample Road,Johnswood,MI,0,3.442
+900867,Sample Stop 867,Sample Road,Marysville,MI,0,3.066
+900868,Sample Stop 868,Sample Road,Millerton,MI,0,3.219
+900869,Sample Stop 869,Sample Road,Morley,MI,0,3.768
+900870,Sample Stop 870,Sample Road,Muirs,MI,0,2.808
+900871,Sample Stop 871,Sample Road,Nahma Junction,MI,0,2.968
+900872,Sample Stop 872,Sample Road,North Manitou,MI,0,3.224
+900873,Sample Stop 873,Sample Road,Norwood,MI,0,4.042
+900874,Sample Stop 874,Sample Road,Olive Center,MI,0,3.846
+900875,Sample Stop 875,Sample Road,Orchard,MI,0,4.159
+900876,Sample Stop 876,Sample Road,Paynesville,MI,0,3.560
+900877,Sample Stop 877,Sample Road,Pentoga,MI,0,3.601
+900878,Sample Stop 878,Sample Road,Piney Ridge,MI,0,3.572
+900879,Sample Stop 879,Sample Road,Port Dolomite,MI,0,3.536
+900880,Sample Stop 880,Sample Road,Red Oak,MI,0,3.559
+900881,Sample Stop 881,Sample Road,Riverside Mobile Home Village,MI,0,3.946
+900882,Sample Stop 882,Sample Road,Rock Harbor Lodge,MI,0,4.135
+900883,Sample Stop 883,Sample Road,Rockport,MI,0,3.372
+900884,Sample Stop 884,Sample Road,Saint Huberts,MI,0,3.682
+900885,Sample Stop 885,Sample Road,Santiago,MI,0,3.231
+900886,Sample Stop 886,Sample Road,Stony Lake,MI,0,3.223
+900887,Sample Stop 887,Sample Road,Sunrise Landing,MI,0,3.509
+900888,Sample Stop 888,Sample Road,Sunshine Beach,MI,0,3.621
+900889,Sample Stop 889,Sample Road,Township Of Bear Lake,MI,0,3.570
+900890,Sample Stop 890,Sample Road,Township Of Burdell,MI,0,4.167
+900891,Sample Stop 891,Sample Road,Township Of Clement,MI,0,3.028
+900892,Sample Stop 892,Sample Road,Township Of Cornell,MI,0,3.691
+900893,Sample Stop 893,Sample Road,Township Of Covington,MI,0,4.192
+900894,Sample Stop 894,Sample Road,Township Of East Bay,MI,0,3.831
+900895,Sample Stop 895,Sample Road,Township Of Forest,MI,0,3.592
+900896,Sample Stop 896,Sample Road,Township Of Fremont,MI,0,3.316
+900897,Sample Stop 897,Sample Road,Township Of Gore,MI,0,3.363
+900898,Sample Stop 898,Sample Road,Township Of Grand Island,MI,0,4.111
+900899,Sample Stop 899,Sample Road,Township Of Marengo,MI,0,4.053
+900900,Sample Stop 900,Sample Road,Township Of Mcmillan,MI,0,3.738
+900901,Sample Stop 901,Sample Road,Township Of Millen,MI,0,4.058
+900902,Sample Stop 902,Sample Road,Township Of Mount Haley,MI,0,4.095
+900903,Sample Stop 903,Sample Road,Township Of Norway,MI,0,3.985
+900904,Sample Stop 904,Sample Road,Township Of Portland,MI,0,3.337
+900905,Sample Stop 905,Sample Road,Township Of Saint James,MI,0,3.450
+900906,Sample Stop 906,Sample Road,Township Of Sciota,MI,0,3.914
+900907,Sample Stop 907,Sample Road,Township Of Summerfield,MI,0,3.322
+900908,Sample Stop 908,Sample Road,Windigo,MI,0,3.849
+900909,Sample Stop 909,Sample Road,Angle Inlet,MN,0,3.474
+900910,Sample Stop 910,Sample Road,Arago,MN,0,3.271
+900911,Sample Stop 911,Sample Road,Argonne,MN,0,3.439
+900912,Sample Stop 912,Sample Road,Arnes N,MN,0,2.963
+900913,Sample Stop 913,Sample Road,Assumption,MN,0,3.296
+900914,Sample Stop 914,Sample Road,Aure,MN,0,3.381
+900915,Sample Stop 915,Sample Road,Ben Linn Landing,MN,0,2.825
+900916,Sample Stop 916,Sample Road,Bigelow,MN,0,3.041
+900917,Sample Stop 917,Sample Road,Canby,MN,0,3.164
+900918,Sample Stop 918,Sample Road,Castle Danger,MN,0,4.001
+900919,Sample Stop 919,Sample Road,Cedar,MN,0,3.625
+900920,Sample Stop 920,Sample Road,Chippewa City,MN,0,3.202
+900921,Sample Stop 921,Sample Road,City Of Barnum,MN,0,4.197
+900922,Sample Stop 922,Sample Road,City Of Eden Valley,MN,0,3.161
+900923,Sample Stop 923,Sample Road,City Of Hanska,MN,0,3.519
+900924,Sample Stop 924,Sample Road,City Of Meadowlands,MN,0,3.835
+900925,Sample Stop 925,Sample Road,City Of Mora,MN,0,3.768
+900926,Sample Stop 926,Sample Road,City Of Ranier,MN,0,3.407
+900927,Sample Stop 927,Sample Road,City Of Remer,MN,0,3.888
+900928,Sample Stop 928,Sample Road,City Of Rothsay,MN,0,3.480
+900929,Sample Stop 929,Sample Road,City Of Sobieski,MN,0,3.802
+900930,Sample Stop 930,Sample Road,City Of Stewart,MN,0,3.488
+900931,Sample Stop 931,Sample Road,Colonial Manor Mobile Home Park,MN,0,4.160
+900932,Sample Stop 932,Sample Road,Danesville,MN,0,3.803
+900933,Sample Stop 933,Sample Road,Deerwood,MN,0,2.928
+900934,Sample Stop 934,Sample Road,East Lake,MN,0,2.981
+900935,Sample Stop 935,Sample Road,Enfield,MN,0,4.153
+900936,Sample Stop 936,Sample Road,Hoppe Mobile Home Park,MN,0,3.121
+900937,Sample Stop 937,Sample Road,Indus,MN,0,2.837
+900938,Sample Stop 938,Sample Road,Judys East Side Trailer Park,MN,0,3.155
+900939,Sample Stop 939,Sample Road,Kingsley Corner,MN,0,3.472
+900940,Sample Stop 940,Sample Road,Marrier Estates,MN,0,4.133
+900941,Sample Stop 941,Sample Road,Olga,MN,0,3.359
+900942,Sample Stop 942,Sample Road,Onigum,MN,0,3.813
+900943,Sample Stop 943,Sample Road,Orleans,MN,0,3.968
+900944,Sample Stop 944,Sample Road,Owanka,MN,0,2.925
+900945,Sample Stop 945,Sample Road,Pigeon River,MN,0,3.657
+900946,Sample Stop 946,Sample Road,Prairie Portage,MN,0,4.194
+900947,Sample Stop 947,Sample Road,Steen,MN,0,3.569
+900948,Sample Stop 948,Sample Road,Tilden Junction,MN,0,3.548
+900949,Sample Stop 949,Sample Road,Township Of Amboy,MN,0,3.285
+900950,Sample Stop 950,Sample Road,Township Of Bloomer,MN,0,4.125
+900951,Sample Stop 951,Sample Road,Township Of Camp 5,MN,0,4.157
+900952,Sample Stop 952,Sample Road,Township Of Crosby,MN,0,2.944
+900953,Sample Stop 953,Sample Road,Township Of Dead Lake,MN,0,3.574
+900954,Sample Stop 954,Sample Road,Township Of Gnesen,MN,0,3.387
+900955,Sample Stop 955,Sample Road,Township Of Gordon,MN,0,3.740
+900956,Sample Stop 956,Sample Road,Township Of Grange,MN,0,2.966
+900957,Sample Stop 957,Sample Road,Township Of Henryville,MN,0,3.171
+900958,Sample Stop 958,Sample Road,Township Of Home Brook,MN,0,3.190
+900959,Sample Stop 959,Sample Road,Township Of Lake Andrew,MN,0,3.472
+900960,Sample Stop 960,Sample Road,Township Of Leaf River,MN,0,3.911
+900961,Sample Stop 961,Sample Road,Township Of Maple Grove,MN,0,4.001
+900962,Sample Stop 962,Sample Road,Township Of Morrill,MN,0,3.901
+900963,Sample Stop 963,Sample Road,Township Of New Folden,MN,0,3.748
+900964,Sample Stop 964,Sample Road,Township Of Odessa,MN,0,2.922
+900965,Sample Stop 965,Sample Road,Township Of Redpath,MN,0,3.346
+900966,Sample Stop 966,Sample Road,Township Of Sandnes,MN,0,3.736
+900967,Sample Stop 967,Sample Road,Township Of Schroeder,MN,0,3.212
+900968,Sample Stop 968,Sample Road,Township Of Six Mile Grove,MN,0,3.511
+900969,Sample Stop 969,Sample Road,Township Of Spruce,MN,0,4.067
+900970,Sample Stop 970,Sample Road,Township Of Stony River,MN,0,2.963
+900971,Sample Stop 971,Sample Road,Township Of Summit,MN,0,3.995
+900972,Sample Stop 972,Sample Road,Township Of Tynsid,MN,0,2.948
+900973,Sample Stop 973,Sample Road,Township Of Ulen,MN,0,3.341
+900974,Sample Stop 974,Sample Road,Township Of Urness,MN,0,4.068
+900975,Sample Stop 975,Sample Road,Township Of Valley,MN,0,3.082
+900976,Sample Stop 976,Sample Road,Township Of Waasa,MN,0,3.529
+900977,Sample Stop 977,Sample Road,Township Of Waskish,MN,0,3.383
+900978,Sample Stop 978,Sample Road,Unorganized Territory Of East Koochiching,MN,0,4.043
+900979,Sample Stop 979,Sample Road,Unorganized Territory Of Grand Portage,MN,0,4.189
+900980,Sample Stop 980,Sample Road,Unorganized Territory Of Northeast Itasca,MN,0,3.204
+900981,Sample Stop 981,Sample Road,Unorganized Territory Of Northwest Roseau,MN,0,3.489
+900982,Sample Stop 982,Sample Road,Unorganized Territory Of Sand Lake,MN,0,4.053
+900983,Sample Stop 983,Sample Road,Unorganized Territory Of Upper Red Lake,MN,0,3.563
+900984,Sample Stop 984,Sample Road,Wirt,MN,0,3.100
+900985,Sample Stop 985,Sample Road,Bengal,MO,0,3.864
+900986,Sample Stop 986,Sample Road,Black,MO,0,3.272
+900987,Sample Stop 987,Sample Road,Blythedale,MO,0,3.480
+900988,Sample Stop 988,Sample Road,Brinktown,MO,0,2.812
+900989,Sample Stop 989,Sample Road,Brock,MO,0,4.185
+900990,Sample Stop 990,Sample Road,Cherokee Pass,MO,0,3.720
+900991,Sample Stop 991,Sample Road,Chilton,MO,0,4.096
+900992,Sample Stop 992,Sample Road,Concord Historical,MO,0,4.156
+900993,Sample Stop 993,Sample Road,Damsel,MO,0,3.175
+900994,Sample Stop 994,Sample Road,Danby,MO,0,3.557
+900995,Sample Stop 995,Sample Road,Dresden,MO,0,3.416
+900996,Sample Stop 996,Sample Road,Dunsford,MO,0,3.864
+900997,Sample Stop 997,Sample Road,Ellerslie Historical,MO,0,3.979
+900998,Sample Stop 998,Sample Road,Epworth,MO,0,3.120
+900999,Sample Stop 999,Sample Road,Forbes,MO,0,3.184
+901000,Sample Stop 1000,Sample Road,Fristoe,MO,0,3.789
+901001,Sample Stop 1001,Sample Road,Glen Echo Park,MO,0,3.376
+901002,Sample Stop 1002,Sample Road,Hecla,MO,0,2.982
+901003,Sample Stop 1003,Sample Road,Hest,MO,0,3.073
+901004,Sample Stop 1004,Sample Road,Horton,MO,0,3.585
+901005,Sample Stop 1005,Sample Road,Isadora,MO,0,3.638
+901006,Sample Stop 1006,Sample Road,Iuka Springs,MO,0,4.144
+901007,Sample Stop 1007,Sample Road,Livonia,MO,0,3.546
+901008,Sample Stop 1008,Sample Road,Magill,MO,0,3.653
+901009,Sample Stop 1009,Sample Road,Magnolia,MO,0,3.008
+901010,Sample Stop 1010,Sample Road,Morgan,MO,0,3.379
+901011,Sample Stop 1011,Sample Road,Morton,MO,0,3.192
+901012,Sample Stop 1012,Sample Road,Neola,MO,0,3.774
+901013,Sample Stop 1013,Sample Road,New Melle,MO,0,3.174
+901014,Sample Stop 1014,Sample Road,Norfolk Historical,MO,0,3.100
+901015,Sample Stop 1015,Sample Road,Northcut,MO,0,3.315
+901016,Sample Stop 1016,Sample Road,Oak,MO,0,3.459
+901017,Sample Stop 1017,Sample Road,Pleasant Hope,MO,0,3.274
+901018,Sample Stop 1018,Sample Road,Possum Walk,MO,0,3.648
+901019,Sample Stop 1019,Sample Road,Racine,MO,0,3.054
+901020,Sample Stop 1020,Sample Road,Rhineland,MO,0,4.032
+901021,Sample Stop 1021,Sample Road,Roanoke,MO,0,3.772
+901022,Sample Stop 1022,Sample Road,Rowena,MO,0,3.549
+901023,Sample Stop 1023,Sample Road,Salcedo,MO,0,2.881
+901024,Sample Stop 1024,Sample Road,Sonora,MO,0,3.256
+901025,Sample Stop 1025,Sample Road,Stanley,MO,0,3.766
+901026,Sample Stop 1026,Sample Road,Township Of Black Pond,MO,0,3.703
+901027,Sample Stop 1027,Sample Road,Township Of Calumet,MO,0,3.937
+901028,Sample Stop 1028,Sample Road,Township Of Gladden,MO,0,4.048
+901029,Sample Stop 1029,Sample Road,Township Of Howard,MO,0,3.242
+901030,Sample Stop 1030,Sample Road,Township Of Knobview,MO,0,3.491
+901031,Sample Stop 1031,Sample Road,Township Of Monett,MO,0,3.262
+901032,Sample Stop 1032,Sample Road,Township Of Saint Francois,MO,0,2.979
+901033,Sample Stop 1033,Sample Road,Township Of South Moniteau,MO,0,2.996
+901034,Sample Stop 1034,Sample Road,Township Of Walnut Creek,MO,0,3.159
+901035,Sample Stop 1035,Sample Road,Township Of West Peculiar,MO,0,2.923
+901036,Sample Stop 1036,Sample Road,Township Of York,MO,0,3.554
+901037,Sample Stop 1037,Sample Road,Vandalia,MO,0,3.784
+901038,Sample Stop 1038,Sample Road,White Rock,MO,0,3.588
+901039,Sample Stop 1039,Sample Road,Wimmer,MO,0,3.759
+901040,Sample Stop 1040,Sample Road,Windy Curve,MO,0,3.117
+901041,Sample Stop 1041,Sample Road,Winner,MO,0,3.079
+901042,Sample Stop 1042,Sample Road,Acker Historical,MS,0,3.595
+901043,Sample Stop 1043,Sample Road,Battles,MS,0,4.038
+901044,Sample Stop 1044,Sample Road,Beatline,MS,0,3.391
+901045,Sample Stop 1045,Sample Road,Beatty,MS,0,2.806
+901046,Sample Stop 1046,Sample Road,Cantwell Mill,MS,0,2.828
+901047,Sample Stop 1047,Sample Road,Deer Mobile Park,MS,0,3.227
+901048,Sample Stop 1048,Sample Road,Donovan Historical,MS,0,3.662
+901049,Sample Stop 1049,Sample Road,Dover,MS,0,2.918
+901050,Sample Stop 1050,Sample Road,East Lincoln,MS,0,3.114
+901051,Sample Stop 1051,Sample Road,Fords Creek,MS,0,3.753
+901052,Sample Stop 1052,Sample Road,Fulcher,MS,0,4.179
+901053,Sample Stop 1053,Sample Road,Gerlach Mill,MS,0,3.278
+901054,Sample Stop 1054,Sample Road,Grattam Historical,MS,0,3.642
+901055,Sample Stop 1055,Sample Road,Gunn,MS,0,3.526
+901056,Sample Stop 1056,Sample Road,Hankinson,MS,0,2.832
+901057,Sample Stop 1057,Sample Road,Malvina,MS,0,3.262
+901058,Sample Stop 1058,Sample Road,Marietta,MS,0,2.995
+901059,Sample Stop 1059,Sample Road,Marksville,MS,0,3.151
+901060,Sample Stop 1060,Sample Road,Meadville,MS,0,3.878
+901061,Sample Stop 1061,Sample Road,Monarch,MS,0,3.754
+901062,Sample Stop 1062,Sample Road,Ofahoma,MS,0,2.857
+901063,Sample Stop 1063,Sample Road,Old Myrtle,MS,0,2.908
+901064,Sample Stop 1064,Sample Road,Old Narkeetah Historical,MS,0,3.815
+901065,Sample Stop 1065,Sample Road,Pyland,MS,0,2.944
+901066,Sample Stop 1066,Sample Road,Smedes,MS,0,3.244
+901067,Sample Stop 1067,Sample Road,South Pascagoula,MS,0,3.177
+901068,Sample Stop 1068,Sample Road,Swan Lake,MS,0,2.870
+901069,Sample Stop 1069,Sample Road,Tallahoma Historical,MS,0,2.844
+901070,Sample Stop 1070,Sample Road,Teckville,MS,0,2.995
+901071,Sample Stop 1071,Sample Road,Terry,MS,0,3.359
+901072,Sample Stop 1072,Sample Road,Turkey Creek,MS,0,4.107
+901073,Sample Stop 1073,Sample Road,Wiggins,MS,0,3.694
+901074,Sample Stop 1074,Sample Road,Wilmot,MS,0,3.139
+901075,Sample Stop 1075,Sample Road,Ahles,MT,0,3.752
+901076,Sample Stop 1076,Sample Road,Allen Historical,MT,0,3.183
+901077,Sample Stop 1077,Sample Road,Amador Historical,MT,0,3.521
+901078,Sample Stop 1078,Sample Road,Bakers Historical,MT,0,3.251
+901079,Sample Stop 1079,Sample Road,Barker,MT,0,4.128
+901080,Sample Stop 1080,Sample Road,Bearpaw Historical,MT,0,3.293
+901081,Sample Stop 1081,Sample Road,Beaver Flats Historical,MT,0,3.925
+901082,Sample Stop 1082,Sample Road,Been Historical,MT,0,3.698
+901083,Sample Stop 1083,Sample Road,Bell Ranch Colony,MT,0,3.981
+901084,Sample Stop 1084,Sample Road,Benton Lake Historical,MT,0,3.649
+901085,Sample Stop 1085,Sample Road,Big Sag,MT,0,4.019
+901086,Sample Stop 1086,Sample Road,Big Sky Meadow Village,MT,0,3.367
+901087,Sample Stop 1087,Sample Road,Birney,MT,0,3.751
+901088,Sample Stop 1088,Sample Road,Bishop Place,MT,0,3.669
+901089,Sample Stop 1089,Sample Road,Blanchards Corner,MT,0,3.539
+901090,Sample Stop 1090,Sample Road,Bridger,MT,0,3.590
+901091,Sample Stop 1091,Sample Road,Brinkman Historical,MT,0,3.550
+901092,Sample Stop 1092,Sample Road,Busteed,MT,0,3.351
+901093,Sample Stop 1093,Sample Road,Butte Creek,MT,0,4.058
+901094,Sample Stop 1094,Sample Road,Cartersville,MT,0,3.686
+901095,Sample Stop 1095,Sample Road,Chelsea,MT,0,3.569
+901096,Sample Stop 1096,Sample Road,Cherry Ridge Ranch,MT,0,2.876
+901097,Sample Stop 1097,Sample Road,Cleiv,MT,0,3.512
+901098,Sample Stop 1098,Sample Road,Dodge Summit,MT,0,3.045
+901099,Sample Stop 1099,Sample Road,Dodson,MT,0,3.101
+901100,Sample Stop 1100,Sample Road,Dryhead Historical,MT,0,3.408
+901101,Sample Stop 1101,Sample Road,East Glacier Park,MT,0,3.564
+901102,Sample Stop 1102,Sample Road,East Malta Colony,MT,0,3.151
+901103,Sample Stop 1103,Sample Road,Elliston,MT,0,3.179
+901104,Sample Stop 1104,Sample Road,Elloam Historical,MT,0,3.542
+901105,Sample Stop 1105,Sample Road,Emory Historical,MT,0,3.463
+901106,Sample Stop 1106,Sample Road,Fischer Park,MT,0,3.365
+901107,Sample Stop 1107,Sample Road,Forest Acres Mobile Home Park,MT,0,2.945
+901108,Sample Stop 1108,Sample Road,Fox Lake,MT,0,3.323
+901109,Sample Stop 1109,Sample Road,French Gulch Historical,MT,0,3.716
+901110,Sample Stop 1110,Sample Road,Galata,MT,0,3.562
+901111,Sample Stop 1111,Sample Road,Garland,MT,0,3.563
+901112,Sample Stop 1112,Sample Road,Geraldine,MT,0,3.981
+901113,Sample Stop 1113,Sample Road,Glendale Colony,MT,0,3.812
+901114,Sample Stop 1114,Sample Road,Glendive,MT,0,3.758
+901115,Sample Stop 1115,Sample Road,Grisdella Historical,MT,0,2.843
+901116,Sample Stop 1116,Sample Road,Hammond,MT,0,3.231
+901117,Sample Stop 1117,Sample Road,Haxby,MT,0,3.755
+901118,Sample Stop 1118,Sample Road,Hedgesville,MT,0,3.018
+901119,Sample Stop 1119,Sample Road,Hibbard Historical,MT,0,4.079
+901120,Sample Stop 1120,Sample Road,Hildreth,MT,0,2.999
+901121,Sample Stop 1121,Sample Road,Hinsdale,MT,0,4.031
+901122,Sample Stop 1122,Sample Road,Huntley,MT,0,3.103
+901123,Sample Stop 1123,Sample Road,Huson,MT,0,3.978
+901124,Sample Stop 1124,Sample Road,Janney,MT,0,3.988
+901125,Sample Stop 1125,Sample Road,Julian Historical,MT,0,3.270
+901126,Sample Stop 1126,Sample Road,Kilby Butte Colony,MT,0,4.044
+901127,Sample Stop 1127,Sample Road,Kingley,MT,0,3.024
+901128,Sample Stop 1128,Sample Road,Kingsbury Colony,MT,0,3.989
+901129,Sample Stop 1129,Sample Road,Kirby,MT,0,3.334
+901130,Sample Stop 1130,Sample Road,Knobs Historical,MT,0,3.416
+901131,Sample Stop 1131,Sample Road,La Hood Park,MT,0,2.965
+901132,Sample Stop 1132,Sample Road,Lakeview,MT,0,3.641
+901133,Sample Stop 1133,Sample Road,Lazy Day Historical,MT,0,3.178
+901134,Sample Stop 1134,Sample Road,Ledger,MT,0,3.734
+901135,Sample Stop 1135,Sample Road,Lee Historical,MT,0,3.919
+901136,Sample Stop 1136,Sample Road,Lima,MT,0,3.645
+901137,Sample Stop 1137,Sample Road,Manger,MT,0,2.811
+901138,Sample Stop 1138,Sample Road,Mcelroy,MT,0,4.133
+901139,Sample Stop 1139,Sample Road,Mcrae Historical,MT,0,4.088
+901140,Sample Stop 1140,Sample Road,Mctwiggan Historical,MT,0,3.700
+901141,Sample Stop 1141,Sample Road,Mid Canon,MT,0,3.331
+901142,Sample Stop 1142,Sample Road,Millegan,MT,0,3.587
+901143,Sample Stop 1143,Sample Road,Minneota Historical,MT,0,4.036
+901144,Sample Stop 1144,Sample Road,Molt,MT,0,3.443
+901145,Sample Stop 1145,Sample Road,Montana City,MT,0,3.891
+901146,Sample Stop 1146,Sample Road,Murray Place,MT,0,3.638
+901147,Sample Stop 1147,Sample Road,Ollie,MT,0,3.391
+901148,Sample Stop 1148,Sample Road,Outlook,MT,0,4.107
+901149,Sample Stop 1149,Sample Road,Ovando,MT,0,3.372
+901150,Sample Stop 1150,Sample Road,Packers,MT,0,3.648
+901151,Sample Stop 1151,Sample Road,Paxton Historical,MT,0,2.875
+901152,Sample Stop 1152,Sample Road,Pinnacle,MT,0,3.459
+901153,Sample Stop 1153,Sample Road,Pioneer Junction,MT,0,2.852
+901154,Sample Stop 1154,Sample Road,Polaris,MT,0,3.786
+901155,Sample Stop 1155,Sample Road,Powderville,MT,0,2.801
+901156,Sample Stop 1156,Sample Road,Power Plant Historical,MT,0,2.859
+901157,Sample Stop 1157,Sample Road,Princeton,MT,0,2.956
+901158,Sample Stop 1158,Sample Road,Quigley,MT,0,2.995
+901159,Sample Stop 1159,Sample Road,Ragland Bench Historical,MT,0,3.511
+901160,Sample Stop 1160,Sample Road,Ramburg Historical,MT,0,3.299
+901161,Sample Stop 1161,Sample Road,Rankin Place,MT,0,3.179
+901162,Sample Stop 1162,Sample Road,Reuter Historical,MT,0,4.177
+901163,Sample Stop 1163,Sample Road,Riders Trailer Court,MT,0,4.073
+901164,Sample Stop 1164,Sample Road,Roanwood,MT,0,3.717
+901165,Sample Stop 1165,Sample Road,Robinson,MT,0,3.923
+901166,Sample Stop 1166,Sample Road,Rocky Crossing,MT,0,3.948
+901167,Sample Stop 1167,Sample Road,Romsett Summer Home Area,MT,0,3.143
+901168,Sample Stop 1168,Sample Road,Rose Hill Historical,MT,0,3.932
+901169,Sample Stop 1169,Sample Road,Saint Xavier,MT,0,3.136
+901170,Sample Stop 1170,Sample Road,Salmon Prairie,MT,0,3.587
+901171,Sample Stop 1171,Sample Road,Sayle,MT,0,3.301
+901172,Sample Stop 1172,Sample Road,Saypo,MT,0,3.022
+901173,Sample Stop 1173,Sample Road,Shields,MT,0,3.888
+901174,Sample Stop 1174,Sample Road,Silver King Historical,MT,0,4.083
+901175,Sample Stop 1175,Sample Road,Simpson,MT,0,3.239
+901176,Sample Stop 1176,Sample Road,Slab Crossing,MT,0,4.032
+901177,Sample Stop 1177,Sample Road,Smiths Trailer Court,MT,0,3.285
+901178,Sample Stop 1178,Sample Road,Spring Valley Historical,MT,0,3.721
+901179,Sample Stop 1179,Sample Road,Sula,MT,0,4.194
+901180,Sample Stop 1180,Sample Road,Sullivan Historical,MT,0,3.881
+901181,Sample Stop 1181,Sample Road,Sunburst,MT,0,2.878
+901182,Sample Stop 1182,Sample Road,Sutherland Historical,MT,0,3.409
+901183,Sample Stop 1183,Sample Road,Swiftcurrent,MT,0,3.327
+901184,Sample Stop 1184,Sample Road,Thoeny,MT,0,3.212
+901185,Sample Stop 1185,Sample Road,Tobacco,MT,0,3.943
+901186,Sample Stop 1186,Sample Road,Town And Country Trailer Park,MT,0,3.417
+901187,Sample Stop 1187,Sample Road,Trine Historical,MT,0,3.779
+901188,Sample Stop 1188,Sample Road,Turner,MT,0,3.689
+901189,Sample Stop 1189,Sample Road,Twin Creeks,MT,0,3.527
+901190,Sample Stop 1190,Sample Road,Twodot,MT,0,2.878
+901191,Sample Stop 1191,Sample Road,Union Historical,MT,0,3.742
+901192,Sample Stop 1192,Sample Road,University Heights,MT,0,4.048
+901193,Sample Stop 1193,Sample Road,Victor,MT,0,3.041
+901194,Sample Stop 1194,Sample Road,Virginia City,MT,0,3.700
+901195,Sample Stop 1195,Sample Road,Weldon,MT,0,3.482
+901196,Sample Stop 1196,Sample Road,West Lewistown,MT,0,3.277
+901197,Sample Stop 1197,Sample Road,Westmore,MT,0,3.795
+901198,Sample Stop 1198,Sample Road,White City,MT,0,4.165
+901199,Sample Stop 1199,Sample Road,White Historical,MT,0,2.830
+901200,Sample Stop 1200,Sample Road,White Pine,MT,0,4.056
+901201,Sample Stop 1201,Sample Road,Whitlash,MT,0,3.337
+901202,Sample Stop 1202,Sample Road,Windham,MT,0,3.967
+901203,Sample Stop 1203,Sample Road,Winnett,MT,0,3.045
+901204,Sample Stop 1204,Sample Road,Wormser Historical,MT,0,3.803
+901205,Sample Stop 1205,Sample Road,X Crossing,MT,0,2.940
+901206,Sample Stop 1206,Sample Road,Yakt Historical,MT,0,3.270
+901207,Sample Stop 1207,Sample Road,Ynot Historical,MT,0,4.158
+901208,Sample Stop 1208,Sample Road,Batts Crossroads,NC,0,3.719
+901209,Sample Stop 1209,Sample Road,Beach Land Landing,NC,0,3.898
+901210,Sample Stop 1210,Sample Road,Bear Poplar,NC,0,3.446
+901211,Sample Stop 1211,Sample Road,Bridgewater,NC,0,3.460
+901212,Sample Stop 1212,Sample Road,Buxton,NC,0,3.490
+901213,Sample Stop 1213,Sample Road,Camp Springs,NC,0,3.882
+901214,Sample Stop 1214,Sample Road,Cape Lookout,NC,0,3.813
+901215,Sample Stop 1215,Sample Road,Cashiers,NC,0,3.071
+901216,Sample Stop 1216,Sample Road,Ceramic Historical,NC,0,3.417
+901217,Sample Stop 1217,Sample Road,Darlington,NC,0,3.559
+901218,Sample Stop 1218,Sample Road,Fairbrook,NC,0,3.600
+901219,Sample Stop 1219,Sample Road,Holden Beach,NC,0,4.097
+901220,Sample Stop 1220,Sample Road,Jordan,NC,0,3.976
+901221,Sample Stop 1221,Sample Road,Keener,NC,0,3.010
+901222,Sample Stop 1222,Sample Road,Lawsons Mill,NC,0,3.327
+901223,Sample Stop 1223,Sample Road,Lennons Crossroads,NC,0,2.953
+901224,Sample Stop 1224,Sample Road,Matthews Park,NC,0,2.837
+901225,Sample Stop 1225,Sample Road,Mount Tirzah,NC,0,2.904
+901226,Sample Stop 1226,Sample Road,Oakdale,NC,0,3.056
+901227,Sample Stop 1227,Sample Road,Ola,NC,0,3.873
+901228,Sample Stop 1228,Sample Road,Peoria,NC,0,3.734
+901229,Sample Stop 1229,Sample Road,Pinebluff,NC,0,3.917
+901230,Sample Stop 1230,Sample Road,Point Emerald Villas,NC,0,3.204
+901231,Sample Stop 1231,Sample Road,Ponzer,NC,0,3.018
+901232,Sample Stop 1232,Sample Road,Poplar Branch,NC,0,4.161
+901233,Sample Stop 1233,Sample Road,Scotts Mill,NC,0,3.956
+901234,Sample Stop 1234,Sample Road,Sheephead Rock,NC,0,4.125
+901235,Sample Stop 1235,Sample Road,Stony Knoll,NC,0,2.826
+901236,Sample Stop 1236,Sample Road,Township Of Ansonville,NC,0,3.355
+901237,Sample Stop 1237,Sample Road,Township Of Belvidere,NC,0,3.687
+901238,Sample Stop 1238,Sample Road,Township Of Emmons,NC,0,3.831
+901239,Sample Stop 1239,Sample Road,Township Of Frenches Creek,NC,0,4.078
+901240,Sample Stop 1240,Sample Road,Township Of Matthews,NC,0,3.553
+901241,Sample Stop 1241,Sample Road,Township Of Ocracoke,NC,0,3.347
+901242,Sample Stop 1242,Sample Road,Township Of Reems Creek,NC,0,2.807
+901243,Sample Stop 1243,Sample Road,Township Of Saint Johns,NC,0,3.925
+901244,Sample Stop 1244,Sample Road,Township Of Tusquittee,NC,0,4.175
+901245,Sample Stop 1245,Sample Road,Uncle Jimmys Landing,NC,0,4.070
+901246,Sample Stop 1246,Sample Road,University Hills,NC,0,3.727
+901247,Sample Stop 1247,Sample Road,Vannoy,NC,0,3.279
+901248,Sample Stop 1248,Sample Road,Webbs,NC,0,3.135
+901249,Sample Stop 1249,Sample Road,Wehutty,NC,0,3.885
+901250,Sample Stop 1250,Sample Road,Weldons Mill,NC,0,4.110
+901251,Sample Stop 1251,Sample Road,Whortonsville,NC,0,4.144
+901252,Sample Stop 1252,Sample Road,Woodside,NC,0,3.046
+901253,Sample Stop 1253,Sample Road,Anselm,ND,0,3.619
+901254,Sample Stop 1254,Sample Road,Atcoal,ND,0,3.518
+901255,Sample Stop 1255,Sample Road,Carbury,ND,0,3.398
+901256,Sample Stop 1256,Sample Road,City Of Bathgate,ND,0,3.912
+901257,Sample Stop 1257,Sample Road,City Of Berthold,ND,0,4.110
+901258,Sample Stop 1258,Sample Road,City Of Springbrook,ND,0,3.814
+901259,Sample Stop 1259,Sample Road,Croff,ND,0,3.780
+901260,Sample Stop 1260,Sample Road,Emmet,ND,0,3.767
+901261,Sample Stop 1261,Sample Road,Fallon,ND,0,3.715
+901262,Sample Stop 1262,Sample Road,Kintyre,ND,0,3.551
+901263,Sample Stop 1263,Sample Road,Kuroki,ND,0,3.147
+901264,Sample Stop 1264,Sample Road,Livona,ND,0,3.891
+901265,Sample Stop 1265,Sample Road,Lowell,ND,0,2.967
+901266,Sample Stop 1266,Sample Road,Marshall,ND,0,3.701
+901267,Sample Stop 1267,Sample Road,Munster,ND,0,3.342
+901268,Sample Stop 1268,Sample Road,New Hradec,ND,0,3.584
+901269,Sample Stop 1269,Sample Road,Perella,ND,0,3.698
+901270,Sample Stop 1270,Sample Road,Township Of Acme,ND,0,3.470
+901271,Sample Stop 1271,Sample Road,Township Of Ambrose,ND,0,4.169
+901272,Sample Stop 1272,Sample Road,Township Of Antelope Creek,ND,0,3.135
+901273,Sample Stop 1273,Sample Road,Township Of Ashland,ND,0,2.817
+901274,Sample Stop 1274,Sample Road,Township Of Black Loam,ND,0,4.137
+901275,Sample Stop 1275,Sample Road,Township Of Bull Butte,ND,0,3.237
+901276,Sample Stop 1276,Sample Road,Township Of Clear Lake,ND,0,3.189
+901277,Sample Stop 1277,Sample Road,Township Of Colfax,ND,0,3.382
+901278,Sample Stop 1278,Sample Road,Township Of Colquhoun,ND,0,3.633
+901279,Sample Stop 1279,Sample Road,Township Of Denbigh,ND,0,4.181
+901280,Sample Stop 1280,Sample Road,Township Of Forward,ND,0,3.791
+901281,Sample Stop 1281,Sample Road,Township Of Ghylin,ND,0,3.246
+901282,Sample Stop 1282,Sample Road,Township Of Glenmore,ND,0,3.549
+901283,Sample Stop 1283,Sample Road,Township Of Grand River,ND,0,3.428
+901284,Sample Stop 1284,Sample Road,Township Of Greatstone,ND,0,3.502
+901285,Sample Stop 1285,Sample Road,Township Of Harding,ND,0,3.385
+901286,Sample Stop 1286,Sample Road,Township Of Irvine,ND,0,3.035
+901287,Sample Stop 1287,Sample Road,Township Of Lake Washington,ND,0,3.354
+901288,Sample Stop 1288,Sample Road,Township Of Latona,ND,0,3.345
+901289,Sample Stop 1289,Sample Road,Township Of Lee,ND,0,3.081
+901290,Sample Stop 1290,Sample Road,Township Of Linden,ND,0,3.944
+901291,Sample Stop 1291,Sample Road,Township Of Maryland,ND,0,3.304
+901292,Sample Stop 1292,Sample Road,Township Of Meyer,ND,0,3.012
+901293,Sample Stop 1293,Sample Road,Township Of New England,ND,0,3.594
+901294,Sample Stop 1294,Sample Road,Township Of Northwood,ND,0,3.983
+901295,Sample Stop 1295,Sample Road,Township Of Palermo,ND,0,3.893
+901296,Sample Stop 1296,Sample Road,Township Of Pleasant Valley,ND,0,3.671
+901297,Sample Stop 1297,Sample Road,Township Of Rich,ND,0,3.823
+901298,Sample Stop 1298,Sample Road,Township Of Rogers,ND,0,3.271
+901299,Sample Stop 1299,Sample Road,Township Of Sand Creek,ND,0,3.000
+901300,Sample Stop 1300,Sample Road,Township Of Sidney,ND,0,3.157
+901301,Sample Stop 1301,Sample Road,Township Of Strassburg,ND,0,3.289
+901302,Sample Stop 1302,Sample Road,Township Of Strong,ND,0,3.191
+901303,Sample Stop 1303,Sample Road,Township Of Wiser,ND,0,3.455
+901304,Sample Stop 1304,Sample Road,Unorganized Territory Of East Logan,ND,0,3.009
+901305,Sample Stop 1305,Sample Road,Unorganized Territory Of East Oliver,ND,0,2.982
+901306,Sample Stop 1306,Sample Road,Unorganized Territory Of Fort Berthold,ND,0,3.154
+901307,Sample Stop 1307,Sample Road,Unorganized Territory Of North Billings,ND,0,3.075
+901308,Sample Stop 1308,Sample Road,Unorganized Territory Of North Rolette,ND,0,3.922
+901309,Sample Stop 1309,Sample Road,Unorganized Territory Of West Oliver,ND,0,3.553
+901310,Sample Stop 1310,Sample Road,Vang,ND,0,3.078
+901311,Sample Stop 1311,Sample Road,Voss,ND,0,3.401
+901312,Sample Stop 1312,Sample Road,Wollman Ranch Colony,ND,0,4.021
+901313,Sample Stop 1313,Sample Road,Albany Historical,NE,0,3.609
+901314,Sample Stop 1314,Sample Road,Anselmo,NE,0,3.575
+901315,Sample Stop 1315,Sample Road,Arthur,NE,0,3.348
+901316,Sample Stop 1316,Sample Road,Berea,NE,0,3.074
+901317,Sample Stop 1317,Sample Road,Boelus,NE,0,3.676
+901318,Sample Stop 1318,Sample Road,Broadwater,NE,0,2.908
+901319,Sample Stop 1319,Sample Road,Brocksburg,NE,0,3.901
+901320,Sample Stop 1320,Sample Road,Brownlee,NE,0,2.881
+901321,Sample Stop 1321,Sample Road,Burr,NE,0,3.845
+901322,Sample Stop 1322,Sample Road,Chadron,NE,0,3.336
+901323,Sample Stop 1323,Sample Road,Champion,NE,0,3.755
+901324,Sample Stop 1324,Sample Road,City Of Valentine,NE,0,3.627
+901325,Sample Stop 1325,Sample Road,Colton,NE,0,2.981
+901326,Sample Stop 1326,Sample Road,Devils Gap,NE,0,3.554
+901327,Sample Stop 1327,Sample Road,Dix,NE,0,2.904
+901328,Sample Stop 1328,Sample Road,Dodge,NE,0,3.138
+901329,Sample Stop 1329,Sample Road,Duluth,NE,0,3.334
+901330,Sample Stop 1330,Sample Road,Ericson,NE,0,3.200
+901331,Sample Stop 1331,Sample Road,Funk,NE,0,3.726
+901332,Sample Stop 1332,Sample Road,Hayes Center,NE,0,4.182
+901333,Sample Stop 1333,Sample Road,Hord,NE,0,3.300
+901334,Sample Stop 1334,Sample Road,Humphrey,NE,0,3.974
+901335,Sample Stop 1335,Sample Road,Jennings Historical,NE,0,3.115
+901336,Sample Stop 1336,Sample Road,L And L Mobile Home Park,NE,0,3.793
+901337,Sample Stop 1337,Sample Road,Lodi,NE,0,3.287
+901338,Sample Stop 1338,Sample Road,Loma,NE,0,3.550
+901339,Sample Stop 1339,Sample Road,Loretto,NE,0,2.924
+901340,Sample Stop 1340,Sample Road,Marsland,NE,0,3.958
+901341,Sample Stop 1341,Sample Road,Maxwell,NE,0,3.092
+901342,Sample Stop 1342,Sample Road,Mclean,NE,0,3.449
+901343,Sample Stop 1343,Sample Road,Melbeta,NE,0,3.206
+901344,Sample Stop 1344,Sample Road,Melia,NE,0,3.934
+901345,Sample Stop 1345,Sample Road,Merriman,NE,0,3.630
+901346,Sample Stop 1346,Sample Road,Nenzel,NE,0,3.661
+901347,Sample Stop 1347,Sample Road,Orella,NE,0,3.857
+901348,Sample Stop 1348,Sample Road,Osceola,NE,0,3.157
+901349,Sample Stop 1349,Sample Road,Rackett,NE,0,2.882
+901350,Sample Stop 1350,Sample Road,Raven,NE,0,3.960
+901351,Sample Stop 1351,Sample Road,Saint Johns Trailer Court,NE,0,3.242
+901352,Sample Stop 1352,Sample Road,Spurior Place,NE,0,3.937
+901353,Sample Stop 1353,Sample Road,Stapleton,NE,0,4.139
+901354,Sample Stop 1354,Sample Road,Stockville,NE,0,3.681
+901355,Sample Stop 1355,Sample Road,Sutherland,NE,0,2.945
+901356,Sample Stop 1356,Sample Road,Sybrant,NE,0,3.996
+901357,Sample Stop 1357,Sample Road,Township Of Chelsea,NE,0,3.687
+901358,Sample Stop 1358,Sample Road,Township Of Clatonia,NE,0,3.144
+901359,Sample Stop 1359,Sample Road,Township Of Corner,NE,0,3.091
+901360,Sample Stop 1360,Sample Road,Township Of Cottonwood,NE,0,3.511
+901361,Sample Stop 1361,Sample Road,Township Of Elk Creek,NE,0,2.970
+901362,Sample Stop 1362,Sample Road,Township Of Lone Tree,NE,0,4.068
+901363,Sample Stop 1363,Sample Road,Township Of Royal,NE,0,3.791
+901364,Sample Stop 1364,Sample Road,Township Of Shamrock,NE,0,3.947
+901365,Sample Stop 1365,Sample Road,Township Of Spencer,NE,0,3.337
+901366,Sample Stop 1366,Sample Road,Township Of Summit,NE,0,4.092
+901367,Sample Stop 1367,Sample Road,Tryon,NE,0,2.988
+901368,Sample Stop 1368,Sample Road,Wright City Trailer Court,NE,0,3.803
+901369,Sample Stop 1369,Sample Road,Cornish Flat,NH,0,3.156
+901370,Sample Stop 1370,Sample Road,Gosport,NH,0,2.805
+901371,Sample Stop 1371,Sample Road,Hill,NH,0,2.969
+901372,Sample Stop 1372,Sample Road,Idlewilde,NH,0,3.082
+901373,Sample Stop 1373,Sample Road,Kearsarge,NH,0,3.869
+901374,Sample Stop 1374,Sample Road,Lincoln,NH,0,3.329
+901375,Sample Stop 1375,Sample Road,South Danville,NH,0,3.475
+901376,Sample Stop 1376,Sample Road,Swanzey Station,NH,0,3.659
+901377,Sample Stop 1377,Sample Road,Town Of Middleton,NH,0,3.175
+901378,Sample Stop 1378,Sample Road,Town Of Mont Vernon,NH,0,3.694
+901379,Sample Stop 1379,Sample Road,Township Of Cambridge,NH,0,3.740
+901380,Sample Stop 1380,Sample Road,Beach Haven Heights,NJ,0,4.090
+901381,Sample Stop 1381,Sample Road,City Of Corbin City,NJ,0,3.504
+901382,Sample Stop 1382,Sample Road,Diamond Beach,NJ,0,3.997
+901383,Sample Stop 1383,Sample Road,Frankfort,NJ,0,4.155
+901384,Sample Stop 1384,Sample Road,Lafayette,NJ,0,3.876
+901385,Sample Stop 1385,Sample Road,Leisuretowne,NJ,0,3.390
+901386,Sample Stop 1386,Sample Road,Sea Breeze,NJ,0,3.181
+901387,Sample Stop 1387,Sample Road,South Seaside Park,NJ,0,2.937
+901388,Sample Stop 1388,Sample Road,Apache,NM,0,3.963
+901389,Sample Stop 1389,Sample Road,Archuleta,NM,0,2.981
+901390,Sample Stop 1390,Sample Road,Baird Place,NM,0,3.583
+901391,Sample Stop 1391,Sample Road,Berino,NM,0,3.436
+901392,Sample Stop 1392,Sample Road,Bingham,NM,0,2.863
+901393,Sample Stop 1393,Sample Road,Black Lake,NM,0,3.100
+901394,Sample Stop 1394,Sample Road,Bland,NM,0,3.952
+901395,Sample Stop 1395,Sample Road,Box Bar Place,NM,0,3.554
+901396,Sample Stop 1396,Sample Road,Buckeye,NM,0,4.094
+901397,Sample Stop 1397,Sample Road,Chelwood Park,NM,0,4.071
+901398,Sample Stop 1398,Sample Road,Chloride,NM,0,2.932
+901399,Sample Stop 1399,Sample Road,Cloverdale,NM,0,3.749
+901400,Sample Stop 1400,Sample Road,Colmor,NM,0,2.860
+901401,Sample Stop 1401,Sample Road,Colonias,NM,0,3.392
+901402,Sample Stop 1402,Sample Road,Cooper,NM,0,3.418
+901403,Sample Stop 1403,Sample Road,Cotton City,NM,0,4.140
+901404,Sample Stop 1404,Sample Road,Cottonwood,NM,0,3.633
+901405,Sample Stop 1405,Sample Road,Crocker,NM,0,3.066
+901406,Sample Stop 1406,Sample Road,Cudei,NM,0,3.514
+901407,Sample Stop 1407,Sample Road,Dahlia,NM,0,3.531
+901408,Sample Stop 1408,Sample Road,Dog Canyon Estates,NM,0,3.076
+901409,Sample Stop 1409,Sample Road,Dwyer,NM,0,3.304
+901410,Sample Stop 1410,Sample Road,El Monte Rojo,NM,0,4.028
+901411,Sample Stop 1411,Sample Road,Encinoso,NM,0,4.174
+901412,Sample Stop 1412,Sample Road,Farley,NM,0,3.888
+901413,Sample Stop 1413,Sample Road,Gila Hot Springs,NM,0,2.890
+901414,Sample Stop 1414,Sample Road,Glenwood,NM,0,4.068
+901415,Sample Stop 1415,Sample Road,Guess Place,NM,0,3.442
+901416,Sample Stop 1416,Sample Road,Guy,NM,0,3.968
+901417,Sample Stop 1417,Sample Road,Herrera,NM,0,3.047
+901418,Sample Stop 1418,Sample Road,Hondo,NM,0,3.007
+901419,Sample Stop 1419,Sample Road,Hope,NM,0,4.069
+901420,Sample Stop 1420,Sample Road,Hospah,NM,0,3.200
+901421,Sample Stop 1421,Sample Road,Hot Springs,NM,0,2.860
+901422,Sample Stop 1422,Sample Road,Illinois Camp,NM,0,3.501
+901423,Sample Stop 1423,Sample Road,La Lande,NM,0,4.187
+901424,Sample Stop 1424,Sample Road,Largo,NM,0,3.970
+901425,Sample Stop 1425,Sample Road,Lesbia,NM,0,3.355
+901426,Sample Stop 1426,Sample Road,Lindrith,NM,0,4.190
+901427,Sample Stop 1427,Sample Road,Lobato,NM,0,3.915
+901428,Sample Stop 1428,Sample Road,Malpais,NM,0,3.979
+901429,Sample Stop 1429,Sample Road,Mccartys Village,NM,0,3.705
+901430,Sample Stop 1430,Sample Road,Mcfarlands,NM,0,3.352
+901431,Sample Stop 1431,Sample Road,Mcgreggor Place,NM,0,4.068
+901432,Sample Stop 1432,Sample Road,Mesa,NM,0,3.459
+901433,Sample Stop 1433,Sample Road,Mill Place,NM,0,4.108
+901434,Sample Stop 1434,Sample Road,Missouri Plaza Historical,NM,0,3.573
+901435,Sample Stop 1435,Sample Road,Montoya,NM,0,4.074
+901436,Sample Stop 1436,Sample Road,Nageezi,NM,0,3.468
+901437,Sample Stop 1437,Sample Road,Navajo,NM,0,3.398
+901438,Sample Stop 1438,Sample Road,Old Horse Springs,NM,0,3.624
+901439,Sample Stop 1439,Sample Road,Olive,NM,0,3.244
+901440,Sample Stop 1440,Sample Road,Organ,NM,0,3.009
+901441,Sample Stop 1441,Sample Road,Peveler Place,NM,0,3.625
+901442,Sample Stop 1442,Sample Road,Pi On,NM,0,3.991
+901443,Sample Stop 1443,Sample Road,Progresso,NM,0,3.189
+901444,Sample Stop 1444,Sample Road,Pronto,NM,0,4.011
+901445,Sample Stop 1445,Sample Road,Queen,NM,0,3.902
+901446,Sample Stop 1446,Sample Road,Red Bluff,NM,0,3.886
+901447,Sample Stop 1447,Sample Road,Red Lake Historical,NM,0,3.381
+901448,Sample Stop 1448,Sample Road,Riley,NM,0,4.198
+901449,Sample Stop 1449,Sample Road,Rincon,NM,0,3.907
+901450,Sample Stop 1450,Sample Road,Rock Springs,NM,0,3.606
+901451,Sample Stop 1451,Sample Road,Rosebud Farms,NM,0,2.959
+901452,Sample Stop 1452,Sample Road,Ruyle Place,NM,0,3.603
+901453,Sample Stop 1453,Sample Road,Saint Vrain,NM,0,2.820
+901454,Sample Stop 1454,Sample Road,Salt Lake,NM,0,4.063
+901455,Sample Stop 1455,Sample Road,San Luis,NM,0,3.271
+901456,Sample Stop 1456,Sample Road,Sand Corner,NM,0,3.316
+901457,Sample Stop 1457,Sample Road,Santa Fe,NM,0,3.571
+901458,Sample Stop 1458,Sample Road,Satathite Place,NM,0,3.692
+901459,Sample Stop 1459,Sample Road,Scholle,NM,0,3.616
+901460,Sample Stop 1460,Sample Road,Shillingburg Historical,NM,0,3.479
+901461,Sample Stop 1461,Sample Road,Solano,NM,0,3.688
+901462,Sample Stop 1462,Sample Road,South Mill,NM,0,3.986
+901463,Sample Stop 1463,Sample Road,Stanley,NM,0,3.425
+901464,Sample Stop 1464,Sample Road,Sunshine,NM,0,3.500
+901465,Sample Stop 1465,Sample Road,Taos Junction,NM,0,3.934
+901466,Sample Stop 1466,Sample Road,Tate Historical,NM,0,2.805
+901467,Sample Stop 1467,Sample Road,Techado,NM,0,3.025
+901468,Sample Stop 1468,Sample Road,Tejon,NM,0,3.255
+901469,Sample Stop 1469,Sample Road,Toadlena,NM,0,3.100
+901470,Sample Stop 1470,Sample Road,Trujillo,NM,0,4.054
+901471,Sample Stop 1471,Sample Road,Tsaya,NM,0,3.008
+901472,Sample Stop 1472,Sample Road,Tyrone,NM,0,2.951
+901473,Sample Stop 1473,Sample Road,Van Houten,NM,0,3.244
+901474,Sample Stop 1474,Sample Road,Ventero,NM,0,3.512
+901475,Sample Stop 1475,Sample Road,Virden,NM,0,3.950
+901476,Sample Stop 1476,Sample Road,Zuni Pueblo,NM,0,4.194
+901477,Sample Stop 1477,Sample Road,Adaven,NV,0,3.993
+901478,Sample Stop 1478,Sample Road,Andys Place,NV,0,3.652
+901479,Sample Stop 1479,Sample Road,Apex,NV,0,2.853
+901480,Sample Stop 1480,Sample Road,Baltimore Mill,NV,0,2.889
+901481,Sample Stop 1481,Sample Road,Barrett Springs Historical,NV,0,3.683
+901482,Sample Stop 1482,Sample Road,Bayard Historical,NV,0,3.948
+901483,Sample Stop 1483,Sample Road,Beaver Historical,NV,0,3.172
+901484,Sample Stop 1484,Sample Road,Black Horse Historical,NV,0,4.157
+901485,Sample Stop 1485,Sample Road,Boyer,NV,0,3.571
+901486,Sample Stop 1486,Sample Road,Buckley Camp Historical,NV,0,3.603
+901487,Sample Stop 1487,Sample Road,Bullion,NV,0,3.666
+901488,Sample Stop 1488,Sample Road,Cave Valley Historical,NV,0,2.905
+901489,Sample Stop 1489,Sample Road,Cherry Creek,NV,0,3.039
+901490,Sample Stop 1490,Sample Road,Cherry Creek Historical,NV,0,4.111
+901491,Sample Stop 1491,Sample Road,City Of Wells,NV,0,3.174
+901492,Sample Stop 1492,Sample Road,Coaldale Historical,NV,0,2.917
+901493,Sample Stop 1493,Sample Road,Comus,NV,0,3.195
+901494,Sample Stop 1494,Sample Road,Copper City Historical,NV,0,3.817
+901495,Sample Stop 1495,Sample Road,Coyote Historical,NV,0,3.168
+901496,Sample Stop 1496,Sample Road,Cuprite Historical,NV,0,3.095
+901497,Sample Stop 1497,Sample Road,Currant,NV,0,3.188
+901498,Sample Stop 1498,Sample Road,Davis Station,NV,0,3.473
+901499,Sample Stop 1499,Sample Road,Delano Historical,NV,0,3.833
+901500,Sample Stop 1500,Sample Road,Desert View Point,NV,0,3.222
+901501,Sample Stop 1501,Sample Road,Dinner Station,NV,0,4.023
+901502,Sample Stop 1502,Sample Road,Dolly Varden,NV,0,4.166
+901503,Sample Stop 1503,Sample Road,Dutton Historical,NV,0,3.951
+901504,Sample Stop 1504,Sample Road,Eastgate,NV,0,2.905
+901505,Sample Stop 1505,Sample Road,Ellendale Historical,NV,0,3.242
+901506,Sample Stop 1506,Sample Road,Empire,NV,0,4.096
+901507,Sample Stop 1507,Sample Road,Excelsior Historical,NV,0,4.003
+901508,Sample Stop 1508,Sample Road,Fillmore Historical,NV,0,2.987
+901509,Sample Stop 1509,Sample Road,Fluorine Historical,NV,0,3.419
+901510,Sample Stop 1510,Sample Road,Goldyke,NV,0,3.310
+901511,Sample Stop 1511,Sample Road,Good Hope Historical,NV,0,3.846
+901512,Sample Stop 1512,Sample Road,Hamilton,NV,0,2.840
+901513,Sample Stop 1513,Sample Road,Helene,NV,0,3.242
+901514,Sample Stop 1514,Sample Road,Henry,NV,0,3.850
+901515,Sample Stop 1515,Sample Road,Hiller Historical,NV,0,4.042
+901516,Sample Stop 1516,Sample Road,Islen,NV,0,2.857
+901517,Sample Stop 1517,Sample Road,Jamestown Historical,NV,0,3.624
+901518,Sample Stop 1518,Sample Road,Jett Historical,NV,0,3.729
+901519,Sample Stop 1519,Sample Road,Johnnie,NV,0,4.022
+901520,Sample Stop 1520,Sample Road,Joy Historical,NV,0,3.394
+901521,Sample Stop 1521,Sample Road,Jumbo Historical,NV,0,4.162
+901522,Sample Stop 1522,Sample Road,Logan Historical,NV,0,3.076
+901523,Sample Stop 1523,Sample Road,Loray,NV,0,2.961
+901524,Sample Stop 1524,Sample Road,Minerva,NV,0,2.982
+901525,Sample Stop 1525,Sample Road,Miriam,NV,0,3.621
+901526,Sample Stop 1526,Sample Road,Mud Springs Historical,NV,0,2.971
+901527,Sample Stop 1527,Sample Road,Nelson,NV,0,3.173
+901528,Sample Stop 1528,Sample Road,Newland Historical,NV,0,3.075
+901529,Sample Stop 1529,Sample Road,Oak Springs Historical,NV,0,2.877
+901530,Sample Stop 1530,Sample Road,Pedro Historical,NV,0,4.147
+901531,Sample Stop 1531,Sample Road,Pine Grove,NV,0,3.269
+901532,Sample Stop 1532,Sample Road,Platora,NV,0,4.150
+901533,Sample Stop 1533,Sample Road,Poker Brown,NV,0,3.813
+901534,Sample Stop 1534,Sample Road,Pritchards Station,NV,0,3.108
+901535,Sample Stop 1535,Sample Road,Pyramid Historical,NV,0,4.106
+901536,Sample Stop 1536,Sample Road,Quinn River Crossing,NV,0,2.813
+901537,Sample Stop 1537,Sample Road,Raiser City Historical,NV,0,4.174
+901538,Sample Stop 1538,Sample Road,Ravenswood Historical,NV,0,2.845
+901539,Sample Stop 1539,Sample Road,Red Butte Historical,NV,0,3.155
+901540,Sample Stop 1540,Sample Road,Reveille Historical,NV,0,3.573
+901541,Sample Stop 1541,Sample Road,Reynard,NV,0,2.813
+901542,Sample Stop 1542,Sample Road,Riverside,NV,0,3.871
+901543,Sample Stop 1543,Sample Road,Rock House,NV,0,2.919
+901544,Sample Stop 1544,Sample Road,Romano Historical,NV,0,3.944
+901545,Sample Stop 1545,Sample Road,Root Camp Historical,NV,0,2.849
+901546,Sample Stop 1546,Sample Road,Rox,NV,0,3.539
+901547,Sample Stop 1547,Sample Road,Sand Hill Station Historical,NV,0,3.093
+901548,Sample Stop 1548,Sample Road,Spring City Historical,NV,0,3.204
+901549,Sample Stop 1549,Sample Road,Sprucemont,NV,0,3.487
+901550,Sample Stop 1550,Sample Road,Stone House Historical,NV,0,3.320
+901551,Sample Stop 1551,Sample Road,Swedes Place,NV,0,3.349
+901552,Sample Stop 1552,Sample Road,Telluride Historical,NV,0,3.715
+901553,Sample Stop 1553,Sample Road,Tippett,NV,0,3.073
+901554,Sample Stop 1554,Sample Road,Tonopah,NV,0,3.054
+901555,Sample Stop 1555,Sample Road,Vanderbilt Historical,NV,0,3.758
+901556,Sample Stop 1556,Sample Road,Wahmonie Historical,NV,0,3.216
+901557,Sample Stop 1557,Sample Road,Wilson Historical,NV,0,4.106
+901558,Sample Stop 1558,Sample Road,Wimer Place,NV,0,3.397
+901559,Sample Stop 1559,Sample Road,Bayberry Dunes,NY,0,3.464
+901560,Sample Stop 1560,Sample Road,Bovina,NY,0,2.832
+901561,Sample Stop 1561,Sample Road,Bryants Mill,NY,0,2.829
+901562,Sample Stop 1562,Sample Road,Buffalo,NY,0,2.947
+901563,Sample Stop 1563,Sample Road,Cape Vincent,NY,0,3.676
+901564,Sample Stop 1564,Sample Road,City Of Oswego,NY,0,3.730
+901565,Sample Stop 1565,Sample Road,Diamondwood Estates,NY,0,4.133
+901566,Sample Stop 1566,Sample Road,Garnet Lake,NY,0,3.405
+901567,Sample Stop 1567,Sample Road,Harper Park Mobile Home Park Avon,NY,0,3.791
+901568,Sample Stop 1568,Sample Road,Harris,NY,0,3.281
+901569,Sample Stop 1569,Sample Road,Hartfield,NY,0,2.904
+901570,Sample Stop 1570,Sample Road,Hawkinsville,NY,0,3.388
+901571,Sample Stop 1571,Sample Road,Hobin Corners,NY,0,3.782
+901572,Sample Stop 1572,Sample Road,Holland Cove,NY,0,3.926
+901573,Sample Stop 1573,Sample Road,Hopkinton,NY,0,4.133
+901574,Sample Stop 1574,Sample Road,Itaska,NY,0,3.965
+901575,Sample Stop 1575,Sample Road,Jenkinstown,NY,0,3.589
+901576,Sample Stop 1576,Sample Road,Keesler Corners,NY,0,3.571
+901577,Sample Stop 1577,Sample Road,Kimball Mill,NY,0,3.502
+901578,Sample Stop 1578,Sample Road,Kuckville,NY,0,3.469
+901579,Sample Stop 1579,Sample Road,Lighthouse Beach,NY,0,3.753
+901580,Sample Stop 1580,Sample Road,Meads Creek,NY,0,3.606
+901581,Sample Stop 1581,Sample Road,Mineville,NY,0,4.000
+901582,Sample Stop 1582,Sample Road,New Albion,NY,0,3.430
+901583,Sample Stop 1583,Sample Road,Noseville,NY,0,3.460
+901584,Sample Stop 1584,Sample Road,Oak Point,NY,0,3.965
+901585,Sample Stop 1585,Sample Road,Oakwood Beach,NY,0,3.746
+901586,Sample Stop 1586,Sample Road,Orient,NY,0,3.534
+901587,Sample Stop 1587,Sample Road,Pattersonville,NY,0,3.589
+901588,Sample Stop 1588,Sample Road,Perkins Corner,NY,0,3.928
+901589,Sample Stop 1589,Sample Road,Perry Mills,NY,0,3.650
+901590,Sample Stop 1590,Sample Road,Pleasant Acres Mobile Home Park,NY,0,3.163
+901591,Sample Stop 1591,Sample Road,Point Lookout,NY,0,3.234
+901592,Sample Stop 1592,Sample Road,Rawson,NY,0,3.646
+901593,Sample Stop 1593,Sample Road,Ricard,NY,0,2.864
+901594,Sample Stop 1594,Sample Road,Sabattis,NY,0,3.441
+901595,Sample Stop 1595,Sample Road,Seneca Castle,NY,0,4.049
+901596,Sample Stop 1596,Sample Road,South Durham,NY,0,3.125
+901597,Sample Stop 1597,Sample Road,Sunset Beach,NY,0,3.422
+901598,Sample Stop 1598,Sample Road,Tahawus,NY,0,3.779
+901599,Sample Stop 1599,Sample Road,Tallman,NY,0,4.096
+901600,Sample Stop 1600,Sample Road,Town Of Austerlitz,NY,0,3.775
+901601,Sample Stop 1601,Sample Road,Town Of Fort Ann,NY,0,3.676
+901602,Sample Stop 1602,Sample Road,Town Of Hornellsville,NY,0,3.337
+901603,Sample Stop 1603,Sample Road,Town Of Lisbon,NY,0,3.412
+901604,Sample Stop 1604,Sample Road,Town Of Morehouse,NY,0,3.699
+901605,Sample Stop 1605,Sample Road,Town Of Owasco,NY,0,3.299
+901606,Sample Stop 1606,Sample Road,Wading River Landing,NY,0,3.899
+901607,Sample Stop 1607,Sample Road,West Bank Mobile Home Park,NY,0,2.811
+901608,Sample Stop 1608,Sample Road,West Danby,NY,0,3.852
+901609,Sample Stop 1609,Sample Road,Youngs,NY,0,3.839
+901610,Sample Stop 1610,Sample Road,Alkire Place,OH,0,3.229
+901611,Sample Stop 1611,Sample Road,Briarwood Beach,OH,0,2.821
+901612,Sample Stop 1612,Sample Road,Carlwick Historical,OH,0,3.273
+901613,Sample Stop 1613,Sample Road,City Of Bay Village,OH,0,3.625
+901614,Sample Stop 1614,Sample Road,Cole,OH,0,3.902
+901615,Sample Stop 1615,Sample Road,East Millersport,OH,0,4.019
+901616,Sample Stop 1616,Sample Road,Ebush Historical,OH,0,3.092
+901617,Sample Stop 1617,Sample Road,Elk Fork,OH,0,2.914
+901618,Sample Stop 1618,Sample Road,Evertonville,OH,0,2.968
+901619,Sample Stop 1619,Sample Road,Friendship,OH,0,4.185
+901620,Sample Stop 1620,Sample Road,Glens Cottage Area,OH,0,3.704
+901621,Sample Stop 1621,Sample Road,Grade Historical,OH,0,2.980
+901622,Sample Stop 1622,Sample Road,Hartsburg,OH,0,3.767
+901623,Sample Stop 1623,Sample Road,Heisley Historical,OH,0,4.143
+901624,Sample Stop 1624,Sample Road,Hunters Ridge,OH,0,3.650
+901625,Sample Stop 1625,Sample Road,Landen,OH,0,3.126
+901626,Sample Stop 1626,Sample Road,Long Beach,OH,0,4.147
+901627,Sample Stop 1627,Sample Road,Lynn,OH,0,3.781
+901628,Sample Stop 1628,Sample Road,Murphys,OH,0,3.056
+901629,Sample Stop 1629,Sample Road,New Knoxville,OH,0,3.873
+901630,Sample Stop 1630,Sample Road,New Somerset,OH,0,3.506
+901631,Sample Stop 1631,Sample Road,New Vienna,OH,0,3.604
+901632,Sample Stop 1632,Sample Road,Northwood,OH,0,3.312
+901633,Sample Stop 1633,Sample Road,Owen White Plat,OH,0,3.211
+901634,Sample Stop 1634,Sample Road,Oxtoby Historical,OH,0,3.389
+901635,Sample Stop 1635,Sample Road,Sherritts,OH,0,3.537
+901636,Sample Stop 1636,Sample Road,South Bay,OH,0,3.446
+901637,Sample Stop 1637,Sample Road,South Denmark,OH,0,4.013
+901638,Sample Stop 1638,Sample Road,Swander,OH,0,2.904
+901639,Sample Stop 1639,Sample Road,Township Of Beaver,OH,0,3.079
+901640,Sample Stop 1640,Sample Road,Township Of Fitchville,OH,0,4.113
+901641,Sample Stop 1641,Sample Road,Township Of Gorham,OH,0,3.651
+901642,Sample Stop 1642,Sample Road,Township Of Sylvania,OH,0,3.665
+901643,Sample Stop 1643,Sample Road,Union,OH,0,3.682
+901644,Sample Stop 1644,Sample Road,Village Of Kelleys Island,OH,0,3.141
+901645,Sample Stop 1645,Sample Road,Alva,OK,0,3.353
+901646,Sample Stop 1646,Sample Road,Belmont Farms,OK,0,3.094
+901647,Sample Stop 1647,Sample Road,Bigheart,OK,0,3.013
+901648,Sample Stop 1648,Sample Road,Boynton,OK,0,4.185
+901649,Sample Stop 1649,Sample Road,Calumet,OK,0,3.841
+901650,Sample Stop 1650,Sample Road,Carver,OK,0,4.031
+901651,Sample Stop 1651,Sample Road,Chandler,OK,0,2.802
+901652,Sample Stop 1652,Sample Road,Chattanooga,OK,0,3.786
+901653,Sample Stop 1653,Sample Road,Cheyenne Valley,OK,0,3.230
+901654,Sample Stop 1654,Sample Road,Deer Creek,OK,0,3.497
+901655,Sample Stop 1655,Sample Road,Drummond,OK,0,3.745
+901656,Sample Stop 1656,Sample Road,Edith,OK,0,2.844
+901657,Sample Stop 1657,Sample Road,Erick,OK,0,3.319
+901658,Sample Stop 1658,Sample Road,Fewell,OK,0,3.575
+901659,Sample Stop 1659,Sample Road,Forgan,OK,0,4.024
+901660,Sample Stop 1660,Sample Road,Goss,OK,0,3.518
+901661,Sample Stop 1661,Sample Road,Hayward,OK,0,3.245
+901662,Sample Stop 1662,Sample Road,Hess,OK,0,3.645
+901663,Sample Stop 1663,Sample Road,Hill,OK,0,3.617
+901664,Sample Stop 1664,Sample Road,Horntown,OK,0,3.209
+901665,Sample Stop 1665,Sample Road,Hovey,OK,0,3.567
+901666,Sample Stop 1666,Sample Road,Keetonville,OK,0,3.187
+901667,Sample Stop 1667,Sample Road,Kenton,OK,0,2.816
+901668,Sample Stop 1668,Sample Road,Keyes,OK,0,3.235
+901669,Sample Stop 1669,Sample Road,Lela,OK,0,2.921
+901670,Sample Stop 1670,Sample Road,Lequire,OK,0,3.489
+901671,Sample Stop 1671,Sample Road,Mcclure,OK,0,3.502
+901672,Sample Stop 1672,Sample Road,Mountain View,OK,0,4.018
+901673,Sample Stop 1673,Sample Road,New Prue,OK,0,3.847
+901674,Sample Stop 1674,Sample Road,Noxie,OK,0,3.849
+901675,Sample Stop 1675,Sample Road,Oil City,OK,0,4.186
+901676,Sample Stop 1676,Sample Road,Old Retrop,OK,0,3.171
+901677,Sample Stop 1677,Sample Road,Olney,OK,0,3.322
+901678,Sample Stop 1678,Sample Road,Pumpkin Center,OK,0,3.123
+901679,Sample Stop 1679,Sample Road,Reams,OK,0,2.943
+901680,Sample Stop 1680,Sample Road,Reydon,OK,0,3.521
+901681,Sample Stop 1681,Sample Road,Roberta,OK,0,3.516
+901682,Sample Stop 1682,Sample Road,Romulus,OK,0,2.982
+901683,Sample Stop 1683,Sample Road,Rosston,OK,0,4.092
+901684,Sample Stop 1684,Sample Road,Sand Creek,OK,0,4.170
+901685,Sample Stop 1685,Sample Road,Scullin,OK,0,2.896
+901686,Sample Stop 1686,Sample Road,Sharon,OK,0,2.804
+901687,Sample Stop 1687,Sample Road,Shattuck,OK,0,2.887
+901688,Sample Stop 1688,Sample Road,Shinewell,OK,0,3.824
+901689,Sample Stop 1689,Sample Road,Thomas,OK,0,3.994
+901690,Sample Stop 1690,Sample Road,Tuskegee,OK,0,2.893
+901691,Sample Stop 1691,Sample Road,Tyrone,OK,0,2.813
+901692,Sample Stop 1692,Sample Road,Uncas,OK,0,3.553
+901693,Sample Stop 1693,Sample Road,Verden,OK,0,3.266
+901694,Sample Stop 1694,Sample Road,Washington,OK,0,2.826
+901695,Sample Stop 1695,Sample Road,Welch,OK,0,2.812
+901696,Sample Stop 1696,Sample Road,Wickliffe,OK,0,3.096
+901697,Sample Stop 1697,Sample Road,Zafra,OK,0,3.080
+901698,Sample Stop 1698,Sample Road,Airlie,OR,0,3.214
+901699,Sample Stop 1699,Sample Road,Alder Creek,OR,0,3.571
+901700,Sample Stop 1700,Sample Road,Alfalfa,OR,0,3.152
+901701,Sample Stop 1701,Sample Road,Alville Historical,OR,0,3.127
+901702,Sample Stop 1702,Sample Road,Ash,OR,0,3.095
+901703,Sample Stop 1703,Sample Road,Auburn Historical,OR,0,4.042
+901704,Sample Stop 1704,Sample Road,Basque,OR,0,3.134
+901705,Sample Stop 1705,Sample Road,Bitter Lick,OR,0,3.577
+901706,Sample Stop 1706,Sample Road,Boardman,OR,0,3.434
+901707,Sample Stop 1707,Sample Road,Brickerville,OR,0,3.264
+901708,Sample Stop 1708,Sample Road,Camp Elkanah,OR,0,3.369
+901709,Sample Stop 1709,Sample Road,Canby,OR,0,2.822
+901710,Sample Stop 1710,Sample Road,Cannon Beach,OR,0,3.059
+901711,Sample Stop 1711,Sample Road,Canyonville,OR,0,3.696
+901712,Sample Stop 1712,Sample Road,Charleston,OR,0,3.866
+901713,Sample Stop 1713,Sample Road,City Of Hines,OR,0,3.106
+901714,Sample Stop 1714,Sample Road,Climax,OR,0,3.047
+901715,Sample Stop 1715,Sample Road,Clover Historical,OR,0,4.068
+901716,Sample Stop 1716,Sample Road,Clover Station Historical,OR,0,2.937
+901717,Sample Stop 1717,Sample Road,Cold Springs Junction,OR,0,3.913
+901718,Sample Stop 1718,Sample Road,Crane,OR,0,4.029
+901719,Sample Stop 1719,Sample Road,Creston,OR,0,3.005
+901720,Sample Stop 1720,Sample Road,Danner,OR,0,3.966
+901721,Sample Stop 1721,Sample Road,Dennis,OR,0,3.010
+901722,Sample Stop 1722,Sample Road,Diamond,OR,0,2.860
+901723,Sample Stop 1723,Sample Road,Fairdale Historical,OR,0,3.201
+901724,Sample Stop 1724,Sample Road,Fargher Historical,OR,0,3.282
+901725,Sample Stop 1725,Sample Road,Fern Ridge Shores,OR,0,3.625
+901726,Sample Stop 1726,Sample Road,Fields,OR,0,3.420
+901727,Sample Stop 1727,Sample Road,Flora,OR,0,3.911
+901728,Sample Stop 1728,Sample Road,Foley Springs,OR,0,3.731
+901729,Sample Stop 1729,Sample Road,Fort Klamath,OR,0,2.967
+901730,Sample Stop 1730,Sample Road,Fort Rock,OR,0,3.083
+901731,Sample Stop 1731,Sample Road,Frenchglen,OR,0,3.845
+901732,Sample Stop 1732,Sample Road,Frost Mill,OR,0,2.962
+901733,Sample Stop 1733,Sample Road,Glenwood Historical,OR,0,4.134
+901734,Sample Stop 1734,Sample Road,Greenhorn,OR,0,3.936
+901735,Sample Stop 1735,Sample Road,Gurdane,OR,0,3.108
+901736,Sample Stop 1736,Sample Road,Hampton,OR,0,3.201
+901737,Sample Stop 1737,Sample Road,Hildebrand,OR,0,3.153
+901738,Sample Stop 1738,Sample Road,Hot Lake,OR,0,3.392
+901739,Sample Stop 1739,Sample Road,Idanha,OR,0,3.148
+901740,Sample Stop 1740,Sample Road,Imnaha River Woods Development,OR,0,2.845
+901741,Sample Stop 1741,Sample Road,Jordan,OR,0,3.152
+901742,Sample Stop 1742,Sample Road,Joseph,OR,0,3.073
+901743,Sample Stop 1743,Sample Road,Keasey,OR,0,3.290
+901744,Sample Stop 1744,Sample Road,Kerby,OR,0,3.436
+901745,Sample Stop 1745,Sample Road,Kimberly,OR,0,4.024
+901746,Sample Stop 1746,Sample Road,La Pine,OR,0,3.723
+901747,Sample Stop 1747,Sample Road,Lakeport Historical,OR,0,3.662
+901748,Sample Stop 1748,Sample Road,Lakeview,OR,0,4.010
+901749,Sample Stop 1749,Sample Road,Leaburg,OR,0,3.341
+901750,Sample Stop 1750,Sample Road,Long Creek,OR,0,3.397
+901751,Sample Stop 1751,Sample Road,Looking Glass Historical,OR,0,3.142
+901752,Sample Stop 1752,Sample Road,Modesto,OR,0,3.962
+901753,Sample Stop 1753,Sample Road,Murphy,OR,0,4.028
+901754,Sample Stop 1754,Sample Road,Odell Lake,OR,0,4.075
+901755,Sample Stop 1755,Sample Road,Paisley,OR,0,3.647
+901756,Sample Stop 1756,Sample Road,Pine Hollow,OR,0,2.959
+901757,Sample Stop 1757,Sample Road,Pistol River,OR,0,2.901
+901758,Sample Stop 1758,Sample Road,Plush,OR,0,3.917
+901759,Sample Stop 1759,Sample Road,Post,OR,0,4.040
+901760,Sample Stop 1760,Sample Road,Quartz Mountain,OR,0,3.545
+901761,Sample Stop 1761,Sample Road,Remote,OR,0,4.089
+901762,Sample Stop 1762,Sample Road,Rice Hill,OR,0,4.103
+901763,Sample Stop 1763,Sample Road,Richland,OR,0,3.857
+901764,Sample Stop 1764,Sample Road,Rome,OR,0,3.319
+901765,Sample Stop 1765,Sample Road,Ruggs,OR,0,3.439
+901766,Sample Stop 1766,Sample Road,Sandlake,OR,0,3.293
+901767,Sample Stop 1767,Sample Road,Seneca,OR,0,3.354
+901768,Sample Stop 1768,Sample Road,Siletz,OR,0,3.460
+901769,Sample Stop 1769,Sample Road,Summer Lake,OR,0,2.824
+901770,Sample Stop 1770,Sample Road,Suntex,OR,0,2.978
+901771,Sample Stop 1771,Sample Road,Suplee,OR,0,3.035
+901772,Sample Stop 1772,Sample Road,Tetherow,OR,0,3.594
+901773,Sample Stop 1773,Sample Road,Twickenham,OR,0,4.020
+901774,Sample Stop 1774,Sample Road,Warm Springs Indian Reservation,OR,0,3.796
+901775,Sample Stop 1775,Sample Road,Waterman,OR,0,3.009
+901776,Sample Stop 1776,Sample Road,Watson Historical,OR,0,3.441
+901777,Sample Stop 1777,Sample Road,Willowdale,OR,0,3.678
+901778,Sample Stop 1778,Sample Road,Borough Of Blossburg,PA,0,2.989
+901779,Sample Stop 1779,Sample Road,Borough Of Glenolden,PA,0,2.912
+901780,Sample Stop 1780,Sample Road,Borough Of Sligo,PA,0,3.657
+901781,Sample Stop 1781,Sample Road,Cochranville,PA,0,3.130
+901782,Sample Stop 1782,Sample Road,Collomsville,PA,0,3.703
+901783,Sample Stop 1783,Sample Road,Congress Hill,PA,0,3.040
+901784,Sample Stop 1784,Sample Road,East Swiftwater,PA,0,3.998
+901785,Sample Stop 1785,Sample Road,Elberta,PA,0,3.234
+901786,Sample Stop 1786,Sample Road,Emsworth,PA,0,3.400
+901787,Sample Stop 1787,Sample Road,Excelsior Corner,PA,0,3.570
+901788,Sample Stop 1788,Sample Road,Eyers Grove,PA,0,4.041
+901789,Sample Stop 1789,Sample Road,Fountain House Corners,PA,0,4.083
+901790,Sample Stop 1790,Sample Road,Horningford,PA,0,3.983
+901791,Sample Stop 1791,Sample Road,Lawrence Park,PA,0,3.758
+901792,Sample Stop 1792,Sample Road,Macdonaldton,PA,0,2.897
+901793,Sample Stop 1793,Sample Road,Mattie,PA,0,3.062
+901794,Sample Stop 1794,Sample Road,Monument,PA,0,3.548
+901795,Sample Stop 1795,Sample Road,Moselem,PA,0,4.179
+901796,Sample Stop 1796,Sample Road,New Bridgeville,PA,0,3.817
+901797,Sample Stop 1797,Sample Road,Newchester,PA,0,3.068
+901798,Sample Stop 1798,Sample Road,Newport,PA,0,3.298
+901799,Sample Stop 1799,Sample Road,North Liberty,PA,0,4.147
+901800,Sample Stop 1800,Sample Road,Ohiopyle,PA,0,3.511
+901801,Sample Stop 1801,Sample Road,Powell,PA,0,4.018
+901802,Sample Stop 1802,Sample Road,Pullen,PA,0,4.001
+901803,Sample Stop 1803,Sample Road,Red Mill,PA,0,3.894
+901804,Sample Stop 1804,Sample Road,Reilly,PA,0,3.678
+901805,Sample Stop 1805,Sample Road,Reynoldsville,PA,0,3.732
+901806,Sample Stop 1806,Sample Road,Social Island,PA,0,3.279
+901807,Sample Stop 1807,Sample Road,Stony Point,PA,0,2.969
+901808,Sample Stop 1808,Sample Road,Tanners Falls,PA,0,4.128
+901809,Sample Stop 1809,Sample Road,Township Of Norwich,PA,0,2.846
+901810,Sample Stop 1810,Sample Road,Township Of Springville,PA,0,3.179
+901811,Sample Stop 1811,Sample Road,Township Of West Branch,PA,0,3.659
+901812,Sample Stop 1812,Sample Road,Twin Grove Park,PA,0,4.151
+901813,Sample Stop 1813,Sample Road,Wakena,PA,0,3.094
+901814,Sample Stop 1814,Sample Road,Wetmore,PA,0,3.146
+901815,Sample Stop 1815,Sample Road,Dunn Landing,RI,0,3.987
+901816,Sample Stop 1816,Sample Road,Summit,RI,0,3.258
+901817,Sample Stop 1817,Sample Road,Ashleigh,SC,0,3.364
+901818,Sample Stop 1818,Sample Road,Belton,SC,0,3.304
+901819,Sample Stop 1819,Sample Road,Bethany,SC,0,2.869
+901820,Sample Stop 1820,Sample Road,Birds Nest,SC,0,4.119
+901821,Sample Stop 1821,Sample Road,Bostick,SC,0,3.777
+901822,Sample Stop 1822,Sample Road,Chicora,SC,0,2.810
+901823,Sample Stop 1823,Sample Road,Cleveland,SC,0,2.936
+901824,Sample Stop 1824,Sample Road,Clinton,SC,0,2.990
+901825,Sample Stop 1825,Sample Road,Dewees Island,SC,0,3.316
+901826,Sample Stop 1826,Sample Road,Eastover,SC,0,4.046
+901827,Sample Stop 1827,Sample Road,Ethon Crossroads,SC,0,2.997
+901828,Sample Stop 1828,Sample Road,Fenwick Crossroads,SC,0,3.119
+901829,Sample Stop 1829,Sample Road,Forest Beach,SC,0,3.236
+901830,Sample Stop 1830,Sample Road,Lambrick,SC,0,3.515
+901831,Sample Stop 1831,Sample Road,Lodge Hall,SC,0,4.062
+901832,Sample Stop 1832,Sample Road,Mathais Crossroads,SC,0,3.555
+901833,Sample Stop 1833,Sample Road,Mccormick Crossroads,SC,0,4.065
+901834,Sample Stop 1834,Sample Road,Mckennon,SC,0,3.559
+901835,Sample Stop 1835,Sample Road,Mountain View,SC,0,3.405
+901836,Sample Stop 1836,Sample Road,Old Buckhead,SC,0,4.020
+901837,Sample Stop 1837,Sample Road,Sardinia,SC,0,3.613
+901838,Sample Stop 1838,Sample Road,Shell,SC,0,3.465
+901839,Sample Stop 1839,Sample Road,Shirley,SC,0,3.517
+901840,Sample Stop 1840,Sample Road,Stoneboro,SC,0,3.298
+901841,Sample Stop 1841,Sample Road,White Hall,SC,0,3.406
+901842,Sample Stop 1842,Sample Road,City Of Bridgewater,SD,0,2.904
+901843,Sample Stop 1843,Sample Road,City Of Hot Springs,SD,0,3.087
+901844,Sample Stop 1844,Sample Road,City Of New Underwood,SD,0,3.868
+901845,Sample Stop 1845,Sample Road,City Of Philip,SD,0,2.987
+901846,Sample Stop 1846,Sample Road,Clay Point,SD,0,3.092
+901847,Sample Stop 1847,Sample Road,Country Acres,SD,0,3.029
+901848,Sample Stop 1848,Sample Road,Dewey,SD,0,3.308
+901849,Sample Stop 1849,Sample Road,Fairpoint,SD,0,2.869
+901850,Sample Stop 1850,Sample Road,Fairview Heights,SD,0,3.304
+901851,Sample Stop 1851,Sample Road,Ferney,SD,0,3.654
+901852,Sample Stop 1852,Sample Road,Gustave,SD,0,3.749
+901853,Sample Stop 1853,Sample Road,Ideal,SD,0,4.014
+901854,Sample Stop 1854,Sample Road,J And E Trailer Court,SD,0,2.922
+901855,Sample Stop 1855,Sample Road,Kenel,SD,0,3.701
+901856,Sample Stop 1856,Sample Road,Kyle,SD,0,3.075
+901857,Sample Stop 1857,Sample Road,Ladelle,SD,0,3.279
+901858,Sample Stop 1858,Sample Road,Lees Corner,SD,0,3.605
+901859,Sample Stop 1859,Sample Road,Loyalton,SD,0,3.973
+901860,Sample Stop 1860,Sample Road,Marcus,SD,0,3.739
+901861,Sample Stop 1861,Sample Road,Marvin,SD,0,4.179
+901862,Sample Stop 1862,Sample Road,Midland,SD,0,2.825
+901863,Sample Stop 1863,Sample Road,Nisland,SD,0,3.243
+901864,Sample Stop 1864,Sample Road,Okobojo,SD,0,3.473
+901865,Sample Stop 1865,Sample Road,Red Shirt,SD,0,2.851
+901866,Sample Stop 1866,Sample Road,Redig,SD,0,2.873
+901867,Sample Stop 1867,Sample Road,Sansarc,SD,0,3.313
+901868,Sample Stop 1868,Sample Road,Town Of Artas,SD,0,3.583
+901869,Sample Stop 1869,Sample Road,Town Of Lowry,SD,0,2.990
+901870,Sample Stop 1870,Sample Road,Town Of Morristown,SD,0,2.896
+901871,Sample Stop 1871,Sample Road,Town Of Vienna,SD,0,3.246
+901872,Sample Stop 1872,Sample Road,Town Of Wood,SD,0,3.838
+901873,Sample Stop 1873,Sample Road,Township Of America,SD,0,3.594
+901874,Sample Stop 1874,Sample Road,Township Of Blackpipe,SD,0,4.196
+901875,Sample Stop 1875,Sample Road,Township Of Burdette,SD,0,3.647
+901876,Sample Stop 1876,Sample Road,Township Of Campbell,SD,0,4.047
+901877,Sample Stop 1877,Sample Road,Township Of Cedar Butte,SD,0,3.602
+901878,Sample Stop 1878,Sample Road,Township Of Chery,SD,0,3.473
+901879,Sample Stop 1879,Sample Road,Township Of Dempster,SD,0,3.382
+901880,Sample Stop 1880,Sample Road,Township Of Grafton,SD,0,2.900
+901881,Sample Stop 1881,Sample Road,Township Of Hecla,SD,0,2.888
+901882,Sample Stop 1882,Sample Road,Township Of Horse Creek,SD,0,3.722
+901883,Sample Stop 1883,Sample Road,Township Of Lien,SD,0,4.003
+901884,Sample Stop 1884,Sample Road,Township Of Millboro,SD,0,2.827
+901885,Sample Stop 1885,Sample Road,Township Of Moreau,SD,0,3.052
+901886,Sample Stop 1886,Sample Road,Township Of New Hope,SD,0,3.258
+901887,Sample Stop 1887,Sample Road,Township Of Palmyra,SD,0,3.238
+901888,Sample Stop 1888,Sample Road,Township Of Rouse,SD,0,3.968
+901889,Sample Stop 1889,Sample Road,Township Of Rutland,SD,0,3.153
+901890,Sample Stop 1890,Sample Road,Township Of Silver Creek,SD,0,3.229
+901891,Sample Stop 1891,Sample Road,Township Of Starr,SD,0,3.483
+901892,Sample Stop 1892,Sample Road,Township Of Trail,SD,0,4.131
+901893,Sample Stop 1893,Sample Road,Township Of Victor,SD,0,3.212
+901894,Sample Stop 1894,Sample Road,Township Of Virgil,SD,0,3.687
+901895,Sample Stop 1895,Sample Road,Township Of Washington,SD,0,2.868
+901896,Sample Stop 1896,Sample Road,Township Of Wells,SD,0,3.404
+901897,Sample Stop 1897,Sample Road,Unorganized Territory Of East Sully,SD,0,4.098
+901898,Sample Stop 1898,Sample Road,Unorganized Territory Of Lower Brule,SD,0,3.104
+901899,Sample Stop 1899,Sample Road,Unorganized Territory Of North Dewey,SD,0,3.299
+901900,Sample Stop 1900,Sample Road,Unorganized Territory Of North Ziebach,SD,0,3.716
+901901,Sample Stop 1901,Sample Road,Unorganized Territory Of South Ziebach,SD,0,3.592
+901902,Sample Stop 1902,Sample Road,Virginia,SD,0,3.606
+901903,Sample Stop 1903,Sample Road,Walker,SD,0,3.652
+901904,Sample Stop 1904,Sample Road,Wanblee,SD,0,3.746
+901905,Sample Stop 1905,Sample Road,Webster,SD,0,3.252
+901906,Sample Stop 1906,Sample Road,Avoton Historical,TN,0,3.292
+901907,Sample Stop 1907,Sample Road,Bells,TN,0,3.356
+901908,Sample Stop 1908,Sample Road,Bonham,TN,0,3.531
+901909,Sample Stop 1909,Sample Road,Center Point Historical,TN,0,3.594
+901910,Sample Stop 1910,Sample Road,Como,TN,0,4.024
+901911,Sample Stop 1911,Sample Road,Dustin Historical,TN,0,3.354
+901912,Sample Stop 1912,Sample Road,Edenwold,TN,0,3.429
+901913,Sample Stop 1913,Sample Road,Gravel Hill,TN,0,3.966
+901914,Sample Stop 1914,Sample Road,Hamble,TN,0,4.160
+901915,Sample Stop 1915,Sample Road,Holtland,TN,0,3.140
+901916,Sample Stop 1916,Sample Road,Inman,TN,0,3.823
+901917,Sample Stop 1917,Sample Road,Juno,TN,0,3.147
+901918,Sample Stop 1918,Sample Road,Keith Springs,TN,0,3.838
+901919,Sample Stop 1919,Sample Road,Kettle Mills,TN,0,2.854
+901920,Sample Stop 1920,Sample Road,Laurel Cove Historical,TN,0,3.510
+901921,Sample Stop 1921,Sample Road,Mckinnon,TN,0,3.598
+901922,Sample Stop 1922,Sample Road,Molino,TN,0,3.779
+901923,Sample Stop 1923,Sample Road,Park Settlement,TN,0,4.084
+901924,Sample Stop 1924,Sample Road,Parker Hill,TN,0,3.913
+901925,Sample Stop 1925,Sample Road,Peewee,TN,0,3.588
+901926,Sample Stop 1926,Sample Road,Pennington Chapel,TN,0,3.496
+901927,Sample Stop 1927,Sample Road,Pine View,TN,0,2.819
+901928,Sample Stop 1928,Sample Road,Polk,TN,0,3.574
+901929,Sample Stop 1929,Sample Road,Robinson Mill,TN,0,3.587
+901930,Sample Stop 1930,Sample Road,Rome,TN,0,3.839
+901931,Sample Stop 1931,Sample Road,Saint Clair,TN,0,3.032
+901932,Sample Stop 1932,Sample Road,South Cleveland,TN,0,3.624
+901933,Sample Stop 1933,Sample Road,Stewart Hill,TN,0,2.872
+901934,Sample Stop 1934,Sample Road,Three Point,TN,0,3.816
+901935,Sample Stop 1935,Sample Road,Tinch Historical,TN,0,3.950
+901936,Sample Stop 1936,Sample Road,Van Buren,TN,0,3.413
+901937,Sample Stop 1937,Sample Road,Weatherford Historical,TN,0,3.763
+901938,Sample Stop 1938,Sample Road,Albany,TX,0,3.727
+901939,Sample Stop 1939,Sample Road,Altuda,TX,0,3.225
+901940,Sample Stop 1940,Sample Road,Baby Head Historical,TX,0,2.924
+901941,Sample Stop 1941,Sample Road,Bakersfield,TX,0,3.861
+901942,Sample Stop 1942,Sample Road,Belmena,TX,0,3.300
+901943,Sample Stop 1943,Sample Road,Berclair,TX,0,3.026
+901944,Sample Stop 1944,Sample Road,Beyer Crossing,TX,0,3.419
+901945,Sample Stop 1945,Sample Road,Blackland,TX,0,3.966
+901946,Sample Stop 1946,Sample Road,Blakeney,TX,0,4.136
+901947,Sample Stop 1947,Sample Road,Boise,TX,0,3.594
+901948,Sample Stop 1948,Sample Road,Bovina,TX,0,4.158
+901949,Sample Stop 1949,Sample Road,Bradshaw,TX,0,3.043
+901950,Sample Stop 1950,Sample Road,Brazoria West Columbia,TX,0,3.487
+901951,Sample Stop 1951,Sample Road,Brazos,TX,0,2.812
+901952,Sample Stop 1952,Sample Road,Camp Air,TX,0,3.128
+901953,Sample Stop 1953,Sample Road,Camp Wood Leakey,TX,0,4.027
+901954,Sample Stop 1954,Sample Road,Candelaria,TX,0,2.883
+901955,Sample Stop 1955,Sample Road,Capitola,TX,0,3.716
+901956,Sample Stop 1956,Sample Road,Carrizo Springs,TX,0,3.513
+901957,Sample Stop 1957,Sample Road,Carta Valley,TX,0,4.183
+901958,Sample Stop 1958,Sample Road,Casa Del Rey Colonia,TX,0,4.191
+901959,Sample Stop 1959,Sample Road,Casa Piedra,TX,0,2.973
+901960,Sample Stop 1960,Sample Road,Channing,TX,0,3.167
+901961,Sample Stop 1961,Sample Road,Chinati,TX,0,4.188
+901962,Sample Stop 1962,Sample Road,Cienegas Terrace Colonia,TX,0,3.262
+901963,Sample Stop 1963,Sample Road,City Of Anson,TX,0,3.053
+901964,Sample Stop 1964,Sample Road,City Of Eldorado,TX,0,4.076
+901965,Sample Stop 1965,Sample Road,City Of Fort Stockton,TX,0,3.664
+901966,Sample Stop 1966,Sample Road,City Of Grand Saline,TX,0,3.231
+901967,Sample Stop 1967,Sample Road,City Of Jayton,TX,0,3.576
+901968,Sample Stop 1968,Sample Road,City Of Marfa,TX,0,3.398
+901969,Sample Stop 1969,Sample Road,City Of New Braunfels,TX,0,3.441
+901970,Sample Stop 1970,Sample Road,City Of Petersburg,TX,0,3.573
+901971,Sample Stop 1971,Sample Road,City Of Port Arthur,TX,0,3.038
+901972,Sample Stop 1972,Sample Road,City Of Quitaque,TX,0,3.662
+901973,Sample Stop 1973,Sample Road,City Of Terrell,TX,0,4.137
+901974,Sample Stop 1974,Sample Road,Clayton,TX,0,3.629
+901975,Sample Stop 1975,Sample Road,Clodine,TX,0,3.902
+901976,Sample Stop 1976,Sample Road,Comstock,TX,0,3.196
+901977,Sample Stop 1977,Sample Road,Conlen,TX,0,3.016
+901978,Sample Stop 1978,Sample Road,Coyote Corner,TX,0,2.809
+901979,Sample Stop 1979,Sample Road,Crane,TX,0,4.174
+901980,Sample Stop 1980,Sample Road,Crawford,TX,0,2.967
+901981,Sample Stop 1981,Sample Road,Cuatro Caminos,TX,0,3.332
+901982,Sample Stop 1982,Sample Road,Daphne,TX,0,3.717
+901983,Sample Stop 1983,Sample Road,Deep Well Crossing Historical,TX,0,3.828
+901984,Sample Stop 1984,Sample Road,Dell City,TX,0,3.665
+901985,Sample Stop 1985,Sample Road,Dies Community,TX,0,3.415
+901986,Sample Stop 1986,Sample Road,Dimmitt,TX,0,3.941
+901987,Sample Stop 1987,Sample Road,Dolores Colonia,TX,0,3.419
+901988,Sample Stop 1988,Sample Road,Dryden Crossing,TX,0,3.969
+901989,Sample Stop 1989,Sample Road,Dumont,TX,0,2.876
+901990,Sample Stop 1990,Sample Road,Duster,TX,0,3.811
+901991,Sample Stop 1991,Sample Road,East Crockett,TX,0,2.936
+901992,Sample Stop 1992,Sample Road,Edge,TX,0,3.343
+901993,Sample Stop 1993,Sample Road,El Gran Valle Number 2 Colonia,TX,0,3.421
+901994,Sample Stop 1994,Sample Road,El Martillo,TX,0,3.055
+901995,Sample Stop 1995,Sample Road,Elm Flat,TX,0,3.429
+901996,Sample Stop 1996,Sample Road,Fair Oaks,TX,0,3.994
+901997,Sample Stop 1997,Sample Road,Fluvanna Ira,TX,0,2.851
+901998,Sample Stop 1998,Sample Road,Foard City,TX,0,3.071
+901999,Sample Stop 1999,Sample Road,Ford,TX,0,4.166
+902000,Sample Stop 2000,Sample Road,Fordtran,TX,0,3.430
+902001,Sample Stop 2001,Sample Road,Frankell,TX,0,3.346
+902002,Sample Stop 2002,Sample Road,Frio Town,TX,0,4.078
+902003,Sample Stop 2003,Sample Road,Fritch,TX,0,3.886
+902004,Sample Stop 2004,Sample Road,Galveston,TX,0,3.043
+902005,Sample Stop 2005,Sample Road,Gardendale,TX,0,3.637
+902006,Sample Stop 2006,Sample Road,Garretts Bluff,TX,0,3.053
+902007,Sample Stop 2007,Sample Road,Gary,TX,0,3.886
+902008,Sample Stop 2008,Sample Road,Geneva,TX,0,3.579
+902009,Sample Stop 2009,Sample Road,Grisham Pumping Station,TX,0,3.918
+902010,Sample Stop 2010,Sample Road,Groom,TX,0,2.891
+902011,Sample Stop 2011,Sample Road,Hackberry Crossing,TX,0,4.099
+902012,Sample Stop 2012,Sample Road,Hammetts Crossing,TX,0,3.122
+902013,Sample Stop 2013,Sample Road,Harleton,TX,0,3.990
+902014,Sample Stop 2014,Sample Road,Harper,TX,0,3.418
+902015,Sample Stop 2015,Sample Road,Hartland,TX,0,4.044
+902016,Sample Stop 2016,Sample Road,Harwood,TX,0,2.942
+902017,Sample Stop 2017,Sample Road,Hebbronville,TX,0,2.875
+902018,Sample Stop 2018,Sample Road,Hillje,TX,0,3.456
+902019,Sample Stop 2019,Sample Road,Hishway,TX,0,4.103
+902020,Sample Stop 2020,Sample Road,Hoot And Holler Crossing,TX,0,3.451
+902021,Sample Stop 2021,Sample Road,Hueco Mountain Estates Number 7 Colonia,TX,0,3.510
+902022,Sample Stop 2022,Sample Road,Huff Creek,TX,0,3.030
+902023,Sample Stop 2023,Sample Road,Hulver,TX,0,3.557
+902024,Sample Stop 2024,Sample Road,Hyman,TX,0,3.398
+902025,Sample Stop 2025,Sample Road,Illinois Bend,TX,0,4.043
+902026,Sample Stop 2026,Sample Road,Indian Hot Springs,TX,0,3.837
+902027,Sample Stop 2027,Sample Road,Iowa Park,TX,0,3.469
+902028,Sample Stop 2028,Sample Road,Iser,TX,0,3.009
+902029,Sample Stop 2029,Sample Road,Juno,TX,0,3.004
+902030,Sample Stop 2030,Sample Road,Kenwood,TX,0,4.160
+902031,Sample Stop 2031,Sample Road,Key,TX,0,3.655
+902032,Sample Stop 2032,Sample Road,Kimball Historical,TX,0,3.115
+902033,Sample Stop 2033,Sample Road,Kubala Store,TX,0,3.935
+902034,Sample Stop 2034,Sample Road,La Gloria,TX,0,3.103
+902035,Sample Stop 2035,Sample Road,La Grulla,TX,0,3.436
+902036,Sample Stop 2036,Sample Road,Lafitte,TX,0,4.028
+902037,Sample Stop 2037,Sample Road,Langtry,TX,0,2.945
+902038,Sample Stop 2038,Sample Road,Larue,TX,0,2.944
+902039,Sample Stop 2039,Sample Road,Latch,TX,0,2.874
+902040,Sample Stop 2040,Sample Road,Levinson,TX,0,3.012
+902041,Sample Stop 2041,Sample Road,Link Five,TX,0,3.324
+902042,Sample Stop 2042,Sample Road,Littlefield,TX,0,3.250
+902043,Sample Stop 2043,Sample Road,Lobo,TX,0,3.192
+902044,Sample Stop 2044,Sample Road,Lockettville,TX,0,2.820
+902045,Sample Stop 2045,Sample Road,Loebau,TX,0,3.482
+902046,Sample Stop 2046,Sample Road,Lora,TX,0,3.424
+902047,Sample Stop 2047,Sample Road,Loy Place,TX,0,3.837
+902048,Sample Stop 2048,Sample Road,Magnolia Road Colonia,TX,0,3.224
+902049,Sample Stop 2049,Sample Road,Maryetta,TX,0,3.614
+902050,Sample Stop 2050,Sample Road,Matagorda Sargent,TX,0,3.238
+902051,Sample Stop 2051,Sample Road,Matthews Place,TX,0,3.854
+902052,Sample Stop 2052,Sample Road,Mckinleyville Historical,TX,0,3.044
+902053,Sample Stop 2053,Sample Road,Mertens,TX,0,3.485
+902054,Sample Stop 2054,Sample Road,Mile High,TX,0,3.424
+902055,Sample Stop 2055,Sample Road,Mossy Grove,TX,0,3.442
+902056,Sample Stop 2056,Sample Road,New Katy,TX,0,3.553
+902057,Sample Stop 2057,Sample Road,Old Freitag Place,TX,0,3.551
+902058,Sample Stop 2058,Sample Road,Old Houston Place,TX,0,3.243
+902059,Sample Stop 2059,Sample Road,Owl Ranch Number 3 Colonia,TX,0,3.954
+902060,Sample Stop 2060,Sample Road,Paint Rock,TX,0,4.132
+902061,Sample Stop 2061,Sample Road,Palafox,TX,0,3.583
+902062,Sample Stop 2062,Sample Road,Patonia,TX,0,3.690
+902063,Sample Stop 2063,Sample Road,Paynes Corner,TX,0,3.813
+902064,Sample Stop 2064,Sample Road,Pecos,TX,0,3.248
+902065,Sample Stop 2065,Sample Road,Perico,TX,0,3.629
+902066,Sample Stop 2066,Sample Road,Pezuna Del Caballo,TX,0,3.448
+902067,Sample Stop 2067,Sample Road,Pike,TX,0,3.478
+902068,Sample Stop 2068,Sample Road,Pilot Point Aubrey,TX,0,3.352
+902069,Sample Stop 2069,Sample Road,Port Aransas,TX,0,3.551
+902070,Sample Stop 2070,Sample Road,Port Mansfield,TX,0,3.105
+902071,Sample Stop 2071,Sample Road,Port Oconnor,TX,0,3.137
+902072,Sample Stop 2072,Sample Road,Ramsdell,TX,0,3.080
+902073,Sample Stop 2073,Sample Road,Ray Point,TX,0,3.632
+902074,Sample Stop 2074,Sample Road,Red Fish Cove,TX,0,3.143
+902075,Sample Stop 2075,Sample Road,Rio Grande Village,TX,0,3.893
+902076,Sample Stop 2076,Sample Road,Riverside Acres Colonia,TX,0,4.067
+902077,Sample Stop 2077,Sample Road,Robberson,TX,0,3.864
+902078,Sample Stop 2078,Sample Road,Robertson,TX,0,3.260
+902079,Sample Stop 2079,Sample Road,Romero,TX,0,4.120
+902080,Sample Stop 2080,Sample Road,Rossville,TX,0,3.282
+902081,Sample Stop 2081,Sample Road,Runn Colonia,TX,0,3.306
+902082,Sample Stop 2082,Sample Road,San Angelo,TX,0,3.633
+902083,Sample Stop 2083,Sample Road,San Ramon,TX,0,3.725
+902084,Sample Stop 2084,Sample Road,Sanco,TX,0,3.372
+902085,Sample Stop 2085,Sample Road,Sand,TX,0,3.901
+902086,Sample Stop 2086,Sample Road,Santa Elena Crossing,TX,0,3.995
+902087,Sample Stop 2087,Sample Road,Saratoga,TX,0,3.204
+902088,Sample Stop 2088,Sample Road,Scenic Oaks,TX,0,3.114
+902089,Sample Stop 2089,Sample Road,Schulenburg,TX,0,3.356
+902090,Sample Stop 2090,Sample Road,Selden,TX,0,3.778
+902091,Sample Stop 2091,Sample Road,Siesta Shores 3 Colonia,TX,0,3.738
+902092,Sample Stop 2092,Sample Road,Simms,TX,0,3.046
+902093,Sample Stop 2093,Sample Road,Slab Crossing,TX,0,3.344
+902094,Sample Stop 2094,Sample Road,Smyth Crossing,TX,0,4.063
+902095,Sample Stop 2095,Sample Road,Snuff Ridge,TX,0,4.144
+902096,Sample Stop 2096,Sample Road,Sonora,TX,0,3.646
+902097,Sample Stop 2097,Sample Road,South Padre Island,TX,0,3.892
+902098,Sample Stop 2098,Sample Road,Spofford,TX,0,3.976
+902099,Sample Stop 2099,Sample Road,Stegall,TX,0,3.111
+902100,Sample Stop 2100,Sample Road,Stiles,TX,0,2.892
+902101,Sample Stop 2101,Sample Road,Stonewall,TX,0,3.656
+902102,Sample Stop 2102,Sample Road,Sunnylane,TX,0,3.339
+902103,Sample Stop 2103,Sample Road,Sycamore,TX,0,3.795
+902104,Sample Stop 2104,Sample Road,Tarpley,TX,0,3.211
+902105,Sample Stop 2105,Sample Road,Telegraph,TX,0,3.408
+902106,Sample Stop 2106,Sample Road,Texhoma,TX,0,3.932
+902107,Sample Stop 2107,Sample Road,Timesville,TX,0,2.931
+902108,Sample Stop 2108,Sample Road,Tinaja Historical,TX,0,3.371
+902109,Sample Stop 2109,Sample Road,Tivoli,TX,0,3.015
+902110,Sample Stop 2110,Sample Road,Town Of Mullin,TX,0,3.547
+902111,Sample Stop 2111,Sample Road,Town Of Plains,TX,0,3.826
+902112,Sample Stop 2112,Sample Road,Town Of Poth,TX,0,4.182
+902113,Sample Stop 2113,Sample Road,Town Of Rochester,TX,0,3.855
+902114,Sample Stop 2114,Sample Road,Town Of Skellytown,TX,0,3.002
+902115,Sample Stop 2115,Sample Road,Town Of Thorntonville,TX,0,3.412
+902116,Sample Stop 2116,Sample Road,Town Of Throckmorton,TX,0,3.559
+902117,Sample Stop 2117,Sample Road,Troup,TX,0,3.693
+902118,Sample Stop 2118,Sample Road,True,TX,0,3.781
+902119,Sample Stop 2119,Sample Road,Tulia,TX,0,4.163
+902120,Sample Stop 2120,Sample Road,Twin Grove,TX,0,4.119
+902121,Sample Stop 2121,Sample Road,Verbena,TX,0,3.092
+902122,Sample Stop 2122,Sample Road,Village Of Lake Tanglewood,TX,0,3.022
+902123,Sample Stop 2123,Sample Road,Village Of Salado,TX,0,4.158
+902124,Sample Stop 2124,Sample Road,Viola,TX,0,3.025
+902125,Sample Stop 2125,Sample Road,Waka,TX,0,4.156
+902126,Sample Stop 2126,Sample Road,Wake,TX,0,2.968
+902127,Sample Stop 2127,Sample Road,Walton,TX,0,3.619
+902128,Sample Stop 2128,Sample Road,Webbville,TX,0,2.982
+902129,Sample Stop 2129,Sample Road,West Crockett,TX,0,2.987
+902130,Sample Stop 2130,Sample Road,West Terrell,TX,0,3.267
+902131,Sample Stop 2131,Sample Road,Westland,TX,0,3.911
+902132,Sample Stop 2132,Sample Road,Whon,TX,0,3.783
+902133,Sample Stop 2133,Sample Road,William Penn,TX,0,3.244
+902134,Sample Stop 2134,Sample Road,Williams,TX,0,2.992
+902135,Sample Stop 2135,Sample Road,Wilson,TX,0,3.302
+902136,Sample Stop 2136,Sample Road,Winnie Stowell,TX,0,3.044
+902137,Sample Stop 2137,Sample Road,Woden,TX,0,3.129
+902138,Sample Stop 2138,Sample Road,Woodward,TX,0,3.496
+902139,Sample Stop 2139,Sample Road,Zella,TX,0,3.484
+902140,Sample Stop 2140,Sample Road,Atkinville,UT,0,4.092
+902141,Sample Stop 2141,Sample Road,Beryl,UT,0,2.926
+902142,Sample Stop 2142,Sample Road,Bone Valley,UT,0,3.546
+902143,Sample Stop 2143,Sample Road,Bridgeland,UT,0,3.591
+902144,Sample Stop 2144,Sample Road,Callao,UT,0,3.000
+902145,Sample Stop 2145,Sample Road,Castle Valley,UT,0,3.305
+902146,Sample Stop 2146,Sample Road,Clive,UT,0,2.993
+902147,Sample Stop 2147,Sample Road,College Ward,UT,0,4.051
+902148,Sample Stop 2148,Sample Road,Dragon,UT,0,3.288
+902149,Sample Stop 2149,Sample Road,Draper Old Farm,UT,0,2.891
+902150,Sample Stop 2150,Sample Road,Emory,UT,0,3.465
+902151,Sample Stop 2151,Sample Road,Enterprise,UT,0,3.541
+902152,Sample Stop 2152,Sample Road,Eskdale,UT,0,4.042
+902153,Sample Stop 2153,Sample Road,Fayette,UT,0,3.807
+902154,Sample Stop 2154,Sample Road,Fish Springs,UT,0,3.089
+902155,Sample Stop 2155,Sample Road,Fry Canyon,UT,0,4.072
+902156,Sample Stop 2156,Sample Road,Glenwood,UT,0,2.807
+902157,Sample Stop 2157,Sample Road,Goshen,UT,0,3.776
+902158,Sample Stop 2158,Sample Road,Grantsville,UT,0,2.859
+902159,Sample Stop 2159,Sample Road,Grover,UT,0,3.948
+902160,Sample Stop 2160,Sample Road,Halls Crossing,UT,0,3.065
+902161,Sample Stop 2161,Sample Road,Hanna,UT,0,3.916
+902162,Sample Stop 2162,Sample Road,Harding,UT,0,3.939
+902163,Sample Stop 2163,Sample Road,Henrieville,UT,0,3.880
+902164,Sample Stop 2164,Sample Road,Hogup,UT,0,2.954
+902165,Sample Stop 2165,Sample Road,Ibex,UT,0,3.360
+902166,Sample Stop 2166,Sample Road,Joy,UT,0,2.947
+902167,Sample Stop 2167,Sample Road,Kanarraville,UT,0,3.806
+902168,Sample Stop 2168,Sample Road,Kelton,UT,0,4.192
+902169,Sample Stop 2169,Sample Road,Kenilworth,UT,0,3.532
+902170,Sample Stop 2170,Sample Road,La Sal Junction,UT,0,3.713
+902171,Sample Stop 2171,Sample Road,Lake Powell,UT,0,3.734
+902172,Sample Stop 2172,Sample Road,Long Valley Junction,UT,0,3.000
+902173,Sample Stop 2173,Sample Road,Lynn,UT,0,3.320
+902174,Sample Stop 2174,Sample Road,Malone,UT,0,3.288
+902175,Sample Stop 2175,Sample Road,Manti Canyon Summer Homes,UT,0,3.851
+902176,Sample Stop 2176,Sample Road,Mcdonald,UT,0,3.376
+902177,Sample Stop 2177,Sample Road,Mill Fork,UT,0,3.315
+902178,Sample Stop 2178,Sample Road,Monarch,UT,0,3.569
+902179,Sample Stop 2179,Sample Road,Osiris,UT,0,3.088
+902180,Sample Stop 2180,Sample Road,Pigeon,UT,0,2.891
+902181,Sample Stop 2181,Sample Road,Promontory Historical,UT,0,3.133
+902182,Sample Stop 2182,Sample Road,Randolph,UT,0,2.829
+902183,Sample Stop 2183,Sample Road,Salduro,UT,0,3.737
+902184,Sample Stop 2184,Sample Road,Saline,UT,0,3.439
+902185,Sample Stop 2185,Sample Road,Santio Crossing,UT,0,3.663
+902186,Sample Stop 2186,Sample Road,Sixmile Point,UT,0,3.595
+902187,Sample Stop 2187,Sample Road,Solitude,UT,0,2.876
+902188,Sample Stop 2188,Sample Road,Thermo,UT,0,3.941
+902189,Sample Stop 2189,Sample Road,Three Forks,UT,0,3.946
+902190,Sample Stop 2190,Sample Road,Three Pines,UT,0,2.811
+902191,Sample Stop 2191,Sample Road,Timber Lakes,UT,0,3.402
+902192,Sample Stop 2192,Sample Road,Vernal,UT,0,3.900
+902193,Sample Stop 2193,Sample Road,Vernon,UT,0,3.382
+902194,Sample Stop 2194,Sample Road,Victor,UT,0,4.004
+902195,Sample Stop 2195,Sample Road,Whipup,UT,0,3.773
+902196,Sample Stop 2196,Sample Road,White Mesa,UT,0,3.725
+902197,Sample Stop 2197,Sample Road,Woodside,UT,0,4.068
+902198,Sample Stop 2198,Sample Road,Armstrong,VA,0,3.891
+902199,Sample Stop 2199,Sample Road,Auburn,VA,0,3.619
+902200,Sample Stop 2200,Sample Road,Beckham,VA,0,2.866
+902201,Sample Stop 2201,Sample Road,Belle Rive,VA,0,3.436
+902202,Sample Stop 2202,Sample Road,Cash Corner,VA,0,3.764
+902203,Sample Stop 2203,Sample Road,Cashs Corner,VA,0,3.532
+902204,Sample Stop 2204,Sample Road,Climax,VA,0,3.619
+902205,Sample Stop 2205,Sample Road,Corn Valley,VA,0,3.289
+902206,Sample Stop 2206,Sample Road,Cross Roads,VA,0,3.978
+902207,Sample Stop 2207,Sample Road,Curtis,VA,0,3.144
+902208,Sample Stop 2208,Sample Road,Fourway,VA,0,3.695
+902209,Sample Stop 2209,Sample Road,Hallsboro,VA,0,3.411
+902210,Sample Stop 2210,Sample Road,Hillcrest,VA,0,3.008
+902211,Sample Stop 2211,Sample Road,Iraville,VA,0,2.827
+902212,Sample Stop 2212,Sample Road,Lennig,VA,0,2.982
+902213,Sample Stop 2213,Sample Road,Loudoun Heights,VA,0,3.204
+902214,Sample Stop 2214,Sample Road,Loves Mill,VA,0,3.461
+902215,Sample Stop 2215,Sample Road,Mitchell Crossroads,VA,0,2.837
+902216,Sample Stop 2216,Sample Road,Murpheyville,VA,0,2.894
+902217,Sample Stop 2217,Sample Road,New Castle,VA,0,3.915
+902218,Sample Stop 2218,Sample Road,New Upton,VA,0,4.172
+902219,Sample Stop 2219,Sample Road,Nordic Village,VA,0,3.403
+902220,Sample Stop 2220,Sample Road,Penneys Crossroad,VA,0,3.458
+902221,Sample Stop 2221,Sample Road,Poarch Store,VA,0,3.644
+902222,Sample Stop 2222,Sample Road,Riverview,VA,0,2.936
+902223,Sample Stop 2223,Sample Road,Sleepy Lake,VA,0,3.554
+902224,Sample Stop 2224,Sample Road,South Point,VA,0,3.744
+902225,Sample Stop 2225,Sample Road,Stewarts Landing,VA,0,4.122
+902226,Sample Stop 2226,Sample Road,Tunis,VA,0,3.700
+902227,Sample Stop 2227,Sample Road,Virginia Beach,VA,0,3.563
+902228,Sample Stop 2228,Sample Road,Waynesboro,VA,0,3.374
+902229,Sample Stop 2229,Sample Road,Woodhaven Shores,VA,0,4.077
+902230,Sample Stop 2230,Sample Road,Cuttingsville,VT,0,3.533
+902231,Sample Stop 2231,Sample Road,Medburyville,VT,0,3.469
+902232,Sample Stop 2232,Sample Road,Morses Line,VT,0,3.827
+902233,Sample Stop 2233,Sample Road,North Derby,VT,0,3.413
+902234,Sample Stop 2234,Sample Road,South Albany,VT,0,2.894
+902235,Sample Stop 2235,Sample Road,Sugarbush Village,VT,0,3.629
+902236,Sample Stop 2236,Sample Road,Town Of Brunswick,VT,0,4.012
+902237,Sample Stop 2237,Sample Road,Town Of Fletcher,VT,0,3.317
+902238,Sample Stop 2238,Sample Road,Wallace Pond,VT,0,2.935
+902239,Sample Stop 2239,Sample Road,West Topsham,VT,0,2.948
+902240,Sample Stop 2240,Sample Road,Agnew Mobile Home Park,WA,0,4.069
+902241,Sample Stop 2241,Sample Road,Anacortes Crossing,WA,0,2.956
+902242,Sample Stop 2242,Sample Road,Atwood,WA,0,3.716
+902243,Sample Stop 2243,Sample Road,Avondale,WA,0,2.923
+902244,Sample Stop 2244,Sample Road,Baadah Village Historical,WA,0,3.517
+902245,Sample Stop 2245,Sample Road,Baring,WA,0,4.076
+902246,Sample Stop 2246,Sample Road,Berry Patch,WA,0,3.128
+902247,Sample Stop 2247,Sample Road,Bluecreek,WA,0,3.230
+902248,Sample Stop 2248,Sample Road,Boundary,WA,0,3.656
+902249,Sample Stop 2249,Sample Road,Chesaw,WA,0,3.603
+902250,Sample Stop 2250,Sample Road,Cispus,WA,0,3.585
+902251,Sample Stop 2251,Sample Road,Clear Creek Mobile Home Park,WA,0,3.349
+902252,Sample Stop 2252,Sample Road,Creston,WA,0,2.857
+902253,Sample Stop 2253,Sample Road,Crocker,WA,0,3.633
+902254,Sample Stop 2254,Sample Road,Danville,WA,0,3.187
+902255,Sample Stop 2255,Sample Road,Dot,WA,0,3.669
+902256,Sample Stop 2256,Sample Road,East Kittitas,WA,0,3.413
+902257,Sample Stop 2257,Sample Road,Eldon,WA,0,3.176
+902258,Sample Stop 2258,Sample Road,Eltopia,WA,0,4.194
+902259,Sample Stop 2259,Sample Road,Farris,WA,0,3.250
+902260,Sample Stop 2260,Sample Road,Firwood,WA,0,4.159
+902261,Sample Stop 2261,Sample Road,Flint,WA,0,3.469
+902262,Sample Stop 2262,Sample Road,Gilmer,WA,0,3.548
+902263,Sample Stop 2263,Sample Road,Hartline,WA,0,3.176
+902264,Sample Stop 2264,Sample Road,Hayes,WA,0,3.043
+902265,Sample Stop 2265,Sample Road,Holden Historical,WA,0,3.789
+902266,Sample Stop 2266,Sample Road,Horseshoe Mobile Home Park,WA,0,3.438
+902267,Sample Stop 2267,Sample Road,Jackson,WA,0,3.619
+902268,Sample Stop 2268,Sample Road,Jameson Historical,WA,0,3.056
+902269,Sample Stop 2269,Sample Road,Kickerville,WA,0,3.514
+902270,Sample Stop 2270,Sample Road,Kirby,WA,0,3.722
+902271,Sample Stop 2271,Sample Road,Log Cabin Resort Mobile Home Park,WA,0,3.864
+902272,Sample Stop 2272,Sample Road,Low Gap,WA,0,3.733
+902273,Sample Stop 2273,Sample Road,Malott,WA,0,3.379
+902274,Sample Stop 2274,Sample Road,Mansford,WA,0,3.759
+902275,Sample Stop 2275,Sample Road,Maple Falls,WA,0,3.636
+902276,Sample Stop 2276,Sample Road,Marble,WA,0,3.468
+902277,Sample Stop 2277,Sample Road,Matthew,WA,0,3.682
+902278,Sample Stop 2278,Sample Road,Mccleary Junction,WA,0,3.229
+902279,Sample Stop 2279,Sample Road,Mccormick,WA,0,2.888
+902280,Sample Stop 2280,Sample Road,Merritt,WA,0,3.007
+902281,Sample Stop 2281,Sample Road,Nemah,WA,0,4.162
+902282,Sample Stop 2282,Sample Road,Nespelem Community,WA,0,4.050
+902283,Sample Stop 2283,Sample Road,New London,WA,0,3.958
+902284,Sample Stop 2284,Sample Road,Nighthawk,WA,0,3.163
+902285,Sample Stop 2285,Sample Road,Nisqually,WA,0,3.974
+902286,Sample Stop 2286,Sample Road,Northwoods,WA,0,3.905
+902287,Sample Stop 2287,Sample Road,Oil City,WA,0,3.558
+902288,Sample Stop 2288,Sample Road,Onalaska,WA,0,3.224
+902289,Sample Stop 2289,Sample Road,Pacific Beach,WA,0,2.950
+902290,Sample Stop 2290,Sample Road,Paha,WA,0,4.197
+902291,Sample Stop 2291,Sample Road,Pasadena Park,WA,0,4.198
+902292,Sample Stop 2292,Sample Road,Pend Oreille Village,WA,0,3.991
+902293,Sample Stop 2293,Sample Road,Pilchuck,WA,0,3.424
+902294,Sample Stop 2294,Sample Road,Prevost,WA,0,3.821
+902295,Sample Stop 2295,Sample Road,Revere,WA,0,4.075
+902296,Sample Stop 2296,Sample Road,Smith Place,WA,0,3.559
+902297,Sample Stop 2297,Sample Road,Snoquera,WA,0,2.975
+902298,Sample Stop 2298,Sample Road,Susie,WA,0,4.167
+902299,Sample Stop 2299,Sample Road,Swantown,WA,0,3.553
+902300,Sample Stop 2300,Sample Road,Tampico,WA,0,3.877
+902301,Sample Stop 2301,Sample Road,Teanaway,WA,0,3.672
+902302,Sample Stop 2302,Sample Road,Town Of Oakesdale,WA,0,2.891
+902303,Sample Stop 2303,Sample Road,Town Of Reardan,WA,0,3.447
+902304,Sample Stop 2304,Sample Road,Twin,WA,0,2.817
+902305,Sample Stop 2305,Sample Road,Usk,WA,0,3.172
+902306,Sample Stop 2306,Sample Road,Vanderpool Crossing,WA,0,4.146
+902307,Sample Stop 2307,Sample Road,Black River,WI,0,3.768
+902308,Sample Stop 2308,Sample Road,Cato Falls,WI,0,3.592
+902309,Sample Stop 2309,Sample Road,Chelsea,WI,0,2.957
+902310,Sample Stop 2310,Sample Road,City Of Oak Creek,WI,0,3.759
+902311,Sample Stop 2311,Sample Road,Clearwater Lake,WI,0,3.648
+902312,Sample Stop 2312,Sample Road,Corwin Historical,WI,0,3.692
+902313,Sample Stop 2313,Sample Road,Dancy,WI,0,3.764
+902314,Sample Stop 2314,Sample Road,Detroit Harbor,WI,0,4.099
+902315,Sample Stop 2315,Sample Road,Donald,WI,0,3.426
+902316,Sample Stop 2316,Sample Road,Exile,WI,0,3.655
+902317,Sample Stop 2317,Sample Road,Island Beach,WI,0,3.542
+902318,Sample Stop 2318,Sample Road,Kimball,WI,0,3.625
+902319,Sample Stop 2319,Sample Road,Lakewood,WI,0,3.751
+902320,Sample Stop 2320,Sample Road,Liberty Pole,WI,0,3.063
+902321,Sample Stop 2321,Sample Road,Loretta,WI,0,2.878
+902322,Sample Stop 2322,Sample Road,Lunds,WI,0,2.963
+902323,Sample Stop 2323,Sample Road,Norway Ridge,WI,0,2.860
+902324,Sample Stop 2324,Sample Road,Oak Orchard,WI,0,3.577
+902325,Sample Stop 2325,Sample Road,Otis,WI,0,3.227
+902326,Sample Stop 2326,Sample Road,Primrose,WI,0,3.899
+902327,Sample Stop 2327,Sample Road,Sand Bay,WI,0,3.027
+902328,Sample Stop 2328,Sample Road,Smith Landing,WI,0,3.010
+902329,Sample Stop 2329,Sample Road,Tigerton,WI,0,4.012
+902330,Sample Stop 2330,Sample Road,Town Of Albion,WI,0,2.926
+902331,Sample Stop 2331,Sample Road,Town Of Bass Lake,WI,0,3.294
+902332,Sample Stop 2332,Sample Road,Town Of Belgium,WI,0,3.766
+902333,Sample Stop 2333,Sample Road,Town Of Big Flats,WI,0,3.588
+902334,Sample Stop 2334,Sample Road,Town Of Clay Banks,WI,0,3.174
+902335,Sample Stop 2335,Sample Road,Town Of Courtland,WI,0,2.989
+902336,Sample Stop 2336,Sample Road,Town Of Dodge,WI,0,3.609
+902337,Sample Stop 2337,Sample Road,Town Of Eagle,WI,0,3.147
+902338,Sample Stop 2338,Sample Road,Town Of Eisenstein,WI,0,3.999
+902339,Sample Stop 2339,Sample Road,Town Of Fairfield,WI,0,3.171
+902340,Sample Stop 2340,Sample Road,Town Of Foster,WI,0,4.106
+902341,Sample Stop 2341,Sample Road,Town Of Gibraltar,WI,0,2.830
+902342,Sample Stop 2342,Sample Road,Town Of Hughes,WI,0,3.655
+902343,Sample Stop 2343,Sample Road,Town Of Leon,WI,0,3.195
+902344,Sample Stop 2344,Sample Road,Town Of Little Falls,WI,0,3.464
+902345,Sample Stop 2345,Sample Road,Town Of Middle Inlet,WI,0,3.411
+902346,Sample Stop 2346,Sample Road,Town Of Neva,WI,0,3.933
+902347,Sample Stop 2347,Sample Road,Town Of Pleasant Valley,WI,0,3.059
+902348,Sample Stop 2348,Sample Road,Town Of Rusk,WI,0,3.875
+902349,Sample Stop 2349,Sample Road,Town Of Spencer,WI,0,2.848
+902350,Sample Stop 2350,Sample Road,Town Of Theresa,WI,0,3.691
+902351,Sample Stop 2351,Sample Road,Town Of Turtle Lake,WI,0,3.953
+902352,Sample Stop 2352,Sample Road,Two Rivers,WI,0,3.401
+902353,Sample Stop 2353,Sample Road,Village Of Bloomington,WI,0,3.989
+902354,Sample Stop 2354,Sample Road,Village Of Linden,WI,0,3.297
+902355,Sample Stop 2355,Sample Road,Village Of Osceola,WI,0,3.297
+902356,Sample Stop 2356,Sample Road,Webb Lake,WI,0,4.075
+902357,Sample Stop 2357,Sample Road,White River,WI,0,4.187
+902358,Sample Stop 2358,Sample Road,Woodruff,WI,0,3.905
+902359,Sample Stop 2359,Sample Road,Assurance,WV,0,3.121
+902360,Sample Stop 2360,Sample Road,Beech Run Historical,WV,0,4.119
+902361,Sample Stop 2361,Sample Road,Borland,WV,0,3.312
+902362,Sample Stop 2362,Sample Road,Burr,WV,0,4.015
+902363,Sample Stop 2363,Sample Road,Cameo,WV,0,3.251
+902364,Sample Stop 2364,Sample Road,Capehart,WV,0,3.105
+902365,Sample Stop 2365,Sample Road,Carl,WV,0,3.161
+902366,Sample Stop 2366,Sample Road,Circleville,WV,0,3.767
+902367,Sample Stop 2367,Sample Road,Covel,WV,0,4.171
+902368,Sample Stop 2368,Sample Road,Effie,WV,0,3.529
+902369,Sample Stop 2369,Sample Road,Eglon,WV,0,2.950
+902370,Sample Stop 2370,Sample Road,Grave Creek,WV,0,3.759
+902371,Sample Stop 2371,Sample Road,Harlin,WV,0,4.058
+902372,Sample Stop 2372,Sample Road,Laurel Fork,WV,0,3.894
+902373,Sample Stop 2373,Sample Road,Mohawk,WV,0,2.803
+902374,Sample Stop 2374,Sample Road,Powellton,WV,0,3.237
+902375,Sample Stop 2375,Sample Road,Rada,WV,0,3.887
+902376,Sample Stop 2376,Sample Road,Walnut Grove,WV,0,3.782
+902377,Sample Stop 2377,Sample Road,Wendel,WV,0,4.195
+902378,Sample Stop 2378,Sample Road,Air Base Acres,WY,0,4.057
+902379,Sample Stop 2379,Sample Road,Aladdin,WY,0,3.918
+902380,Sample Stop 2380,Sample Road,Altvan,WY,0,3.765
+902381,Sample Stop 2381,Sample Road,Aspen,WY,0,3.333
+902382,Sample Stop 2382,Sample Road,Baggs,WY,0,2.849
+902383,Sample Stop 2383,Sample Road,Bain Place,WY,0,3.875
+902384,Sample Stop 2384,Sample Road,Bairoil,WY,0,3.440
+902385,Sample Stop 2385,Sample Road,Barnum,WY,0,4.011
+902386,Sample Stop 2386,Sample Road,Beckton,WY,0,2.984
+902387,Sample Stop 2387,Sample Road,Bentley,WY,0,4.000
+902388,Sample Stop 2388,Sample Road,Binford,WY,0,3.704
+902389,Sample Stop 2389,Sample Road,Boulder,WY,0,4.041
+902390,Sample Stop 2390,Sample Road,Buffalo,WY,0,3.782
+902391,Sample Stop 2391,Sample Road,Buford,WY,0,3.411
+902392,Sample Stop 2392,Sample Road,Canyon Junction,WY,0,3.522
+902393,Sample Stop 2393,Sample Road,Chugwater,WY,0,2.938
+902394,Sample Stop 2394,Sample Road,Clareton Historical,WY,0,3.139
+902395,Sample Stop 2395,Sample Road,Cokeville,WY,0,3.605
+902396,Sample Stop 2396,Sample Road,Collins Place,WY,0,3.049
+902397,Sample Stop 2397,Sample Road,Colter Bay Village,WY,0,3.302
+902398,Sample Stop 2398,Sample Road,Copperton Historical,WY,0,3.700
+902399,Sample Stop 2399,Sample Road,Creston Junction,WY,0,3.633
+902400,Sample Stop 2400,Sample Road,Daniel Junction,WY,0,4.051
+902401,Sample Stop 2401,Sample Road,Douglas,WY,0,3.406
+902402,Sample Stop 2402,Sample Road,Dunoir,WY,0,3.575
+902403,Sample Stop 2403,Sample Road,Elk Mountain,WY,0,3.391
+902404,Sample Stop 2404,Sample Road,Elkol,WY,0,3.857
+902405,Sample Stop 2405,Sample Road,Erramouspe Place,WY,0,3.676
+902406,Sample Stop 2406,Sample Road,Farson,WY,0,4.123
+902407,Sample Stop 2407,Sample Road,Farthing,WY,0,2.998
+902408,Sample Stop 2408,Sample Road,Four Corners Historical,WY,0,2.978
+902409,Sample Stop 2409,Sample Road,Glenrock,WY,0,3.209
+902410,Sample Stop 2410,Sample Road,Harmony,WY,0,3.663
+902411,Sample Stop 2411,Sample Road,Harper,WY,0,3.694
+902412,Sample Stop 2412,Sample Road,Hawkeye,WY,0,3.082
+902413,Sample Stop 2413,Sample Road,Hazelton,WY,0,3.180
+902414,Sample Stop 2414,Sample Road,Hulett,WY,0,3.634
+902415,Sample Stop 2415,Sample Road,Hyattville,WY,0,3.170
+902416,Sample Stop 2416,Sample Road,Jackson,WY,0,3.962
+902417,Sample Stop 2417,Sample Road,James Town,WY,0,2.949
+902418,Sample Stop 2418,Sample Road,La Barge,WY,0,3.896
+902419,Sample Stop 2419,Sample Road,La Grange,WY,0,3.014
+902420,Sample Stop 2420,Sample Road,Lance Creek,WY,0,3.800
+902421,Sample Stop 2421,Sample Road,Linstead Place,WY,0,3.895
+902422,Sample Stop 2422,Sample Road,Little Medicine,WY,0,4.121
+902423,Sample Stop 2423,Sample Road,Lonetree,WY,0,4.063
+902424,Sample Stop 2424,Sample Road,Lovell,WY,0,2.834
+902425,Sample Stop 2425,Sample Road,Mccargar Place,WY,0,3.725
+902426,Sample Stop 2426,Sample Road,Meeteetse,WY,0,4.075
+902427,Sample Stop 2427,Sample Road,Minnesela,WY,0,3.878
+902428,Sample Stop 2428,Sample Road,Moneta,WY,0,3.436
+902429,Sample Stop 2429,Sample Road,Petes Place,WY,0,3.850
+902430,Sample Stop 2430,Sample Road,Pleasantdale,WY,0,3.198
+902431,Sample Stop 2431,Sample Road,Powder River,WY,0,3.924
+902432,Sample Stop 2432,Sample Road,Ralston,WY,0,3.369
+902433,Sample Stop 2433,Sample Road,Robinson,WY,0,4.159
+902434,Sample Stop 2434,Sample Road,Rocky Crossing,WY,0,2.839
+902435,Sample Stop 2435,Sample Road,Ross,WY,0,3.616
+902436,Sample Stop 2436,Sample Road,Saint Stephens,WY,0,2.982
+902437,Sample Stop 2437,Sample Road,Sales Place,WY,0,3.873
+902438,Sample Stop 2438,Sample Road,Shell,WY,0,4.159
+902439,Sample Stop 2439,Sample Road,Shirley Historical,WY,0,3.489
+902440,Sample Stop 2440,Sample Road,Sinclair,WY,0,3.978
+902441,Sample Stop 2441,Sample Road,Sleepy Hollow,WY,0,3.126
+902442,Sample Stop 2442,Sample Road,Snyder Place,WY,0,2.839
+902443,Sample Stop 2443,Sample Road,Soda Butte Historical,WY,0,3.925
+902444,Sample Stop 2444,Sample Road,Spotted Horse,WY,0,3.375
+902445,Sample Stop 2445,Sample Road,Squaw Hollow Historical,WY,0,2.918
+902446,Sample Stop 2446,Sample Road,Sunrise,WY,0,3.742
+902447,Sample Stop 2447,Sample Road,Sweetwater Station,WY,0,4.062
+902448,Sample Stop 2448,Sample Road,Teckla,WY,0,2.917
+902449,Sample Stop 2449,Sample Road,Thayer Junction,WY,0,3.655
+902450,Sample Stop 2450,Sample Road,Tracy,WY,0,3.287
+902451,Sample Stop 2451,Sample Road,Turnerville,WY,0,2.859
+902452,Sample Stop 2452,Sample Road,Ulm,WY,0,2.903
+902453,Sample Stop 2453,Sample Road,Wapiti,WY,0,2.863
+902454,Sample Stop 2454,Sample Road,Weston,WY,0,3.229
+902455,Sample Stop 2455,Sample Road,Whitman,WY,0,3.231
+902456,Sample Stop 2456,Sample Road,Wind River,WY,0,3.552
