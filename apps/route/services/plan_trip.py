@@ -2,7 +2,7 @@
 
 import asyncio
 import hashlib
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 from decimal import Decimal
 
 from django.conf import settings
@@ -16,7 +16,7 @@ from common import cache
 from common.geo.geometry import Point, decode_polyline6, resample
 from common.geo.places import Places
 
-_routes: cache.SingleFlight[Route] = cache.SingleFlight()
+_routes: cache.SingleFlight[SampledRoute] = cache.SingleFlight()
 
 
 @dataclass(frozen=True, slots=True)
@@ -25,6 +25,15 @@ class PlanQuery:
     finish: str
     range_miles: int
     mpg: Decimal
+
+
+@dataclass(frozen=True, slots=True)
+class SampledRoute:
+    """A route as it is cached: already decoded, so no request has to decode it again."""
+
+    distance_miles: float
+    samples: list[tuple[float, float, float]]
+    """(route mile, latitude, longitude) about every mile. Plain tuples load quickly."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -53,7 +62,7 @@ async def plan_trip(
         start = resolve(query.start, places)
         finish = resolve(query.finish, places)
 
-    route_key = _key("route", start, finish, settings.OSRM_URL)
+    route_key = _key("samples", start, finish, settings.OSRM_URL)
     trip_key = _key(
         "trip", route_key, query.range_miles, query.mpg, settings.STOP_COST, index.version
     )
@@ -71,26 +80,33 @@ async def plan_trip(
     return PlanResult(trip, external_calls, cached=False, timings_ms=timings)
 
 
-async def _route(key: str, start: Point, finish: Point, router: Router) -> tuple[Route, int]:
+async def _route(key: str, start: Point, finish: Point, router: Router) -> tuple[SampledRoute, int]:
     """The route, and how many routing calls this request made for it."""
     if (stored := await cache.read("route", key)) is not None:
-        return Route(**stored), 0
+        return stored, 0
 
     calls = 0
 
-    async def fetch() -> Route:
+    async def fetch() -> SampledRoute:
         nonlocal calls
         calls = 1
         route = await router.route(start, finish)
-        await cache.write(key, asdict(route), settings.ROUTE_CACHE_SECONDS)
-        return route
+        sampled = await asyncio.to_thread(_sample, route)
+        await cache.write(key, sampled, settings.ROUTE_CACHE_SECONDS)
+        return sampled
 
-    route = await _routes.run(key, fetch)
-    return route, calls
+    sampled = await _routes.run(key, fetch)
+    return sampled, calls
 
 
-def _optimize(route: Route, query: PlanQuery, index: StationIndex) -> TripPlan:
-    samples = resample(decode_polyline6(route.polyline), route.distance_miles)
+def _sample(route: Route) -> SampledRoute:
+    points = resample(decode_polyline6(route.polyline), route.distance_miles)
+    samples = [(mile, point.latitude, point.longitude) for mile, point in points]
+    return SampledRoute(route.distance_miles, samples)
+
+
+def _optimize(route: SampledRoute, query: PlanQuery, index: StationIndex) -> TripPlan:
+    samples = [(mile, Point(latitude, longitude)) for mile, latitude, longitude in route.samples]
     fuel = plan_fuel(
         samples,
         route.distance_miles,
@@ -99,7 +115,7 @@ def _optimize(route: Route, query: PlanQuery, index: StationIndex) -> TripPlan:
         mpg=query.mpg,
         stop_cost=settings.STOP_COST,
     )
-    path = [(round(point.latitude, 5), round(point.longitude, 5)) for _, point in samples]
+    path = [(round(latitude, 5), round(longitude, 5)) for _, latitude, longitude in route.samples]
     return TripPlan(route.distance_miles, path, fuel, index.version)
 
 

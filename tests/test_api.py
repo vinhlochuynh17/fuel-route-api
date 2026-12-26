@@ -198,3 +198,12 @@ def test_stop_cost_comes_from_settings_not_the_request(loaded: FakeRouter) -> No
 @pytest.mark.parametrize("path", ["/healthz/live", "/healthz/ready", "/metrics"])
 def test_probes_and_metrics_only_answer_get(client: Client, path: str) -> None:
     assert client.post(path).status_code == 405
+
+
+def test_a_cached_route_serves_another_plan_without_a_routing_call(loaded: FakeRouter) -> None:
+    first = get(PLAN, QUERY).json()["data"]
+    second = get(PLAN, {**QUERY, "mpg": "8"}).json()["data"]
+
+    assert loaded.calls == 1
+    assert (second["meta"]["external_calls"], second["meta"]["cached"]) == (0, False)
+    assert second["route"] == first["route"]

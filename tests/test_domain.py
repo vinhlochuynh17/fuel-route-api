@@ -11,7 +11,7 @@ from apps.route.domain.errors import (
     LocationOutsideUsaError,
 )
 from apps.route.domain.geocoding import resolve
-from apps.route.domain.trip import plan_fuel
+from apps.route.domain.trip import plan_fuel, tank_candidates
 from apps.station.stations import StationIndex
 from common.geo.geometry import Point, decode_polyline6, distance_miles, resample
 from common.geo.places import Places, normalize_name
@@ -166,3 +166,14 @@ def test_rejects_bad_locations(real_places: Places, text: str, error: type[Excep
 )
 def test_major_cities_are_found(real_places: Places, text: str) -> None:
     resolve(text, real_places)
+
+
+def test_only_the_cheapest_station_at_a_route_mile_is_a_candidate() -> None:
+    cheap, dear, later = (
+        station(1, -99.0, "3.00"),
+        station(2, -99.0, "3.50"),
+        station(3, -98.0, "4"),
+    )
+    origin, candidates = tank_candidates([(50.0, cheap), (50.0, dear), (60.0, later)])
+    assert origin.key == 1
+    assert [(c.mile, c.key) for c in candidates] == [(0.0, 1), (50.0, 1), (60.0, 3)]
