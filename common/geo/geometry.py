@@ -2,9 +2,11 @@
 
 import math
 from dataclasses import dataclass
-from itertools import pairwise
+from itertools import accumulate, pairwise
+from math import asin, cos, radians, sin, sqrt
 
 EARTH_RADIUS_MILES = 3958.8
+MILES_PER_DEGREE_LATITUDE = math.radians(EARTH_RADIUS_MILES)
 
 
 @dataclass(frozen=True, slots=True)
@@ -15,11 +17,11 @@ class Point:
 
 def distance_miles(a: Point, b: Point) -> float:
     """Haversine distance."""
-    lat_a, lat_b = math.radians(a.latitude), math.radians(b.latitude)
+    lat_a, lat_b = radians(a.latitude), radians(b.latitude)
     half_lat = (lat_b - lat_a) / 2
-    half_lon = math.radians(b.longitude - a.longitude) / 2
-    chord = math.sin(half_lat) ** 2 + math.cos(lat_a) * math.cos(lat_b) * math.sin(half_lon) ** 2
-    return 2 * EARTH_RADIUS_MILES * math.asin(math.sqrt(chord))
+    half_lon = radians(b.longitude - a.longitude) / 2
+    chord = sin(half_lat) ** 2 + cos(lat_a) * cos(lat_b) * sin(half_lon) ** 2
+    return 2 * EARTH_RADIUS_MILES * asin(sqrt(chord))
 
 
 def grid_cell(point: Point, degrees: float) -> tuple[int, int]:
@@ -29,24 +31,22 @@ def grid_cell(point: Point, degrees: float) -> tuple[int, int]:
 
 def decode_polyline6(encoded: str) -> list[Point]:
     """Decode an encoded polyline with six decimal places."""
-    points: list[Point] = []
-    index = latitude = longitude = 0
-    while index < len(encoded):
-        deltas = []
-        for _ in range(2):
-            shift = value = 0
-            while True:
-                byte = ord(encoded[index]) - 63
-                index += 1
-                value |= (byte & 0x1F) << shift
-                shift += 5
-                if byte < 0x20:
-                    break
+    # One pass over the bytes: a long route has tens of thousands of points.
+    deltas: list[int] = []
+    value = shift = 0
+    for byte in encoded.encode("ascii"):
+        chunk = byte - 63
+        value |= (chunk & 0x1F) << shift
+        if chunk < 0x20:
             deltas.append(~(value >> 1) if value & 1 else value >> 1)
-        latitude += deltas[0]
-        longitude += deltas[1]
-        points.append(Point(latitude / 1e6, longitude / 1e6))
-    return points
+            value = shift = 0
+        else:
+            shift += 5
+    if shift:
+        raise ValueError("truncated polyline")
+    # Latitude and longitude alternate, each relative to the previous point.
+    pairs = zip(accumulate(deltas[::2]), accumulate(deltas[1::2]), strict=True)
+    return [Point(latitude / 1e6, longitude / 1e6) for latitude, longitude in pairs]
 
 
 def resample(
@@ -58,23 +58,24 @@ def resample(
     """
     if not points:
         return []
-    cumulative = [0.0]
-    for a, b in pairwise(points):
-        cumulative.append(cumulative[-1] + distance_miles(a, b))
+    legs = (distance_miles(a, b) for a, b in pairwise(points))
+    cumulative = list(accumulate(legs, initial=0.0))
     scale = total_miles / cumulative[-1] if cumulative[-1] else 0.0
 
     samples = [(0.0, points[0])]
+    mile = step
     for (a, start), (b, end) in pairwise(zip(points, cumulative, strict=True)):
-        first_mile, last_mile = start * scale, end * scale
+        last_mile = end * scale
         # Long straight segments need points in between, or stations are missed.
-        while samples[-1][0] + step <= last_mile:
-            mile = samples[-1][0] + step
+        while mile <= last_mile:
+            first_mile = start * scale
             share = (mile - first_mile) / (last_mile - first_mile)
             between = Point(
                 a.latitude + share * (b.latitude - a.latitude),
                 a.longitude + share * (b.longitude - a.longitude),
             )
             samples.append((mile, between))
+            mile += step
     if samples[-1][0] < total_miles:
         samples.append((total_miles, points[-1]))
     return samples

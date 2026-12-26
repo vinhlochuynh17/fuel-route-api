@@ -3,7 +3,7 @@
 ![Python 3.14](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)
 ![Django 6.1](https://img.shields.io/badge/django-6.1-092E20?logo=django&logoColor=white)
 ![Coverage 96%](https://img.shields.io/badge/coverage-96%25-brightgreen)
-![Tests: 136 passing](https://img.shields.io/badge/tests-136%20passing-brightgreen)
+![Tests: 137 passing](https://img.shields.io/badge/tests-137%20passing-brightgreen)
 ![mypy strict](https://img.shields.io/badge/mypy-strict-blue)
 ![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-261230)
 ![Packages: uv](https://img.shields.io/badge/packages-uv-DE5FE9)

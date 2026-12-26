@@ -7,7 +7,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from decimal import Decimal
 
-from common.geo.geometry import Point, distance_miles, grid_cell
+from common.geo.geometry import MILES_PER_DEGREE_LATITUDE, Point, distance_miles, grid_cell
 
 # At least 11 miles wide up to 50 degrees north, so a 3x3 block covers a 10-mile radius.
 _CELL_DEGREES = 0.25
@@ -59,15 +59,29 @@ class StationIndex:
         closest: dict[int, tuple[float, float]] = {}  # public_id: (distance, route mile)
         reach = max(1, math.ceil(radius_miles / 10))
         offsets = range(-reach, reach + 1)
+        # Consecutive samples usually share a cell, so collect each neighbourhood once.
+        nearby: dict[tuple[int, int], list[Station]] = {}
+        # The north-south gap is never more than the distance: a cheap way to skip most.
+        max_degrees = radius_miles / MILES_PER_DEGREE_LATITUDE
         for mile, point in samples:
-            row, column = grid_cell(point, _CELL_DEGREES)
-            for d_row in offsets:
-                for d_column in offsets:
-                    for station in self._grid.get((row + d_row, column + d_column), ()):
-                        distance = distance_miles(point, station.point)
-                        best = closest.get(station.public_id)
-                        if distance <= radius_miles and (best is None or distance < best[0]):
-                            closest[station.public_id] = (distance, mile)
+            cell = grid_cell(point, _CELL_DEGREES)
+            if (stations := nearby.get(cell)) is None:
+                row, column = cell
+                stations = nearby[cell] = [
+                    station
+                    for d_row in offsets
+                    for d_column in offsets
+                    for station in self._grid.get((row + d_row, column + d_column), ())
+                ]
+            latitude = point.latitude
+            for station in stations:
+                if abs(station.point.latitude - latitude) > max_degrees:
+                    continue
+                distance = distance_miles(point, station.point)
+                if distance <= radius_miles:
+                    best = closest.get(station.public_id)
+                    if best is None or distance < best[0]:
+                        closest[station.public_id] = (distance, mile)
         return sorted(
             ((mile, self.stations[public_id]) for public_id, (_, mile) in closest.items()),
             key=lambda item: (item[0], item[1].price, item[1].public_id),

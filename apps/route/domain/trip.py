@@ -69,13 +69,15 @@ def plan_fuel(
 
 def price_stops(purchases: list[Purchase], index: StationIndex, mpg: Decimal) -> list[Stop]:
     """Gallons and money for each purchase, rounded as they are reported."""
-    stops = []
-    for purchase in purchases:
-        station = index.stations[purchase.candidate.key]
-        gallons = (Decimal(str(purchase.miles)) / mpg).quantize(Decimal("0.001"))
-        cost = (gallons * station.price).quantize(Decimal("0.01"))
-        stops.append(Stop(station, purchase.candidate.mile, gallons, cost))
-    return stops
+    return [
+        _price_stop(purchase, index.stations[purchase.candidate.key], mpg) for purchase in purchases
+    ]
+
+
+def _price_stop(purchase: Purchase, station: Station, mpg: Decimal) -> Stop:
+    gallons = (Decimal(str(purchase.miles)) / mpg).quantize(Decimal("0.001"))
+    cost = (gallons * station.price).quantize(Decimal("0.01"))
+    return Stop(station, purchase.candidate.mile, gallons, cost)
 
 
 def tank_candidates(found: list[tuple[float, Station]]) -> tuple[Candidate, list[Candidate]]:
