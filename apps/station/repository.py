@@ -19,21 +19,19 @@ class Snapshot:
 
 
 def load_snapshot() -> Snapshot:
-    stations: list[Station] = []
-    newest = 0
-    for row in StationRow.objects.filter(deleted_at=None).iterator():
-        newest = max(newest, row.updated_at)
-        stations.append(
-            Station(
-                public_id=row.public_id,
-                name=row.station_name,
-                city=row.city,
-                state_code=row.state_code,
-                point=Point(row.latitude, row.longitude),
-                price=row.price,
-            )
+    rows = list(StationRow.objects.filter(deleted_at=None))
+    stations = [
+        Station(
+            public_id=row.public_id,
+            name=row.station_name,
+            city=row.city,
+            state_code=row.state_code,
+            point=Point(row.latitude, row.longitude),
+            price=row.price,
         )
-    return Snapshot(StationIndex(stations), newest)
+        for row in rows
+    ]
+    return Snapshot(StationIndex(stations), max((row.updated_at for row in rows), default=0))
 
 
 def refresh_snapshot() -> Snapshot:

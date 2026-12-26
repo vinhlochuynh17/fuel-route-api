@@ -11,6 +11,7 @@ from bisect import bisect_left
 from collections.abc import Sequence
 from dataclasses import dataclass
 from decimal import Decimal
+from itertools import accumulate
 
 _EPSILON = 1e-9
 
@@ -65,6 +66,7 @@ def plan_purchases(
             arrivals[index][0.0] = _START
     finish: _State | None = None
     farthest = 0.0
+    miles = [candidate.mile for candidate in candidates]
 
     for index, here in enumerate(candidates):
         if not arrivals[index] or here.mile >= total_miles:
@@ -73,11 +75,10 @@ def plan_purchases(
         price = float(here.price)
 
         # Fuel on arrival, ascending, each with the best (cost - value of that fuel) so far.
-        fuels = sorted(arrivals[index])
-        best: list[tuple[float, float]] = []
-        for fuel in fuels:
-            value = arrivals[index][fuel][0] - fuel * price
-            best.append((value, fuel) if not best or value < best[-1][0] else best[-1])
+        known = arrivals[index]
+        fuels = sorted(known)
+        # On equal value `min` keeps the pair with less fuel, which came first.
+        best = list(accumulate(((known[fuel][0] - fuel * price, fuel) for fuel in fuels), min))
 
         to_end = total_miles - here.mile
         usable = bisect_left(fuels, to_end - _EPSILON)
@@ -90,7 +91,7 @@ def plan_purchases(
         fill_value, fill_fuel = best[-1]
         fill_cost = fill_value + penalty + range_miles * price
         for ahead in range(index + 1, len(candidates)):
-            mile = candidates[ahead].mile
+            mile = miles[ahead]
             distance = mile - here.mile
             if distance > range_miles + _EPSILON or mile >= total_miles:
                 break
@@ -105,7 +106,7 @@ def plan_purchases(
                     states[0.0] = (cost, index, fuel, distance - fuel)
             # Fill the tank.
             if fill_fuel < range_miles:
-                left = max(0.0, range_miles - distance)
+                left = range_miles - distance if distance < range_miles else 0.0
                 current = states.get(left)
                 if current is None or fill_cost < current[0]:
                     states[left] = (fill_cost, index, fill_fuel, range_miles - fill_fuel)

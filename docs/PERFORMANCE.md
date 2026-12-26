@@ -13,13 +13,13 @@ The same candidate stations go to each algorithm, on saved routes. **With stops*
 
 | Route | Algorithm | Fuel | Stops | With stops | Time |
 |---|---|---|---|---|---|
-| Chicago to Denver | **Dynamic programming** | $293.93 | 4 | **$313.93** | 5 ms |
+| Chicago to Denver | **Dynamic programming** | $293.93 | 4 | **$313.93** | 4 ms |
 | | Greedy | $292.98 | 10 | $342.98 | 0.1 ms |
 | | Cheapest in range | $315.99 | 3 | $330.99 | 0.1 ms |
-| New York to Los Angeles | **Dynamic programming** | $855.31 | 8 | **$895.31** | 17 ms |
+| New York to Los Angeles | **Dynamic programming** | $855.31 | 8 | **$895.31** | 16 ms |
 | | Greedy | $848.59 | 19 | $943.59 | 0.2 ms |
 | | Cheapest in range | $857.59 | 14 | $927.59 | 0.2 ms |
-| Seattle to Miami | **Dynamic programming** | $1,019.61 | 9 | **$1,064.61** | 12 ms |
+| Seattle to Miami | **Dynamic programming** | $1,019.61 | 9 | **$1,064.61** | 11 ms |
 | | Greedy | $1,011.10 | 20 | $1,111.10 | 0.3 ms |
 | | Cheapest in range | $1,037.83 | 12 | $1,097.83 | 0.2 ms |
 
@@ -33,11 +33,11 @@ A new plan, without the routing call:
 
 | Route | Decode and resample | Station search | Optimizer |
 |---|---|---|---|
-| Chicago to Denver | 12 ms | 8 ms | 5 ms |
-| New York to Los Angeles | 46 ms | 16 ms | 17 ms |
-| Seattle to Miami | 45 ms | 16 ms | 12 ms |
+| Chicago to Denver | 11 ms | 4 ms | 4 ms |
+| New York to Los Angeles | 39 ms | 9 ms | 16 ms |
+| Seattle to Miami | 38 ms | 8 ms | 11 ms |
 
-Route decoding is the largest part, so it is the first thing to speed up.
+Route decoding is still the largest part: a long route has about 35,000 points, and each one is read in Python.
 
 ## Load test
 

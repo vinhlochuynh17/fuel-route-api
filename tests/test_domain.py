@@ -28,6 +28,12 @@ def test_polyline_round_trip() -> None:
     assert decode_polyline6(encode_polyline6(points)) == points
 
 
+def test_a_cut_off_polyline_is_rejected() -> None:
+    encoded = encode_polyline6([Point(35.0, -100.0)])
+    with pytest.raises(ValueError):
+        decode_polyline6(encoded[:-1])
+
+
 def test_resample_fills_long_segments_and_scales_to_routed_distance() -> None:
     samples = resample([START, FINISH], 700.0)
     miles = [mile for mile, _ in samples]
