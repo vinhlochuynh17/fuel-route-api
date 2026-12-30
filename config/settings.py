@@ -8,6 +8,7 @@ from typing import Any
 from urllib.parse import unquote, urlsplit
 
 from django.core.exceptions import ImproperlyConfigured
+from django.utils.csp import CSP
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 
@@ -45,6 +46,7 @@ INSTALLED_APPS = ["rest_framework", "apps.station", "apps.route"]
 # No CSRF middleware: every endpoint is a read-only GET, with no cookies or logins.
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "django.middleware.csp.ContentSecurityPolicyMiddleware",
     "django.middleware.gzip.GZipMiddleware",
     "common.middleware.RequestMiddleware",
     "common.middleware.RateLimitMiddleware",
@@ -53,13 +55,30 @@ MIDDLEWARE = [
 ]  # NOSONAR
 ROOT_URLCONF = "config.urls"
 ASGI_APPLICATION = "config.asgi.application"
-TEMPLATES = [{"BACKEND": "django.template.backends.django.DjangoTemplates", "APP_DIRS": True}]
+TEMPLATES = [
+    {
+        "BACKEND": "django.template.backends.django.DjangoTemplates",
+        "APP_DIRS": True,
+        "OPTIONS": {"context_processors": ["django.template.context_processors.csp"]},
+    }
+]
 USE_TZ = True
 TIME_ZONE = "UTC"
 # The smallest integer type that covers the growth.
 DEFAULT_AUTO_FIELD = "django.db.models.AutoField"
 # The map page loads OpenStreetMap tiles, which require a referrer.
 SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
+# Written for the map page, the only HTML. Its scripts and styles carry a nonce.
+SECURE_CSP = {
+    "default-src": [CSP.NONE],
+    "script-src": [CSP.NONCE],
+    "style-src": [CSP.NONCE],
+    # Leaflet's marker images and the map tiles.
+    "img-src": ["data:", "https://unpkg.com", "https://tile.openstreetmap.org"],
+    "base-uri": [CSP.NONE],
+    "form-action": [CSP.NONE],
+    "frame-ancestors": [CSP.NONE],
+}
 
 # What `check --deploy` reports and this service leaves to others, on purpose.
 SILENCED_SYSTEM_CHECKS = [

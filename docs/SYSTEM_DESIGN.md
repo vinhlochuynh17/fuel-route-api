@@ -570,6 +570,6 @@ The routing call is the expensive step (about 1.2 s, rate limited), so routes an
 
 | Area     | Measures                                                                    |
 | -------- | --------------------------------------------------------------------------- |
-| Security | Input limits, rate limiting, fixed routing host |
+| Security | Input limits, rate limiting, fixed routing host, Content-Security-Policy |
 | Metrics  | Latency per step, cache hit rate, routing errors, price age, rejected rows  |
 | Alerts   | p95 latency, error rate, stale snapshot, disk and replication lag           |
