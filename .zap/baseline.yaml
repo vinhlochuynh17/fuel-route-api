@@ -26,6 +26,8 @@ jobs:
   - type: outputSummary
     parameters:
       format: Long
+      # Required by ZAP, although only the printed summary is read.
+      summaryFile: /tmp/summary.json
   - type: exitStatus
     parameters:
       errorLevel: Medium
