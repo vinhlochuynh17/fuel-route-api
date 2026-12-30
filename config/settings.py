@@ -61,6 +61,13 @@ DEFAULT_AUTO_FIELD = "django.db.models.AutoField"
 # The map page loads OpenStreetMap tiles, which require a referrer.
 SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
 
+# What `check --deploy` reports and this service leaves to others, on purpose.
+SILENCED_SYSTEM_CHECKS = [
+    "security.W003",  # No CSRF middleware: see MIDDLEWARE.
+    "security.W004",  # HSTS belongs to the ingress, which terminates TLS.
+    "security.W008",  # So does the redirect to HTTPS: probes reach the app over plain HTTP.
+]
+
 DATABASES = {
     "default": database_from_url(
         os.environ.get("DATABASE_URL", f"sqlite://{BASE_DIR / 'db.sqlite3'}")

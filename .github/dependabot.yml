@@ -1,0 +1,27 @@
+version: 2
+updates:
+  - package-ecosystem: uv
+    directory: /
+    schedule: {interval: weekly}
+    # Give a bad release time to be noticed. Security updates are not delayed.
+    cooldown: {default-days: 7}
+    commit-message: {prefix: build, include: scope}
+    groups:
+      python:
+        update-types: [minor, patch]
+
+  # Keeps the pinned commit SHAs and their version comments current.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: weekly}
+    cooldown: {default-days: 7}
+    commit-message: {prefix: ci, include: scope}
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: docker-compose
+    directory: /
+    schedule: {interval: weekly}
+    cooldown: {default-days: 7}
+    commit-message: {prefix: build, include: scope}

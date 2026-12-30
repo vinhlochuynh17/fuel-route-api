@@ -1,6 +1,6 @@
 export DJANGO_DEBUG ?= 1
 
-.PHONY: setup run lint test bench profile load up down logs
+.PHONY: setup run lint test scan bench profile load up down logs
 
 setup:
 	uv sync
@@ -15,9 +15,14 @@ lint:
 	uv run ruff format --check .
 	uv run ruff check .
 	uv run mypy
+	DJANGO_DEBUG=0 DJANGO_ALLOW_INSECURE_KEY=1 uv run python manage.py check --deploy --fail-level WARNING
 
 test:
 	uv run pytest --cov
+
+# Passive ZAP scan of the running stack.
+scan: up
+	docker compose run --rm zap
 
 up:
 	docker compose up --build -d --wait api
