@@ -159,6 +159,15 @@ def test_map_page_draws_the_plan_with_one_routing_call(loaded: FakeRouter) -> No
     assert loaded.calls == 1
 
 
+def test_map_page_allows_only_its_own_scripts_and_styles(loaded: FakeRouter) -> None:
+    response = get(MAP, QUERY)
+    policy = response.headers["Content-Security-Policy"]
+    nonce = policy.split("script-src 'nonce-")[1].split("'")[0]
+    assert "unsafe" not in policy
+    # The two Leaflet files, the page's style and its script.
+    assert response.content.count(f'nonce="{nonce}"'.encode()) == 4
+
+
 @pytest.mark.parametrize(
     "params", [{}, {**QUERY, "start": "Nowhere, TX"}, {**QUERY, "range_miles": "100"}]
 )

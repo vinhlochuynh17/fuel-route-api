@@ -1,0 +1,33 @@
+# OWASP ZAP Automation Framework plan: request each endpoint, then scan the responses
+# passively. No attack traffic is sent. Run with `make scan`.
+env:
+  contexts:
+    - name: api
+      urls: ["http://api:8000"]
+  parameters:
+    failOnError: true
+    progressToStdout: true
+
+jobs:
+  - type: passiveScan-config
+    parameters:
+      scanOnlyInScope: true
+  - type: requestor
+    requests:
+      # Fails the run if the API refuses the scanner, which would leave nothing to scan.
+      - url: http://api:8000/healthz/ready
+        responseCode: 200
+      - url: http://api:8000/api/route/get-plan?start=Chicago%2C+IL&finish=Dallas%2C+TX
+      - url: http://api:8000/api/route/get-map?start=Chicago%2C+IL&finish=Dallas%2C+TX
+      - url: http://api:8000/api/route/get-plan?start=Nowhere&finish=Dallas%2C+TX
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 5
+  - type: outputSummary
+    parameters:
+      format: Long
+      # Required by ZAP, although only the printed summary is read.
+      summaryFile: /tmp/summary.json
+  - type: exitStatus
+    parameters:
+      errorLevel: Medium

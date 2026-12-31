@@ -59,7 +59,24 @@ The prototype's `station_tab` follows these rules. It is a subset of the [design
 
 ## Commits
 
-[Conventional Commits](https://www.conventionalcommits.org/), for example `feat: add stop cost`. Hooks run lint, types, secret scanning and tests.
+[Conventional Commits](https://www.conventionalcommits.org/), for example `feat: add stop cost`. Hooks run lint, types, secret scanning and tests. CI checks the messages again, and the pull request title.
+
+## Security checks
+
+| Check | Looks for | Runs in |
+|---|---|---|
+| Ruff `S` rules | Insecure Python patterns | Hook, `make lint`, CI |
+| gitleaks | Committed secrets | Hook, CI |
+| `check --deploy` | Unsafe Django settings | `make lint`, CI |
+| pip-audit | Vulnerable runtime dependencies | CI |
+| Trivy | Vulnerabilities, misconfiguration and secrets, in the repository and the image | CI |
+| zizmor | Unsafe GitHub Actions workflows | CI |
+| OWASP ZAP, passive | Problems in the responses of the running API | `make scan`, CI |
+| SonarQube | Code quality and security, when a token is set | CI |
+
+- CI also runs weekly. GitHub pauses the schedule of a public repository after 60 days without activity.
+- Actions and the ZAP image are pinned by hash. Dependabot proposes updates.
+- The `check --deploy` warnings that are silenced, and why, are in `config/settings.py`.
 
 ## Operations
 

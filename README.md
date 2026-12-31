@@ -107,6 +107,7 @@ A [Postman collection](docs/postman_collection.json) has the demo routes and err
 ```bash
 make lint
 make test   # CI fails below 85% coverage
+make scan   # ZAP scan of the running stack, needs Docker
 make bench  # optimizer against simpler algorithms, offline
 uv run pre-commit install
 ```
